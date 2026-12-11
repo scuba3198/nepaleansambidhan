@@ -23,7 +23,7 @@ def one_word(d): uid, e = first(d, "amd1", "replace_words"); e["new"] = e["new"]
 def moved(d): uid, e = first(d, "amd1", "replace_clause"); e["pos"] += 1
 def mid_char(d): uid, e = first(d, "amd1", "insert_after"); e["pos"] += 1
 def cut_circle(d): uid, e = first(d, "print3", "print:nasal"); e["old"] = e["old"][:-1]
-def wrong_day(d): uid, e = first(d, "amd2"); e["day"] = 20770304
+def wrong_day(d): uid, e = first(d, "amd2"); e["day"] = 20770318
 def order(d): v = next(v for v in d["units"].values() if len({e["src"] for e in v["edits"]}) > 1); v["edits"].reverse()
 def dropped(d): uid, e = first(d, "amd1", "replace_clause"); d["units"][uid]["edits"].remove(e)
 def today(d): uid, e = first(d, "amd2"); d["units"][uid]["today"] = "0" * 64
@@ -36,7 +36,7 @@ def main():
         except VerifyError as e: print(f"rejected  one word changed in the first consolidated copy: {str(e)[:70]}"); return True
         print("ACCEPTED  one word changed in the first consolidated copy"); return False
     ok = [broken("one letter wrong in an amendment's new words", one_word), broken("amendment edit moved one byte", moved),
-          broken("cut inside a UTF-8 letter", mid_char), broken("old words shortened", cut_circle), broken("amendment 2 given the other printed day", wrong_day),
+          broken("cut inside a UTF-8 letter", mid_char), broken("old words shortened", cut_circle), broken("amendment 2 given the day printed on its own page", wrong_day),
           broken("edits out of order", order), broken("amendment edit dropped", dropped), broken("recorded final text wrong", today), text_case()]
     print(f"{sum(ok)} of {len(ok)} broken cases rejected"); sys.exit(0 if all(ok) else 1)
 

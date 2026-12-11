@@ -44,6 +44,6 @@ Not shown, but unlikely to be a one-key slip: both digits of the day differ (`�
 
 Use **2077-03-04 (`20770304`)** for the second amendment's edit in Lean. Article 274(10) makes authentication the moment the amendment takes effect, and every source that is not the page of the Ministry's amendment copy puts that on 2077-03-04. Keep `2077-03-18` in `data/amendments.json` as the date printed on that page, with its label.
 
-Not changed yet: `tools/amend.py` still has `"amd2": 20770318` and `"print2": 20770318`, because this was asked as a recommendation. The change is those two numbers, then `python tools/amend.py && python tools/gen_lean.py && python tools/check_sources.py --update`. `tools/test_replay.py` uses `20770304` as its deliberately wrong day and would need another wrong value.
+Applied: `tools/amend.py` now has `"amd2": 20770304` and `"print2": 20770304`. `data/amendments.json` keeps `printed_date_bs` 2077-03-18 (the date on the amendment's own page, under a Gazette-publication label) and adds `effective_date_bs` 2077-03-04 with its basis. `tools/test_replay.py` now uses `20770318` as its deliberately wrong day. Replay, the Lean proofs and `tools/agree.mjs` pass unchanged.
 
 Not tested: the first amendment prints `२०७२।११।१६` under the same Gazette label; whether that is its authentication date was not checked.

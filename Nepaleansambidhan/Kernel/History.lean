@@ -34,6 +34,8 @@ inductive Source where
   | print
   /-- A difference between two printings that neither an amendment nor a printing rule explains. It is listed, not judged: this file does not say which printing is right. -/
   | unexplained
+  /-- A bill written in `Lang/Bill.lean`, applied to the 2081 text. It changes nothing in the Constitution. -/
+  | bill
   deriving Repr, DecidableEq
 
 namespace Text

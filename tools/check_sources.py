@@ -9,7 +9,7 @@ from sources import ROOT, SRC, reading_dir
 MAN = ROOT / "data/MANIFEST.json"
 SET_OF = {"ne-2081": "ne-2081", "base": "moljpa-base-2072", "amd1": "moljpa-1st-amd", "consol1": "moljpa-consol-1st", "amd2": "moljpa-2nd-amd", "consol2": "moljpa-consol-2nd"}
 FILES = ["data/constitution.json", "data/disagreements.json", "data/rare_glyph_review.json", "data/printed_forms.json", "data/known_limits.json",
-         "data/amendments.json", "data/edits.json", "data/replay_report.json"]
+         "data/amendments.json", "data/edits.json", "data/replay_report.json", "data/findings.json"]
 
 def sha_files(paths):
     """sha256 of the files in order, line endings read as LF so Windows and Linux checkouts agree."""

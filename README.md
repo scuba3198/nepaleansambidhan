@@ -28,3 +28,7 @@ python tools/parse.py glyph    # data/constitution.json
 ```
 
 Tool notes: `docs/reading-policy.md`.
+
+## Phase 3: writing a bill
+
+A bill is Lean code written against the 2081 Law Commission text; see [docs/writing-bills.md](docs/writing-bills.md). A bill whose quoted words are not in the text does not compile. A bill that touches one of the 20 open findings (places where the 2081 wording differs from the Ministry copy in a way that could affect meaning, `data/findings.json`) compiles and is warned. These are open questions, not proved errors. `#test` reports which tests a bill would break.

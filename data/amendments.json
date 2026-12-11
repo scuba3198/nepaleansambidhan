@@ -1,5 +1,5 @@
 {
- "note": "Amendment instructions, read from the amendment text in sources/moljpa and written as data. `quote_after` names words in the amendment that stand just before the quoted new words; the new words themselves are copied from the amendment reading by tools/amend.py, never typed here. Dates are as printed on the amendment's own page. The second amendment's page prints 2077-03-18; the second consolidated copy prints 2077-03-04 for it. Both are kept (see PLAN.md).",
+ "note": "Amendment instructions, read from the amendment text in sources/moljpa and written as data. `quote_after` names words in the amendment that stand just before the quoted new words; the new words themselves are copied from the amendment reading by tools/amend.py, never typed here. Dates are as printed on the amendment's own page. The second amendment's page prints 2077-03-18; the second consolidated copy prints 2077-03-04 for it. Both are kept; the Lean edit carries effective_date_bs 2077-03-04 (see docs/amendment-date.md).",
  "amd1": {
   "title": "Constitution of Nepal (First Amendment), 2072",
   "printed_date_bs": "2072-11-16",
@@ -54,6 +54,8 @@
     "strip_prefix": "अनुसूची-३ ",
     "note": "The new Schedule 3 carries a new picture of the national emblem. Replay checks the words only."
    }
-  ]
+  ],
+  "effective_date_bs": "2077-03-04",
+  "effective_date_basis": "Article 274(10): an amendment takes effect from the date of authentication. The second consolidated copy and the Law Commission 2081 text print 2077-03-04; news of 2020-06-18 reports authentication that day. The amendment page itself prints 2077-03-18 under a Gazette-publication label, kept in printed_date_bs. See docs/amendment-date.md."
  }
 }

@@ -20,6 +20,7 @@ jobs:
         run: |
           for k in ne-2081 base consol1 consol2; do python3 tools/parse.py glyph $k > /dev/null; python3 tools/canon.py $k > /dev/null; done
           python3 tools/amend.py > /dev/null
+          python3 tools/findings.py > /dev/null
           python3 tools/gen_lean.py
           git diff --exit-code -- data Nepaleansambidhan Nepaleansambidhan.lean Audit.lean
       - name: Replay in Python, with deliberately broken edits
@@ -36,6 +37,8 @@ jobs:
           timeout 120 lake build
           echo "lake build took $(( $(date +%s) - start )) s"
       - run: bash tools/audit.sh
+      - name: Bills compile, wrong quotations fail, open findings warn, tests report what a bill breaks
+        run: python3 tools/test_bills.py
       - name: A broken edit is rejected by the Lean kernel
         run: python3 tools/test_lean_reject.py
       - name: The browser's engine, Python and Lean agree

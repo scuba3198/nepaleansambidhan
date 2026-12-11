@@ -12,7 +12,8 @@ from sources import ROOT
 from units import units
 from textops import splice, clean, EditRejected
 
-DAYS = {"amd1": 20721116, "amd2": 20770318, "print1": 20721116, "print2": 20770318, "print3": 20810500}
+# amd2 carries 2077-03-04: Article 274(10) makes authentication the effective date, and the consolidated copy and the 2081 text print 03-04. The amendment's own page prints 2077-03-18 (Gazette label); that is kept in data/amendments.json (printed_date_bs). See docs/amendment-date.md.
+DAYS = {"amd1": 20721116, "amd2": 20770304, "print1": 20721116, "print2": 20770304, "print3": 20810500}
 
 def sha(s): return hashlib.sha256(s.encode("utf8")).hexdigest()
 
