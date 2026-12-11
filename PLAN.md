@@ -150,6 +150,6 @@ Gate: every reference is classed as resolves, resolves to changed text, or dangl
 
 - Tesseract and `nep` model: installed (decision made).
 - Please check the five pages in `trial/compare.html` against the images before we treat the reference text as settled.
-- Show BS dates first with AD beside them, or the reverse?
+- Dates (decided): store BS exactly as printed, and show AD beside it. AD comes from a checked conversion table, never from search results (they disagreed on the amendment dates). The BS string is the stored value and the AD is derived.
 - Folder rename: done, the folder is `nepaleansambidhan`.
 - Which route to the Gazette archive for the base text and amendments (browser-driven fetch, or you download the files)?
