@@ -1,0 +1,76 @@
+{
+ "how": "Glyph reading vs Tesseract 5.4 (nep, 300 dpi, psm 6), word diff after tools/norm.py. verdict g = glyph reading matches the page image, s = odd printed form kept as printed. settled_by 'page image' = looked at the crop (hash given); 'reuse' = identical glyph and Tesseract words to a hunk settled that way earlier (see tools/review.py).",
+ "hunks": 5,
+ "by": {
+  "page image/g": 4,
+  "page image/s": 1
+ },
+ "open": 0,
+ "rows": [
+  {
+   "id": "001-01",
+   "page": 1,
+   "glyph": "",
+   "tesseract": "_",
+   "context": "(दोस्रो संशोधन), २०७७ | राजपत्रमा प्रकाशित मिति",
+   "auto_class": "Tesseract-only text (glyph reading has nothing here)",
+   "verdict": "g",
+   "settled_by": "page image",
+   "reused_from": "",
+   "note": "underline stroke under blank spaces, no letter; glyph reading rightly has nothing",
+   "crop_sha256": "56e9715201385b0937ba2e79d052d9c6d7a2bee568732d78cde83c6b1cdaa763"
+  },
+  {
+   "id": "001-02",
+   "page": 1,
+   "glyph": "२०७७।०३।१८",
+   "tesseract": "२०७७।०३। १८",
+   "context": "राजपत्रमा प्रकाशित मिति | प्रस्तावनाः नेपालको संविधानलाई",
+   "auto_class": "spacing or punctuation differs",
+   "verdict": "g",
+   "settled_by": "page image",
+   "reused_from": "",
+   "note": "",
+   "crop_sha256": "937be737e4b81c53932832dcd69a21b630c858289522f6d3d649d408d478aa6c"
+  },
+  {
+   "id": "002-01",
+   "page": 2,
+   "glyph": "“अनुसूची-३",
+   "tesseract": "",
+   "context": "| (धारा ९ को",
+   "auto_class": "glyph-only text (Tesseract returned nothing)",
+   "verdict": "g",
+   "settled_by": "page image",
+   "reused_from": "",
+   "note": "",
+   "crop_sha256": "a1be11e431cffdcd827620695a6ab943b33fd0cf0a9250059040e2e77af504c5"
+  },
+  {
+   "id": "002-02",
+   "page": 2,
+   "glyph": "",
+   "tesseract": "। पल र...",
+   "context": "नेपालको निशान छाप | द्रष्टव्यः यो निशान",
+   "auto_class": "Tesseract-only text (glyph reading has nothing here)",
+   "verdict": "g",
+   "settled_by": "page image",
+   "reused_from": "",
+   "note": "the emblem picture; Tesseract text is noise from the drawing",
+   "crop_sha256": "ffd23620502273b9c13a1cf622898e935d30961d58b632c864863b3c0465d8c1"
+  },
+  {
+   "id": "002-03",
+   "page": 2,
+   "glyph": "।‘",
+   "tesseract": "।'",
+   "context": "रंगको प्रयोग हुनेछ |",
+   "auto_class": "different letters",
+   "verdict": "s",
+   "settled_by": "page image",
+   "reused_from": "",
+   "note": "small raised mark after the final danda, printed; kept as read (Preeti glyph 103)",
+   "crop_sha256": "c561c2eb54a1fb515fc9099b5b91791ed4e38032bdf12757594842dbaec40721"
+  }
+ ]
+}

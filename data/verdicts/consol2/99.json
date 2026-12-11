@@ -1,0 +1,6 @@
+{
+ "047-03": {
+  "verdict": "l",
+  "note": "page image shows a gap after मन्त्रिपरिषद्; the glyph decoder drops a space glyph after a half-form (it also sits inside conjuncts such as सम्पन् न), so the glyph reading joins the words. Known decoder limit, listed in data/known_limits.json. Not edited."
+ }
+}

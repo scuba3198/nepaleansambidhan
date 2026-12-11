@@ -1,13 +1,20 @@
 """Extract (font, glyph id) runs per line from page content streams. Throwaway trial code."""
 import fitz, re, io, json, sys
 from fontTools.ttLib import TTFont
-import pathlib
-PDF=str(pathlib.Path(__file__).resolve().parent.parent/"sources"/"constitution-ne-2081.pdf")
-d=fitz.open(PDF)
+import pathlib, os
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from sources import SRC
+KEY=os.environ.get("SRC","ne-2081")     # which PDF: a key of tools/sources.py (default: the 2081 Law Commission file)
+d=fitz.open(str(SRC[KEY]["file"]))
 FONTX={}  # xref -> TTFont
 def tt(x):
     if x not in FONTX: FONTX[x]=TTFont(io.BytesIO(d.extract_font(x)[3]))
     return FONTX[x]
+def fname(xr):   # font name without the subset prefix, plus the font type
+    for p in d:
+        for f in p.get_fonts(full=True):
+            if f[0]==xr: return re.sub(r"^[A-Z]{6}\+","",f[3]), f[2]
+FN={}
 tok=re.compile(rb"<([0-9A-Fa-f\s]*)>|\((?:\\.|[^\\)])*\)|\[|\]|/[^\s/\[\]<>()]+|[-+]?\d*\.?\d+|[A-Za-z'\"*]+")
 def unesc(s):
     out=bytearray(); i=0; s=s[1:-1]
@@ -56,16 +63,26 @@ def page_runs(pn):
     out=[]
     for fn,yy,b in ops:
         xr=res[fn][0]
+        if xr not in FN: FN[xr]=fname(xr)
+        nm,ft=FN[xr]
         if not d.extract_font(xr)[3]:
-            out.append({"font":xr,"y":yy,"gids":list(b),"ascii":True}); continue
+            out.append({"font":xr,"name":nm,"ftype":ft,"y":yy,"gids":list(b),"ascii":True}); continue
         f=tt(xr)
         if res[fn][2]=="Type0":
             if len(b)%2: print('ODD',pn,fn,y,b[:20])
             ids=[(b[i]<<8)|b[i+1] for i in range(0,len(b)-1,2)]
         else:
-            cm=f.getBestCmap(); go=f.getGlyphOrder()
+            cm=f.getBestCmap()
+            if cm is None:   # symbolic font: codes sit in the (3,0) table at 0xF000+code, or in the Mac (1,0) table
+                cm={}
+                for t in f['cmap'].tables:
+                    if (t.platformID,t.platEncID)==(3,0): cm.update({c&0xFF:n for c,n in t.cmap.items()})
+                if not cm:
+                    for t in f['cmap'].tables:
+                        if (t.platformID,t.platEncID)==(1,0): cm.update(t.cmap)
+            go=f.getGlyphOrder()
             ids=[go.index(cm[c]) if c in cm else -1 for c in b]
-        out.append({"font":xr,"y":yy,"gids":ids})
+        out.append({"font":xr,"name":nm,"ftype":ft,"y":yy,"gids":ids})
     return out
 if __name__=="__main__":
     allr={}

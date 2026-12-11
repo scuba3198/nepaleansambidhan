@@ -1,0 +1,130 @@
+{
+"001-01": {
+"verdict": "g",
+"note": ""
+},
+"002-01": {
+"verdict": "g",
+"note": ""
+},
+"002-02": {
+"verdict": "g",
+"note": ""
+},
+"002-04": {
+"verdict": "g",
+"note": ""
+},
+"002-05": {
+"verdict": "g",
+"note": ""
+},
+"002-06": {
+"verdict": "g",
+"note": ""
+},
+"002-07": {
+"verdict": "g",
+"note": ""
+},
+"003-02": {
+"verdict": "g",
+"note": ""
+},
+"003-03": {
+"verdict": "g",
+"note": "Tesseract split the full stop from ९."
+},
+"004-01": {
+"verdict": "g",
+"note": "Tesseract text is noise from the watermark"
+},
+"006-02": {
+"verdict": "g",
+"note": ""
+},
+"006-03": {
+"verdict": "g",
+"note": ""
+},
+"009-01": {
+"verdict": "g",
+"note": ""
+},
+"009-02": {
+"verdict": "g",
+"note": ""
+},
+"009-03": {
+"verdict": "g",
+"note": ""
+},
+"009-04": {
+"verdict": "g",
+"note": ""
+},
+"009-06": {
+"verdict": "g",
+"note": ""
+},
+"012-01": {
+"verdict": "g",
+"note": ""
+},
+"013-04": {
+"verdict": "g",
+"note": ""
+},
+"014-01": {
+"verdict": "g",
+"note": ""
+},
+"014-03": {
+"verdict": "g",
+"note": ""
+},
+"015-02": {
+"verdict": "s",
+"note": "page prints सटृा (ट with ृ under it), not सट्टा; kept as printed"
+},
+"016-01": {
+"verdict": "g",
+"note": ""
+},
+"017-01": {
+"verdict": "g",
+"note": ""
+},
+"017-03": {
+"verdict": "s",
+"note": "vowel sign ु drawn on a dotted circle after हु; kept as printed"
+},
+"017-04": {
+"verdict": "g",
+"note": ""
+},
+"019-02": {
+"verdict": "g",
+"note": ""
+},
+"020-02": {
+"verdict": "g",
+"note": ""
+},
+"020-03": {
+"verdict": "g",
+"note": ""
+},
+"021-01": {
+"verdict": "g",
+"note": ""
+},
+"021-02": {
+"verdict": "g",
+"note": ""
+},
+"021-03": {
+"verdict": "g",
+"note": ""
+}
+}

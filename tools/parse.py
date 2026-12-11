@@ -2,21 +2,26 @@
 Input is data/readings/final/pNNN.txt (falls back to the glyph reading when that does not exist yet).
 Heading rule from PLAN.md: an article starts at a line  N[.] heading  where N is exactly the next number (1 to 308 in order)."""
 import json, pathlib, re, sys
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-MARK = "◈\U0001F56E\U0001F4C1"
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from sources import ROOT, reading_dir
+MARK = "◈\U0001F56E\U0001F4C1✱♦"
 DIG = "०१२३४५६७८९"
 def num(s): return int("".join(str(DIG.index(c)) for c in s))
-def load(readings):
-    L = []
-    for pn in range(1, 184):
-        f = ROOT / "data/readings" / readings / f"p{pn:03d}.txt"
+PAGENO = re.compile(r"\(\s*[0-9०-९]+\s*\)")
+def load(readings, key="ne-2081"):
+    L = []; d = reading_dir(key, readings); n = len(list(d.glob("p*.txt")))
+    for pn in range(1, n + 1):
+        f = d / f"p{pn:03d}.txt"
         ls = [l.rstrip() for l in f.read_text(encoding="utf8").split("\n") if l.strip()]
-        if ls and ls[0].startswith("www."): ls = ls[1:]
-        if ls and re.fullmatch(r"[०-९]+", ls[0].strip()): ls = ls[1:]
+        if key == "ne-2081":
+            if ls and ls[0].startswith("www."): ls = ls[1:]
+            if ls and re.fullmatch(r"[०-९]+", ls[0].strip()): ls = ls[1:]
+        else:   # Ministry files: the page number "(N)" is a line of its own, and the decoder leaves stray blanks
+            ls = [l for l in ls if not PAGENO.fullmatch(l.strip())]
         L += [(pn, l) for l in ls]
     return L
-def parse(readings="glyph"):
-    L = load(readings)
+def parse(readings="glyph", key="ne-2081"):
+    L = load(readings, key)
     part_re = re.compile(rf"^[{MARK}\s]*भाग\s*[–—-]\s*([०-९]+)\s*$")
     sch_re = re.compile(rf"^[{MARK}\s]*अनुसूची\s*[–—-]\s*([०-९]+)\s*$")
     art_re = re.compile(rf"^[{MARK}\s]*([०-९]+)\s*\.?\s*(.*)$")
@@ -71,9 +76,11 @@ def parse(readings="glyph"):
     return out, nxt_art - 1, nxt_sch - 1
 if __name__ == "__main__":
     readings = sys.argv[1] if len(sys.argv) > 1 else "glyph"
-    d, na, ns = parse(readings)
-    (ROOT / "data").mkdir(exist_ok=True)
-    (ROOT / "data/constitution.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf8")
+    key = sys.argv[2] if len(sys.argv) > 2 else "ne-2081"
+    d, na, ns = parse(readings, key)
+    out = ROOT / "data/constitution.json" if key == "ne-2081" else ROOT / "data/texts" / f"{key}.json"
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf8")
     arts = [a for p in d["parts"] for a in p["articles"]]
     print("parts", len(d["parts"]), "articles", len(arts), "schedules", len(d["schedules"]), "orphans", len(d.get("orphans", [])))
     print("article numbers in order:", [a["number"] for a in arts] == list(range(1, len(arts) + 1)))

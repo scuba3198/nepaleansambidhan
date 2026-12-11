@@ -73,8 +73,8 @@
    }
   },
   {
-   "text": "ेे",
-   "what": "stray े drawn on a dotted circle (Kalimati glyph 668) (p53 आफंेै has one े beside ं and ै)",
+   "text": "◌",
+   "what": "a vowel sign drawn on a dotted circle (Kalimati glyph 668 is the circle itself, U+25CC; the reading is the circle followed by the sign, e.g. पर्ने◌े, आफं◌ै). Phase 1 read the circle as an extra े; corrected in phase 2 after the Ministry base text showed the circle taking a following ि as well (base p83, निवृत्त◌िभरण)",
    "pages": {
     "7": 1,
     "13": 1,

@@ -5,3 +5,5 @@ __pycache__/
 trial/
 prototype/
 sources/
+.lake/
+build/

@@ -1,0 +1,4904 @@
+{
+"note": "Edits per unit from the base text (2072) to the 2081 text. pos is a UTF-8 byte offset into the text as it stands before the edit. Rebuilt by tools/amend.py.",
+"days": {
+"amd1": 20721116,
+"amd2": 20770318,
+"print1": 20721116,
+"print2": 20770318,
+"print3": 20810500
+},
+"units": {
+"preamble": {
+"adopted": "b98c0a6fbbc6d718f4ad96d6edf92d3808e5031ad1174637357421d330795d6a",
+"today": "b1eeee0d704364b5f8c71332dac0b2f7ca17ead6d20a59af4f1935147cb65093",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 764,
+"old": "पटक– पटक",
+"new": "पटक–पटक",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2124,
+"old": "लैंगिक",
+"new": "लैंङ्गिक",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 2650,
+"old": "संकल्प",
+"new": "सङ्कल्प",
+"day": 20810500
+}
+]
+},
+"art:1": {
+"adopted": "8b18d26909389da50586abfd188345aed5bf8c652a0b1fff8d16a7228d515b22",
+"today": "8b18d26909389da50586abfd188345aed5bf8c652a0b1fff8d16a7228d515b22",
+"edits": []
+},
+"art:2": {
+"adopted": "f5e60b10f1a90e384bafe71fea1b834760c29b9f3a2c8d0296d45f579bfcb8ad",
+"today": "f5e60b10f1a90e384bafe71fea1b834760c29b9f3a2c8d0296d45f579bfcb8ad",
+"edits": []
+},
+"art:3": {
+"adopted": "0c5efcc97e0dc7501a9a41c8ebeaa596e515f7859f792a88fa776b46d1447b9b",
+"today": "0c5efcc97e0dc7501a9a41c8ebeaa596e515f7859f792a88fa776b46d1447b9b",
+"edits": []
+},
+"art:4": {
+"adopted": "f3adae89e4ee62088abc20c671176201eea21125441178e3666257a00f13fcc9",
+"today": "dd28415cfb384e1287182a72281197d1f0ace5cce0e24d8cbcaad28c7eb5961d",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 109,
+"old": "सार्वभौमसत्ता सम्पन्न,",
+"new": "सार्वभौमसत्तासम्पन्न,",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 843,
+"old": "पर्छ ।",
+"new": "पर्छ।",
+"day": 20810500
+}
+]
+},
+"art:5": {
+"adopted": "c324a8352d3e377eaef9f4308c0154f007123256b151af767167686aa3bd720b",
+"today": "c324a8352d3e377eaef9f4308c0154f007123256b151af767167686aa3bd720b",
+"edits": []
+},
+"art:6": {
+"adopted": "8519c525fa1bb3221acc8d64322f626de0f1392cf741f7995f9e9d7c24a06eee",
+"today": "8519c525fa1bb3221acc8d64322f626de0f1392cf741f7995f9e9d7c24a06eee",
+"edits": []
+},
+"art:7": {
+"adopted": "723098b7427787e4cfcf3fb02c0d8646d8eff42e2f5f6ab0f65d94025c47f7cb",
+"today": "723098b7427787e4cfcf3fb02c0d8646d8eff42e2f5f6ab0f65d94025c47f7cb",
+"edits": []
+},
+"art:8": {
+"adopted": "ec614a3e3a35b77d3257c0ba4dd706b438357bc99466b6f7cff9ba7772b20d90",
+"today": "df13d65ab68585467c447a7f1fb1fc2a6bdd00ce37c117f2e2f0b352ddebe2e5",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 72,
+"old": "रंगको",
+"new": "रङ्गको",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 134,
+"old": "रंगको",
+"new": "रङ्गको",
+"day": 20810500
+}
+]
+},
+"art:9": {
+"adopted": "fb4252314402dc8df271f707e908490e8d8ec4aab7f397e0dc045b4ed536bddd",
+"today": "86569cdd36db873c61049b7683bf393b4660d5bd4e919434a0ac00a6af40caa9",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 506,
+"old": "रंग",
+"new": "रङ्ग",
+"day": 20810500
+}
+]
+},
+"art:10": {
+"adopted": "85c772de0bfa557a5f0faf007670621c26418956437c068d1bac0012c3bcedf5",
+"today": "85c772de0bfa557a5f0faf007670621c26418956437c068d1bac0012c3bcedf5",
+"edits": []
+},
+"art:11": {
+"adopted": "c1f6dc0bc1bdbe3c2d31b26caa7dd41ad5b25d24a60fc3921e593db09ff49275",
+"today": "c1f6dc0bc1bdbe3c2d31b26caa7dd41ad5b25d24a60fc3921e593db09ff49275",
+"edits": []
+},
+"art:12": {
+"adopted": "3d7d828bc6f8c086f24c489fc930a7ffa998459c255043c5cc615286a69b6d05",
+"today": "41ef5d46824932dc30aa70d6f0c3363aca73f0db60fa3a6ffecacd7ed4d9fca8",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 39,
+"old": "लैंगिक",
+"new": "लैंङ्गिक",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 397,
+"old": "लैंगिक",
+"new": "लैंङ्गिक",
+"day": 20810500
+}
+]
+},
+"art:13": {
+"adopted": "d94729e1bced7beb9dea823f929994154af2b42e9eb397f40523eb8944c83ccc",
+"today": "d94729e1bced7beb9dea823f929994154af2b42e9eb397f40523eb8944c83ccc",
+"edits": []
+},
+"art:14": {
+"adopted": "d4eb83314b9f281a7f82d83ffc2a0d30ad2c179888caac53be6edee0dbc8b6e0",
+"today": "e32cea680bb2cc4447af5159b70a9ad35ddaee557bbbcfb8c28c21940aa9b1c9",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 309,
+"old": "संगठनको",
+"new": "सङ्गठनको",
+"day": 20810500
+}
+]
+},
+"art:15": {
+"adopted": "1bf2ca94a7d4e2676abe0deb038ee6869c63384cde01fe01b42b3247af1fe6eb",
+"today": "1bf2ca94a7d4e2676abe0deb038ee6869c63384cde01fe01b42b3247af1fe6eb",
+"edits": []
+},
+"art:16": {
+"adopted": "14cfcbf317b9fd6e60da93f1c9b841512cf65bc4e942336eed2330224727f8f6",
+"today": "14cfcbf317b9fd6e60da93f1c9b841512cf65bc4e942336eed2330224727f8f6",
+"edits": []
+},
+"art:17": {
+"adopted": "695f04b151f104e7221f1338d8498b296c3c9b8a361d24fcbb1194c4e169974c",
+"today": "e6544a5461e6cfb56af31a4c460fb4700424ba992d82b41a6d82a5ae81303a58",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:vowel",
+"pos": 1751,
+"old": "पर्ने,",
+"new": "पर्ने◌े,",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 2737,
+"old": "सु–सम्बन्ध",
+"new": "सु– सम्बन्ध",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 3657,
+"old": "संगठन",
+"new": "सङ्गठन",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 4305,
+"old": "लिंगको",
+"new": "लिङ्गको",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 4852,
+"old": "कार्यमा",
+"new": "कार्र्यमा",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 5631,
+"old": "संगठन",
+"new": "सङ्गठन",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 5825,
+"old": "सु–सम्बन्धमा",
+"new": "सु– सम्बन्धमा",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 6114,
+"old": "सु–सम्बन्धमा",
+"new": "सु– सम्बन्धमा",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 7438,
+"old": "सु–सम्बन्धमा",
+"new": "सु– सम्बन्धमा",
+"day": 20810500
+}
+]
+},
+"art:18": {
+"adopted": "4faa0b7d2844bdae26e8323c256acc4de45ed574f253d13feb06771589c9d9ad",
+"today": "264d61b215243d1e8b5ccb467831189c567649fa56d3444a00610b58cd156170",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 451,
+"old": "लिंग,",
+"new": "लिङ्ग,",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 510,
+"old": "अपांगता,",
+"new": "अपाङ्गता,",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 1046,
+"old": "लिंग,",
+"new": "लिङ्ग,",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1819,
+"old": "लैंगिक",
+"new": "लैंङ्गिक",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 1902,
+"old": "अपांगता",
+"new": "अपाङ्गता",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2887,
+"old": "लैंगिक",
+"new": "लैंङ्गिक",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3137,
+"old": "लैंगिक",
+"new": "लैंङ्गिक",
+"day": 20810500
+}
+]
+},
+"art:19": {
+"adopted": "bcf6608d08c7ce59ff4c3e1b4c43ac702d2c1e2a89b40372425577a7968ea533",
+"today": "018f4efd726158b04c423fd66782748f8d557cfeb161dd096428dfb1e5fbc4d4",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1544,
+"old": "लैंगिक",
+"new": "लैंङ्गिक",
+"day": 20810500
+}
+]
+},
+"art:20": {
+"adopted": "b6cde01112644cdb5d67eb90cb0e8e7bce175e8b45c2f66c886ab1d76879244a",
+"today": "b6cde01112644cdb5d67eb90cb0e8e7bce175e8b45c2f66c886ab1d76879244a",
+"edits": []
+},
+"art:21": {
+"adopted": "6617c3480ae148d21594d7af0353fa605c60c62979aec9981f718f6246e3d6ae",
+"today": "6617c3480ae148d21594d7af0353fa605c60c62979aec9981f718f6246e3d6ae",
+"edits": []
+},
+"art:22": {
+"adopted": "d656be60ce91bd40bb8c9326ddad8ebad933e8d8e718f646453252aece809614",
+"today": "d656be60ce91bd40bb8c9326ddad8ebad933e8d8e718f646453252aece809614",
+"edits": []
+},
+"art:23": {
+"adopted": "109eadc4bff492069308e55751cdcdb8cfcfda3bcf5b2418c1d97dfd5bb6ecf9",
+"today": "109eadc4bff492069308e55751cdcdb8cfcfda3bcf5b2418c1d97dfd5bb6ecf9",
+"edits": []
+},
+"art:24": {
+"adopted": "c1f58e4c29330a181b17ecee61cc15213222eec744c87b9d40a9a0546d5c13b1",
+"today": "c1f58e4c29330a181b17ecee61cc15213222eec744c87b9d40a9a0546d5c13b1",
+"edits": []
+},
+"art:25": {
+"adopted": "8bcef97da90debd7b1af5247483585439ee479fbe35860e4505fc154004b4137",
+"today": "8bcef97da90debd7b1af5247483585439ee479fbe35860e4505fc154004b4137",
+"edits": []
+},
+"art:26": {
+"adopted": "0dd8c5b109d8fa2e6b33e19af7c8aff513b2f03f54014264693673377f47a186",
+"today": "4244772067d5d0c9932f97f1cc06a4349d972e689531e1f6b0b2e506f024c6ca",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:vowel",
+"pos": 185,
+"old": "आफ्नो",
+"new": "आफ्नो◌े",
+"day": 20810500
+}
+]
+},
+"art:27": {
+"adopted": "5cbda96757190ecf37cee456f4fe93b8df21e7e320265c205bffca3f995f5963",
+"today": "5cbda96757190ecf37cee456f4fe93b8df21e7e320265c205bffca3f995f5963",
+"edits": []
+},
+"art:28": {
+"adopted": "267c33f125e838004905add41807483f9083c38be110586c4bcf51d8af2f001b",
+"today": "18e8d66c89f7e25e2d4d3856bc0d42d41ed5b73c56607dcccd62173631b9f2c3",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 154,
+"old": "तथ्यांक,",
+"new": "तथ्याङ्क,",
+"day": 20810500
+}
+]
+},
+"art:29": {
+"adopted": "0780f373358c22efb184c2458a4bf2ad6e3fdf80a99950f3be437ebf431eda17",
+"today": "0780f373358c22efb184c2458a4bf2ad6e3fdf80a99950f3be437ebf431eda17",
+"edits": []
+},
+"art:30": {
+"adopted": "27188e18b55eebb661d6d7e89648e160655c6546a311655538555a22e3b3989b",
+"today": "c125816927a1f1323aced87b4e18563584b20728829659c13e10ceb2fddabbc6",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:vowel",
+"pos": 522,
+"old": "हु◌ुनेछ",
+"new": "हुनेछ",
+"day": 20810500
+}
+]
+},
+"art:31": {
+"adopted": "bdfc0f2281c8487e49456508871a3b9b34cc1b18acb272f5700df1cd06633e91",
+"today": "b8e18ff162df378f27df74fd3ccb2bf261befb46df77de2911ad68bd66dbfce8",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 563,
+"old": "अपांगता",
+"new": "अपाङ्गता",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 1009,
+"old": "अपांगता",
+"new": "अपाङ्गता",
+"day": 20810500
+}
+]
+},
+"art:32": {
+"adopted": "b6d2d120030714e59ab7a297edab48050fca2d6a9f964929b71fcee6c99d0957",
+"today": "b6d2d120030714e59ab7a297edab48050fca2d6a9f964929b71fcee6c99d0957",
+"edits": []
+},
+"art:33": {
+"adopted": "186a0a433250a54e464632c88d3cf199fe5216308d15673582c12e2e3d3fe8a1",
+"today": "35c46f83933f5a5a15d4913955f5cff7ac8214ca285741e347db1b28a11b6e7f",
+"edits": [
+{
+"src": "print1",
+"stage": "consol1",
+"kind": "print:space",
+"pos": 465,
+"old": "हुनेछ।",
+"new": "हुनेछ ।",
+"day": 20721116
+}
+]
+},
+"art:34": {
+"adopted": "963f9a6fc8e6f995668e8e31269055722d564cd422de4e988848e9c83db61080",
+"today": "963f9a6fc8e6f995668e8e31269055722d564cd422de4e988848e9c83db61080",
+"edits": []
+},
+"art:35": {
+"adopted": "c1cd87a419883647bb5a8c40111c0ac7daafe0b7957f5f17fc93ff13ca8015d3",
+"today": "e101043cb8da2b7c6666656873d4d80235ad400984e7d7601ecded4929ab2f16",
+"edits": [
+{
+"src": "print1",
+"stage": "consol1",
+"kind": "print:space",
+"pos": 816,
+"old": "हुनेछ।",
+"new": "हुनेछ ।",
+"day": 20721116
+}
+]
+},
+"art:36": {
+"adopted": "7932d5f4c9698936ade8d88789a665111eb678f866c54fff4dfe5eb28022795b",
+"today": "7932d5f4c9698936ade8d88789a665111eb678f866c54fff4dfe5eb28022795b",
+"edits": []
+},
+"art:37": {
+"adopted": "3b4c381944d5a28c2ddd726ce7fe67ed149e0816c4a6f8bc2af77a48b53e3b30",
+"today": "3b4c381944d5a28c2ddd726ce7fe67ed149e0816c4a6f8bc2af77a48b53e3b30",
+"edits": []
+},
+"art:38": {
+"adopted": "379c9efe7ea4816dd4780af63cd33f31c41f727bc8a27f1849dfc4711e9e4558",
+"today": "ea80af62f620d65b6d7401d09a55c7c035e81fc0016d85993724e342b0f97404",
+"edits": [
+{
+"src": "print1",
+"stage": "consol1",
+"kind": "print:space",
+"pos": 1825,
+"old": "हुनेछ।",
+"new": "हुनेछ ।",
+"day": 20721116
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 85,
+"old": "लैंगिक",
+"new": "लैंङ्गिक",
+"day": 20810500
+}
+]
+},
+"art:39": {
+"adopted": "e2cd874c6ff1ab6a2d34994317df62e8dd9d38f17740aec4ff55c00fa87d9541",
+"today": "a279699293051b217bf3e908e7293e6181f7527f577a49d591b6c8fd6b144f19",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 530,
+"old": "सर्वांगीण",
+"new": "सर्वाङ्गीण",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 2536,
+"old": "अपांगता",
+"new": "अपाङ्गता",
+"day": 20810500
+}
+]
+},
+"art:40": {
+"adopted": "b324078caafc85eb1e889c88357854c0a2e7d1d9f135e45d94aad245eccfd745",
+"today": "89443f8d0ff1086534334160bdbe18e7e939c884343a56cc856c2c2328c3d845",
+"edits": [
+{
+"src": "print1",
+"stage": "consol1",
+"kind": "print:space",
+"pos": 633,
+"old": "गरिनेछ।",
+"new": "गरिनेछ ।",
+"day": 20721116
+}
+]
+},
+"art:41": {
+"adopted": "52ef553cd5c0d6dfea26260189e34b3ea7e3ba18aad9d593d6e83c03f7a2a19a",
+"today": "52ef553cd5c0d6dfea26260189e34b3ea7e3ba18aad9d593d6e83c03f7a2a19a",
+"edits": []
+},
+"art:42": {
+"adopted": "fe7d198838fed4f6db3dee34312b352c06dea7d9e56e5fb3a4fe859685767a53",
+"today": "9b6dfdf767c4bf8d617b50b70e9f063da9013bd34a70cecea61b7a0c02b32573",
+"edits": [
+{
+"src": "amd1",
+"stage": "1st-s2",
+"kind": "replace_clause",
+"pos": 51,
+"old": "(१) सामाजिक रुपले पछाडि परेका महिला, दलित, आदिवासी, आदिवासी जनजाति, मधेशी, थारु, अल्पसंख्यक, अपांगता भएका व्यक्ति, सीमान्तीकृत, मुस्लिम, पिछडा वर्ग, लैंगिक तथा यौनिक अल्पसंख्यक, युवा, किसान, श्रमिक, उत्पीडित वा पिछडिएको क्षेत्रका नागरिक तथा आर्थिकरुपले विपन्न खस आर्यलाई समावेशी सिद्धान्तका आधारमा राज्यका निकायमा सहभागिताको हक हुनेछ ।",
+"new": "(१) आर्थिक, सामाजिक वा शैक्षिक दृष्टिले पछाडि परेका महिला, दलित, आदिवासी जनजाती, मधेशी, थारु, मुस्लिम, पिछडावर्ग, अल्पसंख्यक, सीमान्तीकृत, अपाङ्गता भएका व्यक्ति, लैंङ्गिक तथा यौनिक अल्पसंख्यक, किसान, श्रमिक, उत्पीडित वा पिछडिएको क्षेत्रका नागरिक तथा आर्थिक रुपले विपन्न खस आर्यलाई समानुपातिक समावेशी सिद्धान्तका आधारमा राज्यका निकायमा सहभागिताको हक हुनेछ ।",
+"day": 20721116
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 238,
+"old": "जनजाती,",
+"new": "जनजाति,",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 258,
+"old": "मधेशी,",
+"new": "मधेसी,",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 275,
+"old": "थारु,",
+"new": "थारू,",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 722,
+"old": "रुपले",
+"new": "रूपले",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 892,
+"old": "राज्यका",
+"new": "राज्यको",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 974,
+"old": "हुनेछ ।",
+"new": "हुनेछ।",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 1516,
+"old": "अपांगता",
+"new": "अपाङ्गता",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 2949,
+"old": "अपांगता",
+"new": "अपाङ्गता",
+"day": 20810500
+}
+]
+},
+"art:43": {
+"adopted": "71c0db204ea3bbdedb24b24d58fa3f901195df1347224c34599ff72fda9d0354",
+"today": "2eaa0bf0f7469424f37141c11a83705eae481d8089b902f88c64493dc9fde096",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 233,
+"old": "अपांगता",
+"new": "अपाङ्गता",
+"day": 20810500
+}
+]
+},
+"art:44": {
+"adopted": "dd9847fc520a4f2ed923ae4dd6436b039a6cb6c067ac0fd46d28ca0e91621478",
+"today": "dd9847fc520a4f2ed923ae4dd6436b039a6cb6c067ac0fd46d28ca0e91621478",
+"edits": []
+},
+"art:45": {
+"adopted": "5c5fa571b462451773dbe68203ceb39365ed7e0314f682993e10395338984fec",
+"today": "5c5fa571b462451773dbe68203ceb39365ed7e0314f682993e10395338984fec",
+"edits": []
+},
+"art:46": {
+"adopted": "d5b1756e4a21e339d30caf19f6a2fe62da2639136e4ccd9873542795371832c1",
+"today": "d5b1756e4a21e339d30caf19f6a2fe62da2639136e4ccd9873542795371832c1",
+"edits": []
+},
+"art:47": {
+"adopted": "c36f2e187e7c7e13b8306dfa3bf14f5644f24b19e51d3041982647e5fc9545d6",
+"today": "c36f2e187e7c7e13b8306dfa3bf14f5644f24b19e51d3041982647e5fc9545d6",
+"edits": []
+},
+"art:48": {
+"adopted": "d6c0957024c5516a9c9ba19ce19194b857621530e4bb53f311a16a294054065a",
+"today": "d6c0957024c5516a9c9ba19ce19194b857621530e4bb53f311a16a294054065a",
+"edits": []
+},
+"art:49": {
+"adopted": "00e5f1c98fb1ca5246083938a8eb8ccd213f9f7e885469775175640774d48725",
+"today": "979f8fa432b94c404b2e1fd89b08859af3129dd5d5291d3e9a7fd95ac63d526f",
+"edits": [
+{
+"src": "print1",
+"stage": "consol1",
+"kind": "print:space",
+"pos": 668,
+"old": "गराउनेछ।",
+"new": "गराउनेछ ।",
+"day": 20721116
+}
+]
+},
+"art:50": {
+"adopted": "e131d4f97cfbbe5fd12312ef09e73385e58ef35fb91411c876b5afd26e382932",
+"today": "b0519304c6a27483184ad09445f28003c4cd384aef97f62e8e6247dea5643e02",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 584,
+"old": "लैंगिक",
+"new": "लैंङ्गिक",
+"day": 20810500
+}
+]
+},
+"art:51": {
+"adopted": "4f7bb34abe198b321c2717a2fa513cdd14d00aa898561d37add64b88a3d3676e",
+"today": "eb26ee265b7140be01d734e4cd234a4ebbc3770a041f2ddf35f1cfd4cce41ada",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 1326,
+"old": "सर्वांगीण",
+"new": "सर्वाङ्गीण",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 7935,
+"old": "सर्वांगीण",
+"new": "सर्वाङ्गीण",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 16234,
+"old": "तथ्यांकलाई",
+"new": "तथ्याङ्कलाई",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 20140,
+"old": "पुनस्र्थापना",
+"new": "पुनर्स्थापना",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 25527,
+"old": "अपांगता",
+"new": "अपाङ्गता",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 29078,
+"old": "मूल्यांकन",
+"new": "मूल्याङ्कन",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:vowel",
+"pos": 29166,
+"old": "सर्वा◌ेत्तम",
+"new": "सर्वोत्तम",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 30524,
+"old": "सर्वांगीण",
+"new": "सर्वाङ्गीण",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 32938,
+"old": "लिंग,",
+"new": "लिङ्ग,",
+"day": 20810500
+}
+]
+},
+"art:52": {
+"adopted": "01a5964884da0a5a9e457a18c5975a8beba457ebb5533d64dffb7dc8d98d6b91",
+"today": "01a5964884da0a5a9e457a18c5975a8beba457ebb5533d64dffb7dc8d98d6b91",
+"edits": []
+},
+"art:53": {
+"adopted": "36f68263f41f9943350506a2bc009a98aa1b7d2fa6ec731dd9316bec5a78493c",
+"today": "36f68263f41f9943350506a2bc009a98aa1b7d2fa6ec731dd9316bec5a78493c",
+"edits": []
+},
+"art:54": {
+"adopted": "f533099523a4dc230fa8037fd4a4f497195c94244150b8eb750a326c5ba63386",
+"today": "ee0c3452c36819e3d98c20445b354406fd9fea56ed40bc0afa12c9418914e28c",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 346,
+"old": "मूल्यांकन",
+"new": "मूल्याङ्कन",
+"day": 20810500
+}
+]
+},
+"art:55": {
+"adopted": "2ad25e28f6126500a165b784d710312a6fb0374f4aa2e06c03b41f35ef1f0e76",
+"today": "2ad25e28f6126500a165b784d710312a6fb0374f4aa2e06c03b41f35ef1f0e76",
+"edits": []
+},
+"art:56": {
+"adopted": "ab8f5f377655fdc7af3f9a7cf4639e8ec74f8d99f4a558c13528969b201129fb",
+"today": "5cb83c5e6a09de39d7f69e99f26fd9855b4c7a4fc0baf48f18a9b64830eb8755",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 1858,
+"old": "सर्वांगीण",
+"new": "सर्वाङ्गीण",
+"day": 20810500
+}
+]
+},
+"art:57": {
+"adopted": "6d8a0f082b0ea0d58697794090bcba3751770627d8fffd52566bbd19cca8b57b",
+"today": "6d8a0f082b0ea0d58697794090bcba3751770627d8fffd52566bbd19cca8b57b",
+"edits": []
+},
+"art:58": {
+"adopted": "ca5c787b765d29cfe1234c708287e26b4b918660bc54de825ff1b4f5f134dd9f",
+"today": "ca5c787b765d29cfe1234c708287e26b4b918660bc54de825ff1b4f5f134dd9f",
+"edits": []
+},
+"art:59": {
+"adopted": "2a332ad3ff78025a24e2f890e8f19cf19c7c9f259db0338a192a6fc89da8461d",
+"today": "2a332ad3ff78025a24e2f890e8f19cf19c7c9f259db0338a192a6fc89da8461d",
+"edits": []
+},
+"art:60": {
+"adopted": "9f5e65c2389ce2a117414eb0226f0299841bf5bf4939cb8665a936ccdb789cb1",
+"today": "baea780177df802e03d3907416dbd3cbf7c73939ea6e6be589c98366f84f851a",
+"edits": [
+{
+"src": "print1",
+"stage": "consol1",
+"kind": "print:space",
+"pos": 1707,
+"old": "गर्नेछ।",
+"new": "गर्नेछ ।",
+"day": 20721116
+}
+]
+},
+"art:61": {
+"adopted": "2273601f07bf9718f6506790b84190403ce28a1e6cc47163fc727ff7665172af",
+"today": "2273601f07bf9718f6506790b84190403ce28a1e6cc47163fc727ff7665172af",
+"edits": []
+},
+"art:62": {
+"adopted": "c78d7f8c828e36163958a9a04265815bb15a30f1f32fb5f9600bbf424a304520",
+"today": "983f83f06f8380264fcd7e0a46b3a176e975f8a0ea7f71bfc363bbc8024280dd",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 1974,
+"old": "हुनेछ ।",
+"new": "हुनेछ।",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:vowel",
+"pos": 2729,
+"old": "रहेको◌े",
+"new": "रहेको",
+"day": 20810500
+}
+]
+},
+"art:63": {
+"adopted": "ea7f472393220593cccb8fd44ac44a3d097b707d7ca60d4625331cabb37399b2",
+"today": "9819ca3bb89ca306bd3fb074de646a81ac7029abb40d80264621e67d206d4f38",
+"edits": [
+{
+"src": "print1",
+"stage": "consol1",
+"kind": "print:circle",
+"pos": 374,
+"old": "अर्को",
+"new": "अर्क◌ो",
+"day": 20721116
+},
+{
+"src": "print2",
+"stage": "consol2",
+"kind": "print:circle",
+"pos": 374,
+"old": "अर्क◌ो",
+"new": "अर्को",
+"day": 20770318
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 600,
+"old": "गर्नेछ ।",
+"new": "गर्नेछ।",
+"day": 20810500
+}
+]
+},
+"art:64": {
+"adopted": "6e75f48936714d1b8bb1bc196333f4b6a2a83383f8ee9a368ee035ca30d05783",
+"today": "6e75f48936714d1b8bb1bc196333f4b6a2a83383f8ee9a368ee035ca30d05783",
+"edits": []
+},
+"art:65": {
+"adopted": "1a97b513036df3f7ca5a0169efb0341258ac1f755b832a8653440c57fd872c66",
+"today": "1a97b513036df3f7ca5a0169efb0341258ac1f755b832a8653440c57fd872c66",
+"edits": []
+},
+"art:66": {
+"adopted": "473b59a55a62f357a1b113bee4ca7c58e9f67fbd751f8aff84033dc837b8c043",
+"today": "473b59a55a62f357a1b113bee4ca7c58e9f67fbd751f8aff84033dc837b8c043",
+"edits": []
+},
+"art:67": {
+"adopted": "8572412e91c590872f5c26d59cf7b2ad969ce373b644f48a47f61ebabad01ad9",
+"today": "fca1525fd9a2b65dd1a5cacbdcf43744248fb135393bb2125e09071921a7fc07",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:vowel",
+"pos": 528,
+"old": "रहेको◌े",
+"new": "रहेको",
+"day": 20810500
+}
+]
+},
+"art:68": {
+"adopted": "81763b6acb51f071cad3601505f791e039c38dc4210e5e963d2b26caa1598178",
+"today": "81763b6acb51f071cad3601505f791e039c38dc4210e5e963d2b26caa1598178",
+"edits": []
+},
+"art:69": {
+"adopted": "38a8f454acecf519aca109163fc8619ae83c7bba395590621cf7c24538ec00b4",
+"today": "38a8f454acecf519aca109163fc8619ae83c7bba395590621cf7c24538ec00b4",
+"edits": []
+},
+"art:70": {
+"adopted": "0599a75591ba2eabdfc3fe20f82dca635aae75cc2845022f735155b92d7523d0",
+"today": "cdbaef640bdd07f4c5f85dd56baa50db5e3808ba87aea63293c20a9531c3f4e9",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 92,
+"old": "लिंग",
+"new": "लिङ्ग",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 324,
+"old": "लिंग",
+"new": "लिङ्ग",
+"day": 20810500
+}
+]
+},
+"art:71": {
+"adopted": "ac7e3e6de889cf03f076dec1b45e133e63efa2c81355cb95650a56a074f08645",
+"today": "ac7e3e6de889cf03f076dec1b45e133e63efa2c81355cb95650a56a074f08645",
+"edits": []
+},
+"art:72": {
+"adopted": "b5776154e706995f8c208c0198e1641ebecf68a266e3807e837f103d77594538",
+"today": "b5776154e706995f8c208c0198e1641ebecf68a266e3807e837f103d77594538",
+"edits": []
+},
+"art:73": {
+"adopted": "0c835e747141084c0a04892bb4c330deafd232e6768212a23862beab2ceb0bba",
+"today": "0c835e747141084c0a04892bb4c330deafd232e6768212a23862beab2ceb0bba",
+"edits": []
+},
+"art:74": {
+"adopted": "6ce75477763f4bc937a25ae732449837e53726c1f19f00df0f4ba4e11fd64caf",
+"today": "6ce75477763f4bc937a25ae732449837e53726c1f19f00df0f4ba4e11fd64caf",
+"edits": []
+},
+"art:75": {
+"adopted": "7ab0fe76861f388cf52e73c26c01755c3904c2c8b03e0506c9435bf2aa52098f",
+"today": "7ab0fe76861f388cf52e73c26c01755c3904c2c8b03e0506c9435bf2aa52098f",
+"edits": []
+},
+"art:76": {
+"adopted": "ae179fc8f99685d145ddc96b36e47beaba5660a2fc7c69acafe2b9ae1751a16e",
+"today": "f56508776d500d9ab3b92a6915fa6d4e543633960cc26c8dc49ed5cdbfff14d3",
+"edits": [
+{
+"src": "print2",
+"stage": "consol2",
+"kind": "print:circle",
+"pos": 5029,
+"old": "मन्त्रिपरिषद◌् गठन",
+"new": "मन्त्रिपरिषद्गठन",
+"day": 20770318
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 4749,
+"old": "संघीय संसदका",
+"new": "संघीयसंसदका",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 5028,
+"old": "मन्त्रिपरिषद्गठन",
+"new": "मन्त्रिपरिषद गठन",
+"day": 20810500
+}
+]
+},
+"art:77": {
+"adopted": "5f32cce5b4420adf7a8ad38a2e08ec115c4c1f33fbaa8375b7f448438d968838",
+"today": "5f32cce5b4420adf7a8ad38a2e08ec115c4c1f33fbaa8375b7f448438d968838",
+"edits": []
+},
+"art:78": {
+"adopted": "bfcd5b238690e2fa03bc7f60c8f1c839729e449e3bd91b25d1a68aec53e2ba8d",
+"today": "bfcd5b238690e2fa03bc7f60c8f1c839729e449e3bd91b25d1a68aec53e2ba8d",
+"edits": []
+},
+"art:79": {
+"adopted": "1de03c65dd66e66e3a04a540a4f805a621cf57965bb751b49ef0d4a695eae00e",
+"today": "1de03c65dd66e66e3a04a540a4f805a621cf57965bb751b49ef0d4a695eae00e",
+"edits": []
+},
+"art:80": {
+"adopted": "70f6a34a4d8fc3cbe43b9165846b6b9a96827a3f188910fec5f381a9d5f91768",
+"today": "70f6a34a4d8fc3cbe43b9165846b6b9a96827a3f188910fec5f381a9d5f91768",
+"edits": []
+},
+"art:81": {
+"adopted": "b407b66e0ef2f625162ce888087cd1383f10ba0d334377dfa320f1ef192c83e4",
+"today": "b407b66e0ef2f625162ce888087cd1383f10ba0d334377dfa320f1ef192c83e4",
+"edits": []
+},
+"art:82": {
+"adopted": "8e80b061c5ac55d947a06bb6f99d583b78b60b34c668ec7d7f3d2cb89618f6e8",
+"today": "8e80b061c5ac55d947a06bb6f99d583b78b60b34c668ec7d7f3d2cb89618f6e8",
+"edits": []
+},
+"art:83": {
+"adopted": "71dbcb4d29f3a55d6b5a74c45568c678e46a02d90e0e2923297d8162bdee7c68",
+"today": "71dbcb4d29f3a55d6b5a74c45568c678e46a02d90e0e2923297d8162bdee7c68",
+"edits": []
+},
+"art:84": {
+"adopted": "46b80be040bd92a69a2be7750d95301ab8ee345b065e5ee63c6a94207d328b88",
+"today": "bb4dd6a1a7746547865286a345cacd1251a85565d1c2d2f2f350199dbe58da39",
+"edits": [
+{
+"src": "amd1",
+"stage": "1st-s3",
+"kind": "replace_words",
+"pos": 259,
+"old": "भूगोल र जनसंख्या आधारमा",
+"new": "जनसंख्या र भौगोलिक अनुकुलता तथा विशिष्टताका आधारमा",
+"amendment_quotes_old_as": "भूगोल र जनसंख्याको आधारमा",
+"day": 20721116
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 345,
+"old": "विशिष्टताका",
+"new": "विशिष्टता",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 2641,
+"old": "अपांगता",
+"new": "अपाङ्गता",
+"day": 20810500
+}
+]
+},
+"art:85": {
+"adopted": "cee41516d633012dfb3ef45a13f4b37f210bdf3f5f227e1cf9f97903b43bef9d",
+"today": "f5809db46eaa8ed3486112ed4f2e72739895279afa83ffe3b58733324399a710",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 429,
+"old": "संकटकालीन",
+"new": "सङ्कटकालीन",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 929,
+"old": "संकटकालीन",
+"new": "सङ्कटकालीन",
+"day": 20810500
+}
+]
+},
+"art:86": {
+"adopted": "2162bd24b7ef0a92ed882024d75319f00da2e40c188a85c58f345c89e71f9787",
+"today": "a96a12e9576b1fdb0024753e87702c57c93867e4e8975bde223791416b129f57",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 1198,
+"old": "अपांगता",
+"new": "अपाङ्गता",
+"day": 20810500
+}
+]
+},
+"art:87": {
+"adopted": "2d46e033dcca4286f57d53fb5bc0ddd2b4e8d647497084cb54e490129dbc57d7",
+"today": "2d46e033dcca4286f57d53fb5bc0ddd2b4e8d647497084cb54e490129dbc57d7",
+"edits": []
+},
+"art:88": {
+"adopted": "982e8ad169a2cbbe91a6015fe599c54752ab99a8bab57a6d6453b39fda3702aa",
+"today": "982e8ad169a2cbbe91a6015fe599c54752ab99a8bab57a6d6453b39fda3702aa",
+"edits": []
+},
+"art:89": {
+"adopted": "c285b96391d8023467253bf90a9dadb1dcaa0b418f3b9ed47e4e413a19b861d8",
+"today": "c285b96391d8023467253bf90a9dadb1dcaa0b418f3b9ed47e4e413a19b861d8",
+"edits": []
+},
+"art:90": {
+"adopted": "4c2738fffeef3c5273b92614789f185b665d45ac00de0472661787d7f46a3f97",
+"today": "7d7bb6ec3d5c4760199194fe3c80c4da56de823fc688935bc0a54e7d07159b86",
+"edits": [
+{
+"src": "print2",
+"stage": "consol2",
+"kind": "print:circle",
+"pos": 372,
+"old": "सर्व◌ोच्च",
+"new": "सर्वोच्च",
+"day": 20770318
+}
+]
+},
+"art:91": {
+"adopted": "efd6b33c855bb357052a211c43a9fdf7e98c5ee1f9de09edb66521164d08b87f",
+"today": "efd6b33c855bb357052a211c43a9fdf7e98c5ee1f9de09edb66521164d08b87f",
+"edits": []
+},
+"art:92": {
+"adopted": "b317c628e18bcfff20fe9a331adb82c0461c7f31ab6abec2597f0ea34b7b38c0",
+"today": "b317c628e18bcfff20fe9a331adb82c0461c7f31ab6abec2597f0ea34b7b38c0",
+"edits": []
+},
+"art:93": {
+"adopted": "31487d8778148f6a6276b9a66c8a944569ddbb40b3870de83f5646dfe7ec8812",
+"today": "31487d8778148f6a6276b9a66c8a944569ddbb40b3870de83f5646dfe7ec8812",
+"edits": []
+},
+"art:94": {
+"adopted": "6aa5e77d409db48de3e99a072f09e243c5914b59667e3f0d37e3490c3bcdc4ba",
+"today": "6aa5e77d409db48de3e99a072f09e243c5914b59667e3f0d37e3490c3bcdc4ba",
+"edits": []
+},
+"art:95": {
+"adopted": "c7fc13f69ac4bf35842e51479fb5ad423878bc205718c0c2e575c6fb9230b82b",
+"today": "c7fc13f69ac4bf35842e51479fb5ad423878bc205718c0c2e575c6fb9230b82b",
+"edits": []
+},
+"art:96": {
+"adopted": "838088605136db3e42385e9bb1779384b40c3c648aafeaaa4491a0f44807cb42",
+"today": "838088605136db3e42385e9bb1779384b40c3c648aafeaaa4491a0f44807cb42",
+"edits": []
+},
+"art:97": {
+"adopted": "06c7d724b9040475229c690d6079f0414a654a4e465befcc3c7fc59a1fe9641f",
+"today": "4a90309a85a03cecfa8fe0c33c39f4d67b81f3dce2c2df8a30e4bf378f676247",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 1261,
+"old": " रहनेछन् ",
+"new": " रहने छन् ",
+"day": 20810500
+}
+]
+},
+"art:98": {
+"adopted": "dd594654a4d701bd97478d0653485b571062a8ee66218b07b5afa15ef27f9250",
+"today": "dd594654a4d701bd97478d0653485b571062a8ee66218b07b5afa15ef27f9250",
+"edits": []
+},
+"art:99": {
+"adopted": "d3b0c85e7db6492344fda6ed373b99d103c0983ef2edf664199bf00f99f72fd8",
+"today": "d3b0c85e7db6492344fda6ed373b99d103c0983ef2edf664199bf00f99f72fd8",
+"edits": []
+},
+"art:100": {
+"adopted": "4be6df05d5405a505ee3ed3c39fe39862d319019a5379b98f75d3826093ec67e",
+"today": "4be6df05d5405a505ee3ed3c39fe39862d319019a5379b98f75d3826093ec67e",
+"edits": []
+},
+"art:101": {
+"adopted": "17d1c4915e341a3d49f6f8b5fc21a77102e8d0bf8ed23ccafac6f0d42b98c01e",
+"today": "17d1c4915e341a3d49f6f8b5fc21a77102e8d0bf8ed23ccafac6f0d42b98c01e",
+"edits": []
+},
+"art:102": {
+"adopted": "e34211fbf9d055190be8f7bc493a976e05f0194241ad6ff7729553b3c709cbe8",
+"today": "e34211fbf9d055190be8f7bc493a976e05f0194241ad6ff7729553b3c709cbe8",
+"edits": []
+},
+"art:103": {
+"adopted": "366c997a3f16d20addb0d4880660e57c76d5c3de3cd4be28686d2e1e06feb275",
+"today": "366c997a3f16d20addb0d4880660e57c76d5c3de3cd4be28686d2e1e06feb275",
+"edits": []
+},
+"art:104": {
+"adopted": "e18e17d7ca41dc8444ec34bb621edf627a32ac8170e20de3a2f06c518bda2369",
+"today": "249391e7f2a705afe75e279de28c3a99ba318e61c95757ba2c3b6fde747a993c",
+"edits": [
+{
+"src": "print2",
+"stage": "consol2",
+"kind": "print:circle",
+"pos": 674,
+"old": "आफ◌ै",
+"new": "आफै",
+"day": 20770318
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 674,
+"old": "आफै",
+"new": "आफं◌ै",
+"day": 20810500
+}
+]
+},
+"art:105": {
+"adopted": "62b39d84f63f3cacdf53686c455244a5420d6a0c89aea5f7bd24fbc2456ee8d4",
+"today": "62b39d84f63f3cacdf53686c455244a5420d6a0c89aea5f7bd24fbc2456ee8d4",
+"edits": []
+},
+"art:106": {
+"adopted": "602e7fda937d179c47334e57d65642ed66b5cd587b4ffa9b6558e21f8850cd40",
+"today": "602e7fda937d179c47334e57d65642ed66b5cd587b4ffa9b6558e21f8850cd40",
+"edits": []
+},
+"art:107": {
+"adopted": "c717ba55fc232c1b767c36d54a82d95499fb7770a62da5e7713a898084f9d83f",
+"today": "c717ba55fc232c1b767c36d54a82d95499fb7770a62da5e7713a898084f9d83f",
+"edits": []
+},
+"art:108": {
+"adopted": "b43936119263671be1624ccae5c46a8ae9a32ee4308311322e3f973a53465f62",
+"today": "b43936119263671be1624ccae5c46a8ae9a32ee4308311322e3f973a53465f62",
+"edits": []
+},
+"art:109": {
+"adopted": "71b78eaa931c3dcd33a1ef3194f9c3d6dc0c6914da8b26a80d243da0e50a7998",
+"today": "71b78eaa931c3dcd33a1ef3194f9c3d6dc0c6914da8b26a80d243da0e50a7998",
+"edits": []
+},
+"art:110": {
+"adopted": "7d3d3b1105a41e19e6b02b21a4ff53e59782d7a5511138030336931669311a7f",
+"today": "7d3d3b1105a41e19e6b02b21a4ff53e59782d7a5511138030336931669311a7f",
+"edits": []
+},
+"art:111": {
+"adopted": "9c01798659f1b060d4debba912c77a6544a8e5d74ec4d1c03067db9b249f2216",
+"today": "9c01798659f1b060d4debba912c77a6544a8e5d74ec4d1c03067db9b249f2216",
+"edits": []
+},
+"art:112": {
+"adopted": "32775fcc76c36f7943d2be5c96a3a2f580de0651d8f9efca635d526f8c1dc8be",
+"today": "32775fcc76c36f7943d2be5c96a3a2f580de0651d8f9efca635d526f8c1dc8be",
+"edits": []
+},
+"art:113": {
+"adopted": "a767e2d08a13ae4c361d1376d7bdc59798cc057f9b25b449e99c68eefbf71e32",
+"today": "5a935f7af790c107057e9ad284db9034fd55450de8abfe8d249fc560a92d0012",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:vowel",
+"pos": 1893,
+"old": "त्यस्तो◌े",
+"new": "त्यस्तो",
+"day": 20810500
+}
+]
+},
+"art:114": {
+"adopted": "98e776985978bc73e3391fbdf21f1bc59e830fec61846149bbec95ed4680197e",
+"today": "36fdef0313c8dc3f9c8126101c896faf23b9d0d7ac0b01525d40e086c2e73b97",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:dash",
+"pos": 691,
+"old": "अध्यादेश,–",
+"new": "अध्यादेश,-",
+"day": 20810500
+}
+]
+},
+"art:115": {
+"adopted": "228f60465eb1a1d8239e6e52e46f1c5359e6eb3745d74c7788060263691c5aab",
+"today": "228f60465eb1a1d8239e6e52e46f1c5359e6eb3745d74c7788060263691c5aab",
+"edits": []
+},
+"art:116": {
+"adopted": "941d9149fcc673d10e77f4d7c8a882a3b6f909d8bbd458a02162d4a5ea58566c",
+"today": "941d9149fcc673d10e77f4d7c8a882a3b6f909d8bbd458a02162d4a5ea58566c",
+"edits": []
+},
+"art:117": {
+"adopted": "ede2e7346b783eb8704485cfc8eda1b67c2cb664f944e5a0fe61863f23f530f0",
+"today": "ede2e7346b783eb8704485cfc8eda1b67c2cb664f944e5a0fe61863f23f530f0",
+"edits": []
+},
+"art:118": {
+"adopted": "0ff75b14dfa07d7d020879d58634645c1773b08de1a0f6b52d9ddeceebf5f419",
+"today": "0ff75b14dfa07d7d020879d58634645c1773b08de1a0f6b52d9ddeceebf5f419",
+"edits": []
+},
+"art:119": {
+"adopted": "201071f1e1fbd25e5216fffeeb791528eced2e0520da67e6caac1edd65f00b7e",
+"today": "201071f1e1fbd25e5216fffeeb791528eced2e0520da67e6caac1edd65f00b7e",
+"edits": []
+},
+"art:120": {
+"adopted": "4b12c0f6ec6eba527d0cb89d278ace40abb7176de2ce73fa8da379483c1be017",
+"today": "4b12c0f6ec6eba527d0cb89d278ace40abb7176de2ce73fa8da379483c1be017",
+"edits": []
+},
+"art:121": {
+"adopted": "936ff587acb15f40d6af2d6d4c608e034649111300e4c6baa6ad88493ee71816",
+"today": "936ff587acb15f40d6af2d6d4c608e034649111300e4c6baa6ad88493ee71816",
+"edits": []
+},
+"art:122": {
+"adopted": "bc445d6755654a0c4b4fa9c8578d24b00bb6b92c56e3a28e60a2b85d2decf6c3",
+"today": "bc445d6755654a0c4b4fa9c8578d24b00bb6b92c56e3a28e60a2b85d2decf6c3",
+"edits": []
+},
+"art:123": {
+"adopted": "e3ce4332c6b54b31fbe00e1a0d10ab2e179aab47b3580326ea3aecb6f4ae6281",
+"today": "e03ebed0e18fad14ffdbe51a2a54da727d9f08219ea7908ca648f247170cb994",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 343,
+"old": "संकटको",
+"new": "सङ्कटको",
+"day": 20810500
+}
+]
+},
+"art:124": {
+"adopted": "376b2c4346e453ebbe5a682067d151b727eb6b377d86acf7c58c1a77c18deb7e",
+"today": "376b2c4346e453ebbe5a682067d151b727eb6b377d86acf7c58c1a77c18deb7e",
+"edits": []
+},
+"art:125": {
+"adopted": "f08a8f796f075a87c1c00629741a49108b540b8ceb36c7e989efcd065698cda3",
+"today": "f08a8f796f075a87c1c00629741a49108b540b8ceb36c7e989efcd065698cda3",
+"edits": []
+},
+"art:126": {
+"adopted": "26177127350800b5c179e5200c2752dcda7fe69c67590d3cf44e2567892069db",
+"today": "26177127350800b5c179e5200c2752dcda7fe69c67590d3cf44e2567892069db",
+"edits": []
+},
+"art:127": {
+"adopted": "7e5e94aff6eef15871d336c0d9c5275206e9f2bb6e45650da0b0e56cc5b16cc0",
+"today": "7e5e94aff6eef15871d336c0d9c5275206e9f2bb6e45650da0b0e56cc5b16cc0",
+"edits": []
+},
+"art:128": {
+"adopted": "9010913adcb0097cb699904286b8399632a5a92f250ac7170dc99bcaee6386c8",
+"today": "9010913adcb0097cb699904286b8399632a5a92f250ac7170dc99bcaee6386c8",
+"edits": []
+},
+"art:129": {
+"adopted": "12ec243beb329d38d4a3650689c6a17b1b429c864db394e6213edcb69cfce4ca",
+"today": "12ec243beb329d38d4a3650689c6a17b1b429c864db394e6213edcb69cfce4ca",
+"edits": []
+},
+"art:130": {
+"adopted": "6309207d8fff0b7b140981130f831fd06c4b00c3eeef71bb32ccf63afbe523ed",
+"today": "9e6855c307c268c60aff50789e5f6935021034fc5b2858bb7f50c1fa52f51495",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 2076,
+"old": "संकटकालीन",
+"new": "सङ्कटकालीन",
+"day": 20810500
+}
+]
+},
+"art:131": {
+"adopted": "e985a20b35b97df6bbe6cde26ec1e72853755f0b45803732a0ad64640df3cf93",
+"today": "e985a20b35b97df6bbe6cde26ec1e72853755f0b45803732a0ad64640df3cf93",
+"edits": []
+},
+"art:132": {
+"adopted": "55191b2d439f627fc9d0ccb56d36506aab37158e95f6fad31a8f8d5f5d041e7b",
+"today": "55191b2d439f627fc9d0ccb56d36506aab37158e95f6fad31a8f8d5f5d041e7b",
+"edits": []
+},
+"art:133": {
+"adopted": "9ce521f13c9fbb1ee5424392e957abf83cdc91bf5bb6ce00b05b400f2e8f5781",
+"today": "9ce521f13c9fbb1ee5424392e957abf83cdc91bf5bb6ce00b05b400f2e8f5781",
+"edits": []
+},
+"art:134": {
+"adopted": "b4c1a398eb2f871fd5df096d477951b032a8c5422b7681d8b3bdb38da9875746",
+"today": "b4c1a398eb2f871fd5df096d477951b032a8c5422b7681d8b3bdb38da9875746",
+"edits": []
+},
+"art:135": {
+"adopted": "f06c7383d8b0469097122c4e981a4c65e9fcb27d1cf1b3ceeff731274055fdea",
+"today": "f06c7383d8b0469097122c4e981a4c65e9fcb27d1cf1b3ceeff731274055fdea",
+"edits": []
+},
+"art:136": {
+"adopted": "32426245b07fee2212c19a6bc5b610d4168c0d10a858bc77c3d1b529d590bf62",
+"today": "32426245b07fee2212c19a6bc5b610d4168c0d10a858bc77c3d1b529d590bf62",
+"edits": []
+},
+"art:137": {
+"adopted": "db99be56b88516ede9fc49289cda90bd4f2dace36d10b0f657db6bf7fcccf83a",
+"today": "db99be56b88516ede9fc49289cda90bd4f2dace36d10b0f657db6bf7fcccf83a",
+"edits": []
+},
+"art:138": {
+"adopted": "efe03294d8f3b4d36377fd4f81d133f71e54e4492e7d67011233b49d26ab8227",
+"today": "efe03294d8f3b4d36377fd4f81d133f71e54e4492e7d67011233b49d26ab8227",
+"edits": []
+},
+"art:139": {
+"adopted": "b12bd0e58d21013d9d131000ed77cee4dc096d1c28ef75b56f5a561e4960b862",
+"today": "b12bd0e58d21013d9d131000ed77cee4dc096d1c28ef75b56f5a561e4960b862",
+"edits": []
+},
+"art:140": {
+"adopted": "628d6678bdc630b62bf2bd7a4ba3dd4de923b4fa9bad363602f57b635213b47e",
+"today": "2187b0118adf98c87692c40e3fba114849309bb7cdd4f914ef977e9c2d4d3a83",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 2454,
+"old": "मूल्यांकनको",
+"new": "मूल्याङ्कनको",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 2891,
+"old": "मूल्यांकनको",
+"new": "मूल्याङ्कनको",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 3242,
+"old": "मूल्यांकन",
+"new": "मूल्याङ्कन",
+"day": 20810500
+}
+]
+},
+"art:141": {
+"adopted": "6aaca65de33dbe71e070cf3af1f6e82dd7866f99ab49d6f6608902655437e168",
+"today": "65c796e1cce53ebb5c58b7ea06e2f050e06b072c4761a8fbd63d80a5620677fc",
+"edits": [
+{
+"src": "print2",
+"stage": "consol2",
+"kind": "print:circle",
+"pos": 1094,
+"old": "निवृत्त◌िभरण",
+"new": "निवृत्तिभरण",
+"day": 20770318
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 1969,
+"old": "संकटकाल",
+"new": "सङ्कटकाल",
+"day": 20810500
+}
+]
+},
+"art:142": {
+"adopted": "5c5e53b0ce1719810a9c6468ac7e772bf3bf42bbb41cf7993ef05b31b70f44c2",
+"today": "5c5e53b0ce1719810a9c6468ac7e772bf3bf42bbb41cf7993ef05b31b70f44c2",
+"edits": []
+},
+"art:143": {
+"adopted": "550c840d678aab33ea2bdaf1ae3a6bdb46777eebf4f78e55a40df0f2cab75668",
+"today": "550c840d678aab33ea2bdaf1ae3a6bdb46777eebf4f78e55a40df0f2cab75668",
+"edits": []
+},
+"art:144": {
+"adopted": "fec1e5f41fce94693337db2ad98b3c88934a07402220577b95d57cf756d0fa04",
+"today": "fec1e5f41fce94693337db2ad98b3c88934a07402220577b95d57cf756d0fa04",
+"edits": []
+},
+"art:145": {
+"adopted": "6d7d482772d2b7d0481ebc2d5f0ed20dcd19c84880476735e88d10adfaf78a09",
+"today": "6d7d482772d2b7d0481ebc2d5f0ed20dcd19c84880476735e88d10adfaf78a09",
+"edits": []
+},
+"art:146": {
+"adopted": "41eef7f72e980593b7d398ef9f6f5d938532a0b148f80254df45337c8b1b3787",
+"today": "41eef7f72e980593b7d398ef9f6f5d938532a0b148f80254df45337c8b1b3787",
+"edits": []
+},
+"art:147": {
+"adopted": "e39849924318b71d116aa8e3281240bfc53325c2be624644ff7bb613448f048e",
+"today": "e39849924318b71d116aa8e3281240bfc53325c2be624644ff7bb613448f048e",
+"edits": []
+},
+"art:148": {
+"adopted": "52852d446d7ee6f918506119f274f02b2230949ddfb25a9cd3f75690acd4c7fa",
+"today": "52852d446d7ee6f918506119f274f02b2230949ddfb25a9cd3f75690acd4c7fa",
+"edits": []
+},
+"art:149": {
+"adopted": "f7e10ff1fcd49397ed6cd8e646bb84aeee95276f29e456e38432852cfd6cf0b5",
+"today": "422cea6363bc34857dff3de764e37c2111ad0151e1e029498443fcfcb0414c00",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 1172,
+"old": "मूल्यांकनको",
+"new": "मूल्याङ्कनको",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 4063,
+"old": "संकटकाल",
+"new": "सङ्कटकाल",
+"day": 20810500
+}
+]
+},
+"art:150": {
+"adopted": "53b0418f6c2906a0b94dbbed37e731b20b0ff20ed361fe1c6324b075529414fe",
+"today": "53b0418f6c2906a0b94dbbed37e731b20b0ff20ed361fe1c6324b075529414fe",
+"edits": []
+},
+"art:151": {
+"adopted": "52aead35917b44344326d0450fda31f67abcc0b39d6dceb5ff0cc5aaf36a5f6f",
+"today": "52aead35917b44344326d0450fda31f67abcc0b39d6dceb5ff0cc5aaf36a5f6f",
+"edits": []
+},
+"art:152": {
+"adopted": "27f7da470486823e908e7d360f1c284f70511c141b2aa4fdc77c6cbf15ab458b",
+"today": "27f7da470486823e908e7d360f1c284f70511c141b2aa4fdc77c6cbf15ab458b",
+"edits": []
+},
+"art:153": {
+"adopted": "ea69b839e1d973a90a1916086ebcabad5cb34ce313750dbfa04647e2a12e2ad6",
+"today": "46e7e107bf44bd5f81cd7b1b7fb8aa33f4d8e461fbb7471ffabb50a789bd324a",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 676,
+"old": "– अध्यक्ष",
+"new": "–अध्यक्ष",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 787,
+"old": "– सदस्य",
+"new": "–सदस्य",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 1121,
+"old": "कानूनविद् – सदस्य",
+"new": "कानूनविद्–सदस्य",
+"day": 20810500
+}
+]
+},
+"art:154": {
+"adopted": "b274d419d7266aac8e8b28fc9ed67fd452d07df92fe9f42c988fdd932011a60b",
+"today": "26632c8eff496197294432013cd9f7fe052f8d0a19f3ee6a3c2e1cc6da2b0349",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 1957,
+"old": "– अध्यक्ष",
+"new": "–अध्यक्ष",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 2068,
+"old": "– सदस्य",
+"new": "–सदस्य",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 2193,
+"old": "– सदस्य",
+"new": "–सदस्य",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 2282,
+"old": "– सदस्य",
+"new": "–सदस्य",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 2356,
+"old": "– सदस्य",
+"new": "–सदस्य",
+"day": 20810500
+}
+]
+},
+"art:155": {
+"adopted": "90cc3457a1b54866810838ec221749171af52f89ce0724294a3fd900708919e7",
+"today": "90cc3457a1b54866810838ec221749171af52f89ce0724294a3fd900708919e7",
+"edits": []
+},
+"art:156": {
+"adopted": "4f5375c64685eb8bbf01dadc87aa35811b294fca3b0158f38a0b0be22fdeb736",
+"today": "4f5375c64685eb8bbf01dadc87aa35811b294fca3b0158f38a0b0be22fdeb736",
+"edits": []
+},
+"art:157": {
+"adopted": "e1ffe325812da54522b3da0c3e866f9de55b63dcc1e33e34f5f1b01212a8fca7",
+"today": "be4bb29791220f0a89f3c208b3beb6b6f11163536d5a55016e982161eae75e7d",
+"edits": [
+{
+"src": "print2",
+"stage": "consol2",
+"kind": "print:circle",
+"pos": 325,
+"old": "नियुक्त◌ि",
+"new": "नियुक्ति",
+"day": 20770318
+}
+]
+},
+"art:158": {
+"adopted": "9a840de73709fc2b314c73f91ab286c85831f6d177186e97adfbabd9a9abdcf0",
+"today": "9a840de73709fc2b314c73f91ab286c85831f6d177186e97adfbabd9a9abdcf0",
+"edits": []
+},
+"art:159": {
+"adopted": "50fd49615719e630cfd71f507a505bd2382d9eb76ebedb8544089cafb89ac0d9",
+"today": "50fd49615719e630cfd71f507a505bd2382d9eb76ebedb8544089cafb89ac0d9",
+"edits": []
+},
+"art:160": {
+"adopted": "fb8db8bb549d3ad14541f5d9a5238e87d9cd058d74fe9c1a859d0729bf323fd1",
+"today": "fb8db8bb549d3ad14541f5d9a5238e87d9cd058d74fe9c1a859d0729bf323fd1",
+"edits": []
+},
+"art:161": {
+"adopted": "d637a6e08501bb6bdebb92a9bed5f055934042e1bf12a5c105a32077744978df",
+"today": "d637a6e08501bb6bdebb92a9bed5f055934042e1bf12a5c105a32077744978df",
+"edits": []
+},
+"art:162": {
+"adopted": "c4049b13c691a295f459affeddcf046e02c25bd4e3fddaa5385a28475dfae42a",
+"today": "c4049b13c691a295f459affeddcf046e02c25bd4e3fddaa5385a28475dfae42a",
+"edits": []
+},
+"art:163": {
+"adopted": "355010bc6f716d80f7afa1d9c0b1d5fc5c0d5b876fad9b5ceac4c8e5c512378e",
+"today": "355010bc6f716d80f7afa1d9c0b1d5fc5c0d5b876fad9b5ceac4c8e5c512378e",
+"edits": []
+},
+"art:164": {
+"adopted": "1bcee302980de849a73c6d201b395617f1e9eb0f524e6646e6f01a522d6da2cf",
+"today": "f0ff658f06bec55d8e8a41abbadc5e0f00c4c4f78ab75843ce4e217a31d13e4f",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:vowel",
+"pos": 333,
+"old": "भएको◌े,",
+"new": "भएको,",
+"day": 20810500
+}
+]
+},
+"art:165": {
+"adopted": "17ab864ed4a935bad9612886491545a7556e5aabe19019aaf4b84c092dea297b",
+"today": "17ab864ed4a935bad9612886491545a7556e5aabe19019aaf4b84c092dea297b",
+"edits": []
+},
+"art:166": {
+"adopted": "4013ec7a64f15e923d36d689fe13dc9a55fff7cd69b3c6db2d6312df99976af0",
+"today": "4013ec7a64f15e923d36d689fe13dc9a55fff7cd69b3c6db2d6312df99976af0",
+"edits": []
+},
+"art:167": {
+"adopted": "1acb9a3ade27452598f5e1e66a6d82c30f809319b65adac089b00f2d101af592",
+"today": "1acb9a3ade27452598f5e1e66a6d82c30f809319b65adac089b00f2d101af592",
+"edits": []
+},
+"art:168": {
+"adopted": "f15ec32702d643710467bdad81353b17004175faebb9b4002fd97cd75965c0d6",
+"today": "f15ec32702d643710467bdad81353b17004175faebb9b4002fd97cd75965c0d6",
+"edits": []
+},
+"art:169": {
+"adopted": "0629ff9f1afb22c9e89c17d910fa29cb2d772b0f050ba4f44a9acfe93fcf26e0",
+"today": "89f10de31f3c6cda9efe20f22201de7a89cc192bd980b7ca13b82013a9c615bd",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1277,
+"old": "(ख)",
+"new": "९ख)",
+"day": 20810500
+}
+]
+},
+"art:170": {
+"adopted": "2feefd57cc58c921cfc6a62a3b19fa14023cae96382f58cb82599eb6b9369798",
+"today": "2feefd57cc58c921cfc6a62a3b19fa14023cae96382f58cb82599eb6b9369798",
+"edits": []
+},
+"art:171": {
+"adopted": "d22b407cd3a0fdcd03b4727020c7d642de60182921843d7e00dcc57c7926911d",
+"today": "d22b407cd3a0fdcd03b4727020c7d642de60182921843d7e00dcc57c7926911d",
+"edits": []
+},
+"art:172": {
+"adopted": "eed59f4a80077f10ca4e4c9894d9e70042e230a632d66276c0134c4c0e300fec",
+"today": "eed59f4a80077f10ca4e4c9894d9e70042e230a632d66276c0134c4c0e300fec",
+"edits": []
+},
+"art:173": {
+"adopted": "3a3312e91a85ed7341953520bc29771be1fda6136400ba7bff796f6a4379d963",
+"today": "3a3312e91a85ed7341953520bc29771be1fda6136400ba7bff796f6a4379d963",
+"edits": []
+},
+"art:174": {
+"adopted": "c631de78461420e3afc0ab24bdd30ef928a3d1e62c6297c85b32f1e1a5639c34",
+"today": "c631de78461420e3afc0ab24bdd30ef928a3d1e62c6297c85b32f1e1a5639c34",
+"edits": []
+},
+"art:175": {
+"adopted": "608a5447aaf2c712ec2d0f32f139aedb1fab2781cd44a6460ef51b350a47a54f",
+"today": "608a5447aaf2c712ec2d0f32f139aedb1fab2781cd44a6460ef51b350a47a54f",
+"edits": []
+},
+"art:176": {
+"adopted": "72983ee93b33f34d62a25f7ded04e3bfaebb60077fabadcb705a8d478c396b32",
+"today": "1cf6f63e3db014163afc2354dcfab5c58a49dee0d2ce023fcbbc279440e985ac",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 4012,
+"old": "अपांगता",
+"new": "अपाङ्गता",
+"day": 20810500
+}
+]
+},
+"art:177": {
+"adopted": "70180b6a16c6e9887e826460fbf49657e78024eaee6f589ea7fac9736beaf1e2",
+"today": "42b62a922d298b6af42cf6c96c418cd36b3b255e2fde05c37bdd84a593a44a5f",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 464,
+"old": "संकटकालीन",
+"new": "सङ्कटकालीन",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 1002,
+"old": "संकटकालीन",
+"new": "सङ्कटकालीन",
+"day": 20810500
+}
+]
+},
+"art:178": {
+"adopted": "5f9282252a408c99be94d392cd0daad9cd33434db80ab095a39b41845418be9c",
+"today": "5f9282252a408c99be94d392cd0daad9cd33434db80ab095a39b41845418be9c",
+"edits": []
+},
+"art:179": {
+"adopted": "a97d66dbcecedfb3a8a1c7954c5c4633fe7bcc5925b9ac8937659e6ccd267592",
+"today": "a97d66dbcecedfb3a8a1c7954c5c4633fe7bcc5925b9ac8937659e6ccd267592",
+"edits": []
+},
+"art:180": {
+"adopted": "83d30a2dc7e3da6adc9a8ffeede423db7f10327c38ab5a28e778621fa2b3efb2",
+"today": "83d30a2dc7e3da6adc9a8ffeede423db7f10327c38ab5a28e778621fa2b3efb2",
+"edits": []
+},
+"art:181": {
+"adopted": "3153a10af8eb7b56dca9fce268ee3b72f6069ed26fadd38c8f1a3f0975ba0877",
+"today": "3153a10af8eb7b56dca9fce268ee3b72f6069ed26fadd38c8f1a3f0975ba0877",
+"edits": []
+},
+"art:182": {
+"adopted": "d63ca83c07786a12105f97ff100e66749315b766b3571804d2c8daed3dc8dc54",
+"today": "d63ca83c07786a12105f97ff100e66749315b766b3571804d2c8daed3dc8dc54",
+"edits": []
+},
+"art:183": {
+"adopted": "c8c31abcec34c1d96e0dbb978c14b6257138709661c8d11682bb4471c130e9e2",
+"today": "c8c31abcec34c1d96e0dbb978c14b6257138709661c8d11682bb4471c130e9e2",
+"edits": []
+},
+"art:184": {
+"adopted": "77926a22ecc9040a76e11bd9fdb999d8d40cd01794391860215bd0b68cbbc1b6",
+"today": "77926a22ecc9040a76e11bd9fdb999d8d40cd01794391860215bd0b68cbbc1b6",
+"edits": []
+},
+"art:185": {
+"adopted": "4c21cb4afe7b99df99fac1242d1ed10fb8245d79ad3bb09adebe5eee6d0ab3c7",
+"today": "4c21cb4afe7b99df99fac1242d1ed10fb8245d79ad3bb09adebe5eee6d0ab3c7",
+"edits": []
+},
+"art:186": {
+"adopted": "a699ae2b2487274713e836503f98662c30d7a02dc770d5ffeb6c66e192f85458",
+"today": "a699ae2b2487274713e836503f98662c30d7a02dc770d5ffeb6c66e192f85458",
+"edits": []
+},
+"art:187": {
+"adopted": "7cf036724b7d2e18ae3e7acbb098968ca5a6c5dfd06b6b1bbfc417ee305d9b28",
+"today": "32f9ad6bbec2f6f9b2d2bedc41ae7798cbb7bab478c20c11a71088bcc0c73944",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 1647,
+"old": "जानी–जानी",
+"new": "जानी– जानी",
+"day": 20810500
+}
+]
+},
+"art:188": {
+"adopted": "6739ccc5500b0ca737fb1b545e7da37248215f606239e7e716acb251b232688a",
+"today": "ef3e9c9de8d069e722bdc685e48ed2d8697e4bd82696ad12abab0d12efef9f1d",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 2003,
+"old": " सक्ने छन् ",
+"new": " सक्नेछन् ",
+"day": 20810500
+}
+]
+},
+"art:189": {
+"adopted": "8457d1c1134b79ac198d32cf9445a70d96befe6eb4e5dcaa6561648a4b398749",
+"today": "8457d1c1134b79ac198d32cf9445a70d96befe6eb4e5dcaa6561648a4b398749",
+"edits": []
+},
+"art:190": {
+"adopted": "fb92e80782f94d40816ef3af7aef1c2a006bc918c6abf350fff433f027b56fd0",
+"today": "fb92e80782f94d40816ef3af7aef1c2a006bc918c6abf350fff433f027b56fd0",
+"edits": []
+},
+"art:191": {
+"adopted": "875ec16a93480aa993ebe948bfe8a7a2f90af29862017edfdbfc9128225a03c3",
+"today": "875ec16a93480aa993ebe948bfe8a7a2f90af29862017edfdbfc9128225a03c3",
+"edits": []
+},
+"art:192": {
+"adopted": "d6edb5dd709a7081819fef365c55c7c8d7743c402673a1c8faba761a26817843",
+"today": "d6edb5dd709a7081819fef365c55c7c8d7743c402673a1c8faba761a26817843",
+"edits": []
+},
+"art:193": {
+"adopted": "4a53eea6453e509c6f59edf230c49cf86e74ee7bc2b4d5b31b96cfae5089c368",
+"today": "4a53eea6453e509c6f59edf230c49cf86e74ee7bc2b4d5b31b96cfae5089c368",
+"edits": []
+},
+"art:194": {
+"adopted": "fc2fbd8a518ffe30ed3295ca859d7385da458026f23aa6baa6e1735e755777ce",
+"today": "fc2fbd8a518ffe30ed3295ca859d7385da458026f23aa6baa6e1735e755777ce",
+"edits": []
+},
+"art:195": {
+"adopted": "467cce1c91a608f06090f9b178405a82ae70ad70cde037b880c9e00b96667ec5",
+"today": "467cce1c91a608f06090f9b178405a82ae70ad70cde037b880c9e00b96667ec5",
+"edits": []
+},
+"art:196": {
+"adopted": "2926751c83699705eef5ce1eea5d036c60c39b80a59a40588428faff0eacd7f3",
+"today": "2926751c83699705eef5ce1eea5d036c60c39b80a59a40588428faff0eacd7f3",
+"edits": []
+},
+"art:197": {
+"adopted": "630e3edc9f1614ec9b18dda36f1b6b5a3f734374f79caf42b175e92d628c24ad",
+"today": "790ee6d1ff4a156cc91740027028a4740b6b5e8f63598142ecee52f14410f104",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 188,
+"old": "अनुसूची–६,",
+"new": "अनुसूची– ६,",
+"day": 20810500
+}
+]
+},
+"art:198": {
+"adopted": "08d2e35d807108a5b52b00ab892679940f3c46769688ac22f35c8f4d4fa1034d",
+"today": "08d2e35d807108a5b52b00ab892679940f3c46769688ac22f35c8f4d4fa1034d",
+"edits": []
+},
+"art:199": {
+"adopted": "29f7a666ecee24c6252cc9e3c66677a62946829d8163744a9948e08cc4eb59f1",
+"today": "29f7a666ecee24c6252cc9e3c66677a62946829d8163744a9948e08cc4eb59f1",
+"edits": []
+},
+"art:200": {
+"adopted": "c38a901bb87ab9591daadcd9e78718f0b324f87000f78b8c67e13f890157f423",
+"today": "c38a901bb87ab9591daadcd9e78718f0b324f87000f78b8c67e13f890157f423",
+"edits": []
+},
+"art:201": {
+"adopted": "83e03b0df4b9512e31a362c3d6af0c9b2cde2439528e1e4270941adf4456377e",
+"today": "83e03b0df4b9512e31a362c3d6af0c9b2cde2439528e1e4270941adf4456377e",
+"edits": []
+},
+"art:202": {
+"adopted": "b3c391864205089c1267c28dd5fd2208f4e8473b6bc13ef586b8082be352795b",
+"today": "5a06073cf5c4d7181cc2ffa5d8506c5fecd9067013e73a2803b746def7f37d4d",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:dash",
+"pos": 688,
+"old": "अध्यादेश,–",
+"new": "अध्यादेश,-",
+"day": 20810500
+}
+]
+},
+"art:203": {
+"adopted": "2cf153ba7a78b16522cf5efc1c9fb00ce00e72438cd09bdbb07f56e77755125f",
+"today": "2cf153ba7a78b16522cf5efc1c9fb00ce00e72438cd09bdbb07f56e77755125f",
+"edits": []
+},
+"art:204": {
+"adopted": "eff0edcd821b2948db8801aa91378f5007d681cce4cf20410d4db61626a3ee60",
+"today": "eff0edcd821b2948db8801aa91378f5007d681cce4cf20410d4db61626a3ee60",
+"edits": []
+},
+"art:205": {
+"adopted": "0a23fdf9585eb108fd6f6e59fa79017b075bc368d5464e66db0fc8f6dd462647",
+"today": "0a23fdf9585eb108fd6f6e59fa79017b075bc368d5464e66db0fc8f6dd462647",
+"edits": []
+},
+"art:206": {
+"adopted": "26b3106073fd8d6d6088bd5002e9736a334efe4964e53071914a16d512940bc7",
+"today": "26b3106073fd8d6d6088bd5002e9736a334efe4964e53071914a16d512940bc7",
+"edits": []
+},
+"art:207": {
+"adopted": "3943d821c2f8c11822c1752c063f1f7956412cf9cc6c46195fefeda81b3a3950",
+"today": "3943d821c2f8c11822c1752c063f1f7956412cf9cc6c46195fefeda81b3a3950",
+"edits": []
+},
+"art:208": {
+"adopted": "be525e4f72fde67d545e55051dc862646ea04a2f0cc5c7423a813446b4da49b7",
+"today": "be525e4f72fde67d545e55051dc862646ea04a2f0cc5c7423a813446b4da49b7",
+"edits": []
+},
+"art:209": {
+"adopted": "70b9e68c875ca3a0b3f45391a5eb066259787c3ed48e96b64de893a70c128608",
+"today": "70b9e68c875ca3a0b3f45391a5eb066259787c3ed48e96b64de893a70c128608",
+"edits": []
+},
+"art:210": {
+"adopted": "1eb9ed3c917ed39ea820aeb0c0f49ccce361726648a518d7c1c1dfa345b7895f",
+"today": "1eb9ed3c917ed39ea820aeb0c0f49ccce361726648a518d7c1c1dfa345b7895f",
+"edits": []
+},
+"art:211": {
+"adopted": "ecad66bf87522c0f720f9ba2173c93db1bb0594490f88b78184b00096b4a13d5",
+"today": "f45ed777d55b7d9980d22f757b26be045ea8b0edeb4ba4ee06b1c36fd85e9ef3",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 275,
+"old": "संकटको",
+"new": "सङ्कटको",
+"day": 20810500
+}
+]
+},
+"art:212": {
+"adopted": "5e249f7e515fd4e024ee64a228e4581c098a00b0c06acc448662718c9399520f",
+"today": "5e249f7e515fd4e024ee64a228e4581c098a00b0c06acc448662718c9399520f",
+"edits": []
+},
+"art:213": {
+"adopted": "97ba5f26d7a70d59b75a3178d5fd722c9d73d9f97d03490d0ac42f4fdce7f3c0",
+"today": "97ba5f26d7a70d59b75a3178d5fd722c9d73d9f97d03490d0ac42f4fdce7f3c0",
+"edits": []
+},
+"art:214": {
+"adopted": "1496a047e88532c566bfdf75e872b248b3d4e2a4455fa449cac442ac72f3334e",
+"today": "1496a047e88532c566bfdf75e872b248b3d4e2a4455fa449cac442ac72f3334e",
+"edits": []
+},
+"art:215": {
+"adopted": "969967dc129afc750cb74efe7a3a2fa13204f7a74aad7d1b6bdcb649ddbdd197",
+"today": "969967dc129afc750cb74efe7a3a2fa13204f7a74aad7d1b6bdcb649ddbdd197",
+"edits": []
+},
+"art:216": {
+"adopted": "105647e9aa3040eee277936f04d3b0a889bfcfc0e3b0a045e1e946457e66576e",
+"today": "105647e9aa3040eee277936f04d3b0a889bfcfc0e3b0a045e1e946457e66576e",
+"edits": []
+},
+"art:217": {
+"adopted": "c9bdf2fd7cbdd722e5e952b99b0e7401c5e745e99e22f3e74a70a29525590708",
+"today": "c9bdf2fd7cbdd722e5e952b99b0e7401c5e745e99e22f3e74a70a29525590708",
+"edits": []
+},
+"art:218": {
+"adopted": "73af4e98ff2026e42708203748e534deb2dfe811f3f183b6adb6c40fbad7bb5d",
+"today": "73af4e98ff2026e42708203748e534deb2dfe811f3f183b6adb6c40fbad7bb5d",
+"edits": []
+},
+"art:219": {
+"adopted": "898f7dca32c55973ac77a5f9c59afed36b52f032b3aaa422bdbe7463ec2ff812",
+"today": "898f7dca32c55973ac77a5f9c59afed36b52f032b3aaa422bdbe7463ec2ff812",
+"edits": []
+},
+"art:220": {
+"adopted": "860d553c31857e9c6bc15028bfec423780cc1038b31f96ae08492a7a4475ffea",
+"today": "860d553c31857e9c6bc15028bfec423780cc1038b31f96ae08492a7a4475ffea",
+"edits": []
+},
+"art:221": {
+"adopted": "f88a28a63230abc7e1d981fcbbf176bff490c4cea4cca19aed2007525fce583c",
+"today": "1056c69e3613a7ce85ff668f0c385345a6387071694fc66e58f2759e2a810c91",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 465,
+"old": "अनुसूची– ८",
+"new": "अनुसूची–८",
+"day": 20810500
+}
+]
+},
+"art:222": {
+"adopted": "16524db4aabec61fde65680634ca45abd0f2f84fc4643d52d0bc08975691935e",
+"today": "16524db4aabec61fde65680634ca45abd0f2f84fc4643d52d0bc08975691935e",
+"edits": []
+},
+"art:223": {
+"adopted": "cedf414adabed79bda50ef5553b27c0c4a53ae97cecfcb4dc6a1b2ad54a5e3d9",
+"today": "cedf414adabed79bda50ef5553b27c0c4a53ae97cecfcb4dc6a1b2ad54a5e3d9",
+"edits": []
+},
+"art:224": {
+"adopted": "c9bac2cee9718b989b7ff0997abd7c422b6e8770d224077308438c5f59c4eca9",
+"today": "c9bac2cee9718b989b7ff0997abd7c422b6e8770d224077308438c5f59c4eca9",
+"edits": []
+},
+"art:225": {
+"adopted": "23747df256d2d5898acaa5dbcaf14fd22bbcbb7f843a8869d5b082bd464388ed",
+"today": "23747df256d2d5898acaa5dbcaf14fd22bbcbb7f843a8869d5b082bd464388ed",
+"edits": []
+},
+"art:226": {
+"adopted": "5b2340c5d952b25f76cbd9c0ed645c29fbe4a68e410ad1af0df1176249db25a7",
+"today": "5b2340c5d952b25f76cbd9c0ed645c29fbe4a68e410ad1af0df1176249db25a7",
+"edits": []
+},
+"art:227": {
+"adopted": "71521e8ea80da6c1b55e04fc8f19407535f9d30ae3c6272754450eef0f6f507c",
+"today": "71521e8ea80da6c1b55e04fc8f19407535f9d30ae3c6272754450eef0f6f507c",
+"edits": []
+},
+"art:228": {
+"adopted": "e27137007ecc6c5c34cc8add40d2b09f857482ce2e2bb149dc9d28644cf486b4",
+"today": "e27137007ecc6c5c34cc8add40d2b09f857482ce2e2bb149dc9d28644cf486b4",
+"edits": []
+},
+"art:229": {
+"adopted": "0c279f136ce9aa8a2c05944922d2ce1716670322dc9ceb1417fc1f2047a7567d",
+"today": "0c279f136ce9aa8a2c05944922d2ce1716670322dc9ceb1417fc1f2047a7567d",
+"edits": []
+},
+"art:230": {
+"adopted": "5bcd99f745828c42fb6b1099cedf0093d28b8bf8051bab28285e1927abdf9680",
+"today": "5bcd99f745828c42fb6b1099cedf0093d28b8bf8051bab28285e1927abdf9680",
+"edits": []
+},
+"art:231": {
+"adopted": "2591a1c7c197cda78d3caa60ce99ceb470ca25be0edc8b24f0d2567e0a150acc",
+"today": "2591a1c7c197cda78d3caa60ce99ceb470ca25be0edc8b24f0d2567e0a150acc",
+"edits": []
+},
+"art:232": {
+"adopted": "ac7ee1d586951d6005326100727ca7d178c9f4b09982399b2ec5fb94c45baa51",
+"today": "3c4f31e84b664b3a58625d7f4d1ee3e86cc177d0ded3552d7ca2e1c3e45eed3f",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 3569,
+"old": "अनुसूची– ६",
+"new": "अनुसूची–६",
+"day": 20810500
+}
+]
+},
+"art:233": {
+"adopted": "12f216c0e2d710c8ebf65c978bf55f4cd279be88f731468c9876edfd4d110909",
+"today": "12f216c0e2d710c8ebf65c978bf55f4cd279be88f731468c9876edfd4d110909",
+"edits": []
+},
+"art:234": {
+"adopted": "0c456c232b9a7db0b3c0179051cb25bbdf5912cccd9e2dd55b8de09a0f8e3cd7",
+"today": "0c456c232b9a7db0b3c0179051cb25bbdf5912cccd9e2dd55b8de09a0f8e3cd7",
+"edits": []
+},
+"art:235": {
+"adopted": "f4efd76ebf42ef8935b07cc9ddd569ba8abda73df62d19c7ded9fe890044a0b6",
+"today": "f4efd76ebf42ef8935b07cc9ddd569ba8abda73df62d19c7ded9fe890044a0b6",
+"edits": []
+},
+"art:236": {
+"adopted": "e96a1a2f2fa0aae84a2a05f9ad75903bb9dc1b219b9539d6641e05f551c86a73",
+"today": "e96a1a2f2fa0aae84a2a05f9ad75903bb9dc1b219b9539d6641e05f551c86a73",
+"edits": []
+},
+"art:237": {
+"adopted": "46b515e28ab01092a491b95502690007383523cab886a4b6897f52b51b630801",
+"today": "46b515e28ab01092a491b95502690007383523cab886a4b6897f52b51b630801",
+"edits": []
+},
+"art:238": {
+"adopted": "c2f6c1f93744ba04c5ed2836311539c30ac271755ad7b8ae92df304727ed91ed",
+"today": "db474550502f1c1ef62eb8f84dd36ee063f9f3a0a4830adf85c6a33ac5b217c0",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 4574,
+"old": "संकटकाल",
+"new": "सङ्कटकाल",
+"day": 20810500
+}
+]
+},
+"art:239": {
+"adopted": "67345840471f6300e7de847f6c4b4558dc52694d03497099926e0bd20e30fd12",
+"today": "67345840471f6300e7de847f6c4b4558dc52694d03497099926e0bd20e30fd12",
+"edits": []
+},
+"art:240": {
+"adopted": "52a75e32bbd6fe197ec18070f08d334e41e6ed9b6ee14c39534c2770b1d5a7cc",
+"today": "907a93391a95c705c310db7d482a8d1d0b521548d8014fa91db2d778d1e76046",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 3652,
+"old": "संकटकाल",
+"new": "सङ्कटकाल",
+"day": 20810500
+}
+]
+},
+"art:241": {
+"adopted": "91b7a366a16b2d2e57f2f80542d26f8fa959b1bb5a53ed3ebd3f4d7a68196927",
+"today": "2cfe787465683ab498dac685d5763fdfccf5911c326b9cca684ac79851277f72",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 1424,
+"old": "संगठित",
+"new": "सङ्गठित",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 1716,
+"old": "संगठित",
+"new": "सङ्गठित",
+"day": 20810500
+}
+]
+},
+"art:242": {
+"adopted": "6b7a0b2f8c08ebe6fab26a81df8471e4a07ac0de3f4430e7d2ba75ed638a48d7",
+"today": "6c016e46cdd3ec35e5dcc2dbee06f9afbedc816609ff6365cb09347a1202d749",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 4816,
+"old": "तर",
+"new": "र",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 4902,
+"old": "संकटकाल",
+"new": "सङ्कटकाल",
+"day": 20810500
+}
+]
+},
+"art:243": {
+"adopted": "1d6c01ac275272c27ee14809b2b56e9966c588a1ad355afd3b3783960881f9a2",
+"today": "8c05599be37a190c27e13e434a082971c579cff3868fc0178781d3003b23993d",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 1366,
+"old": "संगठित",
+"new": "सङ्गठित",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 1711,
+"old": "“संगठित",
+"new": "“सङ्गठित",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 2580,
+"old": "संगठित",
+"new": "सङ्गठित",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 3145,
+"old": "संगठित",
+"new": "सङ्गठित",
+"day": 20810500
+}
+]
+},
+"art:244": {
+"adopted": "b8e56c1004e453bee7f2bd7e2fddc2edee67c3d4352b0367e68916c78c5c93f9",
+"today": "b8e56c1004e453bee7f2bd7e2fddc2edee67c3d4352b0367e68916c78c5c93f9",
+"edits": []
+},
+"art:245": {
+"adopted": "d18c564964b3859aaf90fdcd56e8f178fa4fc64fadd44fcc7cabf845207ed4ee",
+"today": "6283208d8230a67c33a5d47694c90799d6ace86e4886a7d3d7a41e2740a43617",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 4330,
+"old": "संकटकाल",
+"new": "सङ्कटकाल",
+"day": 20810500
+}
+]
+},
+"art:246": {
+"adopted": "fc52c3572d056d4d4efcca68767859631c985e350af020f0725aef4564e1a5f6",
+"today": "0bb8a18180a4efa66fa4d304030602aea11829a6cbcd3153ba3f4befd5f730a2",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 1085,
+"old": "संग्रह",
+"new": "सङ्ग्रह",
+"day": 20810500
+}
+]
+},
+"art:247": {
+"adopted": "6667d4ed62cab640cf2567f1d6c40f420e17bfd58219d5ae1fbfe8bdbfe3aa63",
+"today": "6667d4ed62cab640cf2567f1d6c40f420e17bfd58219d5ae1fbfe8bdbfe3aa63",
+"edits": []
+},
+"art:248": {
+"adopted": "444750fe2c477dd0dc1be594fe55a23ddf6c13c149bfdb78508a20272787dde5",
+"today": "fcce9bec88978d002f486bb95c389c4a0f5d68526823368e002f06d64525e8eb",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 5467,
+"old": "संकटकाल",
+"new": "सङ्कटकाल",
+"day": 20810500
+}
+]
+},
+"art:249": {
+"adopted": "fe66a48e91a97889454f20e62f99f09f1402c31a76e09228e1192387e116e459",
+"today": "fe66a48e91a97889454f20e62f99f09f1402c31a76e09228e1192387e116e459",
+"edits": []
+},
+"art:250": {
+"adopted": "dc13e18110ae78e67c9af856e75c547a01a3406bf54268c8044bb71baeda838f",
+"today": "a62cec0be08bf28c026efc3ef691b7f13542bc3ca2a0d4f81e254913ce53bb26",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:vowel",
+"pos": 713,
+"old": "गर्नेछ",
+"new": "गर्ने◌ेछ",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 4753,
+"old": "संकटकाल",
+"new": "सङ्कटकाल",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 4904,
+"old": "(८)",
+"new": "८)",
+"day": 20810500
+}
+]
+},
+"art:251": {
+"adopted": "d9a32759afb40cf0f7d648a16bd333173bf3a2d0f7345e77af412e79eb2b295c",
+"today": "c8721d06fffe66851c8dcb76f79be98120682434d23938cfd1385f9bfb1952fd",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 3948,
+"old": "मूल्यांकन",
+"new": "मूल्याङ्कन",
+"day": 20810500
+}
+]
+},
+"art:252": {
+"adopted": "77cd6f1d125f23c883fa84870140b53239ae5c36359c7b7a895f3c40d11b7f1d",
+"today": "d3855cc12708f329fa9c31ba1ad55e71dde2510e89c04a7e5bb5e9af62e7a0ad",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2990,
+"old": "लैंगिक",
+"new": "लैंङ्गिक",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 4358,
+"old": "संकटकाल",
+"new": "सङ्कटकाल",
+"day": 20810500
+}
+]
+},
+"art:253": {
+"adopted": "620e2d0525f30e58a41c63439cf16fe624ea2dd4a4320da03a7af02d3c38b38c",
+"today": "33b84c571857903f7cfd8eb9a3ca79f071c3b113f4f2130c949072b4826a09ff",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 1657,
+"old": "मूल्यांकन",
+"new": "मूल्याङ्कन",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1897,
+"old": "लैंगिक",
+"new": "लैंङ्गिक",
+"day": 20810500
+}
+]
+},
+"art:254": {
+"adopted": "23fc45d749b65eeb2f28a5a0a6861dc7dacb1d8dcad577cdfbf1e6f3e4d01fa9",
+"today": "23fc45d749b65eeb2f28a5a0a6861dc7dacb1d8dcad577cdfbf1e6f3e4d01fa9",
+"edits": []
+},
+"art:255": {
+"adopted": "adb4c3054403a5b3005170d21f7e430317b5630344652f91276649b2db7dd5f1",
+"today": "52b532f7562ed456c9f21949747d1dbdacd6d6fe1cc3544388eddf016c5ec268",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 4239,
+"old": "संकटकाल",
+"new": "सङ्कटकाल",
+"day": 20810500
+}
+]
+},
+"art:256": {
+"adopted": "d30562a08478008566c208daf0f0142c2d827cfd67881983a3c8da5eaeecfc0e",
+"today": "5cb7a5ef132f6ef06174401fdf1bcb6b57db780edd3221e4b0d3d1a4e73fe61b",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 1903,
+"old": "अधिकारसंग",
+"new": "अधिकारसङ्ग",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 2570,
+"old": "अंगहरूमा",
+"new": "अङ्गहरूमा",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 2823,
+"old": "मूल्यांकन",
+"new": "मूल्याङ्कन",
+"day": 20810500
+}
+]
+},
+"art:257": {
+"adopted": "cc89ea5d0398a634c710006e1b44471f8d9d2f2bf41f97ff3c00d395f76ea38d",
+"today": "cc89ea5d0398a634c710006e1b44471f8d9d2f2bf41f97ff3c00d395f76ea38d",
+"edits": []
+},
+"art:258": {
+"adopted": "5d01e9c1b746e4957595b32c8ac00c3aa58bcc2d717eeedc92e6d141999c0c8c",
+"today": "59063cdaca9bf88d159bcaa373fc67fd742b527b7f0b5cad3eaf26886adf6930",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:vowel",
+"pos": 566,
+"old": "गर्नेछ",
+"new": "गर्ने◌ेछ",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 3067,
+"old": "अपांगता",
+"new": "अपाङ्गता",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 4591,
+"old": "संकटकाल",
+"new": "सङ्कटकाल",
+"day": 20810500
+}
+]
+},
+"art:259": {
+"adopted": "64ff4ec91dbe843d37b3a075389b9e8e8962d63a7e6432ff56b46602fff33866",
+"today": "c1e94ab574041b1c32c8774b67ad5ae31591f947780f371fc63df8bf68a11d70",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 370,
+"old": "अपांगता",
+"new": "अपाङ्गता",
+"day": 20810500
+}
+]
+},
+"art:260": {
+"adopted": "30293b71f991e5ee5044b73f540789160bc7e9bb3beb7bd1f14565364d491954",
+"today": "30293b71f991e5ee5044b73f540789160bc7e9bb3beb7bd1f14565364d491954",
+"edits": []
+},
+"art:261": {
+"adopted": "fe3866f372d83bfd86e84a3cb7c7b93db225ee9e75d39cde063f3568caf44b2f",
+"today": "fe3866f372d83bfd86e84a3cb7c7b93db225ee9e75d39cde063f3568caf44b2f",
+"edits": []
+},
+"art:262": {
+"adopted": "a5aba117951012cecc543d42bb8a7cebc254f127766b0c18708acfc6149274de",
+"today": "a5aba117951012cecc543d42bb8a7cebc254f127766b0c18708acfc6149274de",
+"edits": []
+},
+"art:263": {
+"adopted": "21619b7e9ff7bd7c0e68ac56335996aedd2c5a86dea6158cc1f3abcbe4bf1e55",
+"today": "21619b7e9ff7bd7c0e68ac56335996aedd2c5a86dea6158cc1f3abcbe4bf1e55",
+"edits": []
+},
+"art:264": {
+"adopted": "e5f77ae1023b77f494833b8bd5d1cca3f8f2a76950b3acecfa92284a7fc86034",
+"today": "e5f77ae1023b77f494833b8bd5d1cca3f8f2a76950b3acecfa92284a7fc86034",
+"edits": []
+},
+"art:265": {
+"adopted": "b3d075ada82167e471cadd86c87eb008e967c053d8084c2d258e5db8a1894962",
+"today": "b3d075ada82167e471cadd86c87eb008e967c053d8084c2d258e5db8a1894962",
+"edits": []
+},
+"art:266": {
+"adopted": "afceffc159d992d30bf4c660fa6bec24c0e95bfb881dfa65fee2dd39640f53e8",
+"today": "06dcbc1081b8a06aed22839244fb6be2df223718f4e5e276b1698d782c46c035",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 1556,
+"old": "सदस्य– सचिव",
+"new": "सदस्य–सचिव",
+"day": 20810500
+}
+]
+},
+"art:267": {
+"adopted": "ce0376d33e4a87ad512714245ce3f76ac3c12b1c8d08ea798a678985c6ca6ec7",
+"today": "83c0b85778660dcf4d0faf5df9076fe7b89dd721f3a01cd4246c9a90df0f4c28",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 484,
+"old": "संगठन",
+"new": "सङ्गठन",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 2173,
+"old": "संकट",
+"new": "सङ्कट",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 2554,
+"old": "हुनेछ ।",
+"new": "हुनेछ।",
+"day": 20810500
+}
+]
+},
+"art:268": {
+"adopted": "76792320c256c4d4bf099cf94c849e31ce7e19d346179b0621ac69fe2cd006a0",
+"today": "1cfe2325a3864ef8f2d748c0ff758dc3c989dbf45aa682af65c54410258d81e9",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 161,
+"old": "संगठन",
+"new": "सङ्गठन",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 549,
+"old": "संगठन",
+"new": "सङ्गठन",
+"day": 20810500
+}
+]
+},
+"art:269": {
+"adopted": "aacfbbb4b78be22799465986961577c4fed69b4ff9bfe6397b38f21d42492ff2",
+"today": "aacfbbb4b78be22799465986961577c4fed69b4ff9bfe6397b38f21d42492ff2",
+"edits": []
+},
+"art:270": {
+"adopted": "16d3ca79a48dffa7fc0b8e789b0bfeea1af61d5a76257ec59a663a0be7046d4c",
+"today": "16d3ca79a48dffa7fc0b8e789b0bfeea1af61d5a76257ec59a663a0be7046d4c",
+"edits": []
+},
+"art:271": {
+"adopted": "6254970d3056dcc037dd7e2c6b791c10d70b91720df8bf987a49b8df8aa79e94",
+"today": "6254970d3056dcc037dd7e2c6b791c10d70b91720df8bf987a49b8df8aa79e94",
+"edits": []
+},
+"art:272": {
+"adopted": "42ee85ff4c45a133416872685ecef31ef976df889b400c21a3f6ec27fb466d43",
+"today": "42ee85ff4c45a133416872685ecef31ef976df889b400c21a3f6ec27fb466d43",
+"edits": []
+},
+"art:273": {
+"adopted": "224d7881b3b989919c73d672204301ddcf7d6a13070c4396d4ed4408d4224e9c",
+"today": "22cdf24c761bc95fedd6223e99815341cc3a6a5262f4ce68e4156b89ac8e4ba3",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 0,
+"old": "संकटकालीन",
+"new": "सङ्कटकालीन",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 509,
+"old": "संकट",
+"new": "सङ्कट",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 735,
+"old": "संकटकालीन",
+"new": "सङ्कटकालीन",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 1159,
+"old": "संकट",
+"new": "सङ्कट",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 1446,
+"old": "संकटकालीन",
+"new": "सङ्कटकालीन",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 3336,
+"old": "संकटकालीन",
+"new": "सङ्कटकालीन",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 4032,
+"old": "संकटकालीन",
+"new": "सङ्कटकालीन",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 4548,
+"old": "संकटकालीन",
+"new": "सङ्कटकालीन",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 4911,
+"old": "संकटकालीन",
+"new": "सङ्कटकालीन",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 5108,
+"old": "संकटकालीन",
+"new": "सङ्कटकालीन",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 5341,
+"old": "भाग– ३",
+"new": "भाग–३",
+"day": 20810500
+}
+]
+},
+"art:274": {
+"adopted": "903c7a2e2795c96bf07d4555e0cca13f28f7bfd32fd2f5c2cf8fe513da60587c",
+"today": "903c7a2e2795c96bf07d4555e0cca13f28f7bfd32fd2f5c2cf8fe513da60587c",
+"edits": []
+},
+"art:275": {
+"adopted": "115d09d7d86fa96d44a253cbb0fe5609381f265ff711f3f2c5b68695784c82b9",
+"today": "2275cd73e83c4e52875acba1665a1fd843b5f885d94af8a6cf6802e70cbcf804",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 13,
+"old": "संग्रह",
+"new": "सङ्ग्रह",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 186,
+"old": "संग्रहबाट",
+"new": "सङ्ग्रहबाट",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 590,
+"old": "संग्रहबाट",
+"new": "सङ्ग्रहबाट",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 692,
+"old": "संग्रह",
+"new": "सङ्ग्रह",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 841,
+"old": "हुनेछ ।",
+"new": "हुनेछ।",
+"day": 20810500
+}
+]
+},
+"art:276": {
+"adopted": "46c307d6ebcc45c6b330a41fd9068d7cfc063038e3322d6fcf66e625b529c67a",
+"today": "46c307d6ebcc45c6b330a41fd9068d7cfc063038e3322d6fcf66e625b529c67a",
+"edits": []
+},
+"art:277": {
+"adopted": "4e9e9ff8f80a30e6e27005465f5d221a29d175724ac669b225d55aee9418a2b6",
+"today": "4e9e9ff8f80a30e6e27005465f5d221a29d175724ac669b225d55aee9418a2b6",
+"edits": []
+},
+"art:278": {
+"adopted": "9dfff17ff39aece556ee70599f3de026e74ca1de7eb3334d3b8a951c4a9aca30",
+"today": "9dfff17ff39aece556ee70599f3de026e74ca1de7eb3334d3b8a951c4a9aca30",
+"edits": []
+},
+"art:279": {
+"adopted": "93d59a56cf3f0ebfc006428d058e8c6accb1c3f3103a91232c4033457543b8f8",
+"today": "93d59a56cf3f0ebfc006428d058e8c6accb1c3f3103a91232c4033457543b8f8",
+"edits": []
+},
+"art:280": {
+"adopted": "57609428d93157edaa21d6af04a52f30f81a6153cd2a229ad6705ebb2525d3a8",
+"today": "57609428d93157edaa21d6af04a52f30f81a6153cd2a229ad6705ebb2525d3a8",
+"edits": []
+},
+"art:281": {
+"adopted": "76c5bdf5b0e6f61cac5b4f7650e3dbd83a2701313a97329ce5066f5f414a7374",
+"today": "76c5bdf5b0e6f61cac5b4f7650e3dbd83a2701313a97329ce5066f5f414a7374",
+"edits": []
+},
+"art:282": {
+"adopted": "fc2a3b4dddd64b0f9a7b89d670a625c59d0260ef447fc86938384db3e2abaa53",
+"today": "fc2a3b4dddd64b0f9a7b89d670a625c59d0260ef447fc86938384db3e2abaa53",
+"edits": []
+},
+"art:283": {
+"adopted": "7f632e12db7d3ea39d96b02701f0222cbe41352f62e326f8456edc542e24f917",
+"today": "72afc579a7d542afacc2f4127bc746fab87e4a6f227620c345966566158c2312",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 154,
+"old": "अंग",
+"new": "अङ्ग",
+"day": 20810500
+}
+]
+},
+"art:284": {
+"adopted": "ecc1040a755b49a1bf874c9f0b52153dddc7596789d18e1ff079c7b1b087a1b9",
+"today": "4226371e63b3105aec67497ec867d9677775b9ec11a9c8691e8bceaa6d2bf9c5",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 599,
+"old": "– अध्यक्ष",
+"new": "–अध्यक्ष",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 677,
+"old": "– सदस्य",
+"new": "–सदस्य",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 765,
+"old": "– सदस्य",
+"new": "–सदस्य",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 856,
+"old": "– सदस्य",
+"new": "–सदस्य",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 973,
+"old": "– सदस्य",
+"new": "–सदस्य",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 1067,
+"old": "– सदस्य",
+"new": "–सदस्य",
+"day": 20810500
+}
+]
+},
+"art:285": {
+"adopted": "91ef982d877508a7d2e7bda4bfbdc613950101ae355ea7e2c5819afe929c8f11",
+"today": "91ef982d877508a7d2e7bda4bfbdc613950101ae355ea7e2c5819afe929c8f11",
+"edits": []
+},
+"art:286": {
+"adopted": "3071506b908ec6df186d649f2269e545c424ffe467e0dc96fe5a02217fc46ba9",
+"today": "4a10a007f76dc753ba6cb4343a3514f366ba23f2512362520fe2668ba1e7ef2f",
+"edits": [
+{
+"src": "amd1",
+"stage": "1st-s4-1",
+"kind": "replace_clause",
+"pos": 2740,
+"old": "(५) निर्वाचन क्षेत्र निर्धारण आयोगले यस धारा बमोजिम निर्वाचन क्षेत्र निर्धारण गर्दा जनसंख्या र भूगोललाई प्रतिनिधित्वको आधार मानी त्यस्तो निर्वाचन क्षेत्रको भूगोल, जनसंख्या र सदस्य संख्या बीचको अनुपात यथासम्भव समान हुने गरी निर्धारण गर्नेछ।",
+"new": "(५) निर्वाचन क्षेत्र निर्धारण आयोगबाट यस धारा बमोजिम निर्वाचन क्षेत्र निर्धारण गर्दा धारा ८४ को उपधारा (१) को खण्ड (क) को अधीनमा रही प्रतिनिधित्वको लागि जनसंख्यालाई मुख्य र भूगोललाई दोस्रो आधार मानी संघीय कानून बमोजिम प्रदेशमा निर्वाचन क्षेत्र निर्धारण गरिनेछ र प्रदेशभित्र रहेका प्रत्येक जिल्लामा कम्तीमा एक निर्वाचन क्षेत्र रहनेछन् ।",
+"day": 20721116
+},
+{
+"src": "amd1",
+"stage": "1st-s4-2",
+"kind": "insert_after",
+"pos": 3771,
+"old": "",
+"new": " जनसंख्या र भौगोलिक अनुकुलता,",
+"day": 20721116
+},
+{
+"src": "print1",
+"stage": "consol1",
+"kind": "print:space",
+"pos": 3607,
+"old": " रहनेछन् ",
+"new": " रहने छन् ",
+"day": 20721116
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 797,
+"old": "– अध्यक्ष",
+"new": "–अध्यक्ष",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 1230,
+"old": "– सदस्य",
+"new": "–सदस्य",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2816,
+"old": "आयोगबाट",
+"new": "आयोगले",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2962,
+"old": "धारा",
+"new": "जनसंख्या",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2987,
+"old": "८४",
+"new": "र",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2991,
+"old": "को",
+"new": "भूगोललाई",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3016,
+"old": "उपधारा",
+"new": "प्रतिनिधित्वको",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3059,
+"old": "(१)",
+"new": "आधार",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3072,
+"old": "को",
+"new": "मानी देहाय बमोजिम गर्नेछः– (क) मुख्य रुपमा जनसंख्यालाई आधार मानी जनसंख्या र सदस्य संख्याको अनुपात यथासम्भव सम्मान हुने गरी, (ख)",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3425,
+"old": "को अधीनमा रही प्रतिनिधित्वको लागि जनसंख्यालाई मुख्य र भूगोललाई दोस्रो आधार मानी संघीय कानून ",
+"new": "",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3443,
+"old": " प्रदेशमा",
+"new": "",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3516,
+"old": "गरिनेछ",
+"new": "गर्दा",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3532,
+"old": "र",
+"new": "यो",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3539,
+"old": "प्रदेशभित्र",
+"new": "संविधान प्रारम्भ हुँदाका बखत कायम",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3646,
+"old": " प्रत्येक",
+"new": "",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3760,
+"old": " छन् ",
+"new": " गरी ",
+"day": 20810500
+}
+]
+},
+"art:287": {
+"adopted": "d78c702731730c72afd2724aa33bd9ac82715a2bde8a104308724ea4a4477dab",
+"today": "d78c702731730c72afd2724aa33bd9ac82715a2bde8a104308724ea4a4477dab",
+"edits": []
+},
+"art:288": {
+"adopted": "0ed2e10af0e12fa2268fd7428dde26f52068a5e3927ca82e098680ad0214b479",
+"today": "0ed2e10af0e12fa2268fd7428dde26f52068a5e3927ca82e098680ad0214b479",
+"edits": []
+},
+"art:289": {
+"adopted": "f182c738ce1e7646fdb94ce2729d11b3073ff192caac20483ed33124c8fd947a",
+"today": "f182c738ce1e7646fdb94ce2729d11b3073ff192caac20483ed33124c8fd947a",
+"edits": []
+},
+"art:290": {
+"adopted": "790d837851264b7f82834dd655239980ceeb7da074069a29eaef7728fe1e2624",
+"today": "790d837851264b7f82834dd655239980ceeb7da074069a29eaef7728fe1e2624",
+"edits": []
+},
+"art:291": {
+"adopted": "5cb219a63406a368b9940d549d33b9096dff3ae40e0fe39db37d1bcbe868978b",
+"today": "5cb219a63406a368b9940d549d33b9096dff3ae40e0fe39db37d1bcbe868978b",
+"edits": []
+},
+"art:292": {
+"adopted": "e55e21f9b43161fc4a08c9342cd286851c54e43f82d8b2cc66df876c91a1a576",
+"today": "e55e21f9b43161fc4a08c9342cd286851c54e43f82d8b2cc66df876c91a1a576",
+"edits": []
+},
+"art:293": {
+"adopted": "9ca9b792b2df6d56b15b988ce667a2c679552a0ac79a9133ae54e2372940a40d",
+"today": "1827deaa2354f462fae39f4abeb3e5adaa1dd9f26fb9e58b6bf0dd627c4f14d0",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 680,
+"old": "मूल्यांकन",
+"new": "मूल्याङ्कन",
+"day": 20810500
+}
+]
+},
+"art:294": {
+"adopted": "a3b4ac8ea72141b0754a31ede5e6f82e0d2f718825671809d15f7ae9a7b95318",
+"today": "a3b4ac8ea72141b0754a31ede5e6f82e0d2f718825671809d15f7ae9a7b95318",
+"edits": []
+},
+"art:295": {
+"adopted": "e8bbf2e5417eaf15359472bc6687393cc142e92c171d55b30358158f5ce25b40",
+"today": "e8bbf2e5417eaf15359472bc6687393cc142e92c171d55b30358158f5ce25b40",
+"edits": []
+},
+"art:296": {
+"adopted": "fe3c5891f7c936f45b372c200ec024774624c2fbf9e9bb98e512e2ff4cb688a7",
+"today": "3129f61f69a4fb9726c649e18473cd5b394d2d8158f01bb253b09af723bf8834",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:dash",
+"pos": 354,
+"old": "व्यवस्थापिका–संसदमा",
+"new": "व्यवस्थापिका-संसदमा",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:dash",
+"pos": 496,
+"old": "व्यवस्थापिका–संसदको",
+"new": "व्यवस्थापिका-संसदको",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 1485,
+"old": "व्यवस्थापिका– संसदमा",
+"new": "व्यवस्थापिका–संसदमा",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 1930,
+"old": "व्यवस्थापिका–संसदले",
+"new": "व्यवस्थापिका– संसदले",
+"day": 20810500
+}
+]
+},
+"art:297": {
+"adopted": "b7eabaf378b3ce46e95cec7fd8679ca3d427c63e461b96fa44ce2ca835baea6a",
+"today": "40cbc5e643084e011164ecd06aaebdc21ae4c070b7c040f9cbae26ea2f082f52",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:vowel",
+"pos": 2052,
+"old": "उपराष्ट्रपतिको",
+"new": "उपराष्ट्रपतिको◌े",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2736,
+"old": "अर्को",
+"new": "अर्का",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 4771,
+"old": "व्यवस्थापिका– संसदमा",
+"new": "व्यवस्थापिका–संसदमा",
+"day": 20810500
+}
+]
+},
+"art:298": {
+"adopted": "2430a0d49c21ab6a2b0b429317f0b8ce3c8acecd9aea2123822fcad034251d58",
+"today": "dfce6af3c06c160d228f09dcce5a127bd95cdf050eea580bf53aa990e9af5b1e",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 2174,
+"old": "उप–प्रधानमन्त्री",
+"new": "उप– प्रधानमन्त्री",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 2914,
+"old": "व्यवस्थापिका–संसदप्रति",
+"new": "व्यवस्थापिका– संसदप्रति",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 6916,
+"old": "व्यवस्थापिका– संसदको",
+"new": "व्यवस्थापिका–संसदको",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 7592,
+"old": "व्यवस्थापिका–संसदमा",
+"new": "व्यवस्थापिका– संसदमा",
+"day": 20810500
+}
+]
+},
+"art:299": {
+"adopted": "adede0e5f59da515e6e9126983110c0a9cf507687bf677416e2d1cbe85159307",
+"today": "f0347e9579a71f919946ba829de1424ba165a266b1058b56777ca1a702c2956c",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 1560,
+"old": "व्यवस्थापिका–संसदमा",
+"new": "व्यवस्थापिका– संसदमा",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:space",
+"pos": 1787,
+"old": "व्यवस्थापिका–संसदको",
+"new": "व्यवस्थापिका– संसदको",
+"day": 20810500
+}
+]
+},
+"art:300": {
+"adopted": "4d117579eb1eb046c1297f836ecd7d251c06a6dcbb86a8831c11b67ffc0ce99e",
+"today": "4d117579eb1eb046c1297f836ecd7d251c06a6dcbb86a8831c11b67ffc0ce99e",
+"edits": []
+},
+"art:301": {
+"adopted": "093de4206f5e1c6ab7e4fa0d9047490b30ed995ed5e5e44c10d976a18a969a09",
+"today": "093de4206f5e1c6ab7e4fa0d9047490b30ed995ed5e5e44c10d976a18a969a09",
+"edits": []
+},
+"art:302": {
+"adopted": "08b699e15c206856dfe926cc79df58ad66abdd85d9b32e131963f81c51112f88",
+"today": "08b699e15c206856dfe926cc79df58ad66abdd85d9b32e131963f81c51112f88",
+"edits": []
+},
+"art:303": {
+"adopted": "02b749a0edc29152a968a5bf79185564fa7ded7954f1b1900d7cea5e6cc7a87a",
+"today": "02b749a0edc29152a968a5bf79185564fa7ded7954f1b1900d7cea5e6cc7a87a",
+"edits": []
+},
+"art:304": {
+"adopted": "bae77a987419045373fcb7305fa43613127df1c1b39cfea8fb484224c4d144e7",
+"today": "bae77a987419045373fcb7305fa43613127df1c1b39cfea8fb484224c4d144e7",
+"edits": []
+},
+"art:305": {
+"adopted": "508950eb4068a4112b8d028780c503453d58f299de2214d5b01a6352803f184a",
+"today": "508950eb4068a4112b8d028780c503453d58f299de2214d5b01a6352803f184a",
+"edits": []
+},
+"art:306": {
+"adopted": "783aa1acccaef9dc9b9bd4a9572f1739e3032ce97c944a149fb4be7ac9310b95",
+"today": "f3f0656abf754926c683da857e950cbe928b97146a55b90dd52b45955cd61451",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:dash",
+"pos": 163,
+"old": "संविधानमा,–",
+"new": "संविधानमा,-",
+"day": 20810500
+}
+]
+},
+"art:307": {
+"adopted": "9580ccd07e6eefef27efec67a32b5444736045a328c7edf92ee704466671a681",
+"today": "9580ccd07e6eefef27efec67a32b5444736045a328c7edf92ee704466671a681",
+"edits": []
+},
+"art:308": {
+"adopted": "b82afc5da668405c954ebae18f5a87c015f5ee7a3c5062e4553755a4b2148ad1",
+"today": "b82afc5da668405c954ebae18f5a87c015f5ee7a3c5062e4553755a4b2148ad1",
+"edits": []
+},
+"sch:1": {
+"adopted": "b33de05a59df55d66e54667cb52cc360186303d3c4a486959a5a38eb62293baa",
+"today": "3726b33657d34361fc99d4adb3454ec3baee62ae25aee25df66e866a8025c90d",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 391,
+"old": "रंगको",
+"new": "रङ्गको",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3106,
+"old": "व्यासार्द्धले",
+"new": "व्यासाद्र्धले",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3474,
+"old": "व्यासार्द्धले",
+"new": "व्यासाद्र्धले",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3714,
+"old": "व्यासार्द्धले",
+"new": "व्यासाद्र्धले",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 4256,
+"old": "व्यासार्द्ध",
+"new": "व्यासाद्र्ध",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 4545,
+"old": "व्यासार्द्ध",
+"new": "व्यासाद्र्ध",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 5434,
+"old": "व्यासार्द्धले",
+"new": "व्यासाद्र्धले",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 5607,
+"old": "व्यासार्द्धले",
+"new": "व्यासाद्र्धले",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 6341,
+"old": "रंगको",
+"new": "रङ्गको",
+"day": 20810500
+}
+]
+},
+"sch:2": {
+"adopted": "8e780c43405e8a6ad3209f69201721885c04815c2f2eb5248185cb234ec3a033",
+"today": "d28f522e7d3fea723d8cd2aa9fe03b2587b2eeba41eb7fbd592e5c57c0dedcf1",
+"edits": [
+{
+"src": "print2",
+"stage": "consol2",
+"kind": "print:circle",
+"pos": 149,
+"old": "सय◌ौ◌ं",
+"new": "सयौं",
+"day": 20770318
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 149,
+"old": "सयौं",
+"new": "सयौ",
+"day": 20810500
+}
+]
+},
+"sch:3": {
+"adopted": "b9d2ec3aa89f1d26a3924f8e8af14a3713cbbf8f028c0557b2e56125ce617232",
+"today": "f2171565393ed0b3a1884e1ec6997fefefb0e7b40e528b87c838b92fdba79713",
+"edits": [
+{
+"src": "amd2",
+"stage": "2nd-s2",
+"kind": "replace_unit",
+"pos": 0,
+"old": "(धारा ९ को उपधारा (२) सँग सम्बन्धित) नेपालको निशान छाप द्रष्टव्यः यो निशान छाप आवश्यकता अनुसार ठूलो वा सानो आकारको बनाउन सकिनेछ । त्यसमा नेपाल सरकारबाट निर्धारित रंगको प्रयोग हुनेछ ।",
+"new": "(धारा ९ को उपधारा (२) सँग सम्बन्धित) नेपालको निशान छाप द्रष्टव्यः यो निशान छाप आवश्यकता अनुसार ठूलो वा सानो आकारको बनाउन सकिनेछ । त्यसमा नेपाल सरकारबाट निर्धारित रंगको प्रयोग हुनेछ ।",
+"day": 20770318
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 424,
+"old": "रंगको",
+"new": "रङ्गको",
+"day": 20810500
+}
+]
+},
+"sch:4": {
+"adopted": "6e7fcabeac3f38e836f56319a95ae2f0cf93970d6fc1b1b259fbe924ef99328d",
+"today": "e7e2650151754ae25c9f7932ba7471cb593c78dc810fe198b0216fa743f04dde",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 522,
+"old": "ओखलढुंगा",
+"new": "ओखलढुङ्गा",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1675,
+"old": "",
+"new": "प्रदेश नं. ७ ",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2394,
+"old": "प्रदेश नं. ७ ",
+"new": "",
+"day": 20810500
+}
+]
+},
+"sch:5": {
+"adopted": "550087c8cd2247fbdcf50e3d3387283b2a91d69f988c657cf910ed0a8f72b360",
+"today": "973bffd4e0bcb59e5791a397c0d56e123d82c31cc9c8a811c04301ced5467fab",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 191,
+"old": "विषयहरू",
+"new": "विषयहरु",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 213,
+"old": "१",
+"new": "१.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 480,
+"old": "२",
+"new": "२.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 536,
+"old": "३",
+"new": "३.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 671,
+"old": "४",
+"new": "४.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 903,
+"old": "५",
+"new": "५.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1182,
+"old": "६",
+"new": "६.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1420,
+"old": "७",
+"new": "७.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1746,
+"old": "८",
+"new": "८.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1933,
+"old": "९",
+"new": "९.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2354,
+"old": "१०",
+"new": "१०.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2492,
+"old": "११",
+"new": "११.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2662,
+"old": "१२",
+"new": "१२.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2802,
+"old": "१३",
+"new": "१३.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 2838,
+"old": "तथ्यांक",
+"new": "तथ्याङ्क",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2982,
+"old": "१४",
+"new": "१४.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3163,
+"old": "१५",
+"new": "१५.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3479,
+"old": "१६",
+"new": "१६.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3895,
+"old": "१७",
+"new": "१७.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 4093,
+"old": "१८",
+"new": "१८.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 4253,
+"old": "१९",
+"new": "१९.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 4368,
+"old": "२०",
+"new": "२०.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 4550,
+"old": "२१",
+"new": "२१.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 4754,
+"old": "२२",
+"new": "२२.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 4850,
+"old": "२३",
+"new": "२३.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 4976,
+"old": "२४",
+"new": "२४.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 5075,
+"old": "ट्रेडमार्क",
+"new": "टे«डमार्क",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 5167,
+"old": "२५",
+"new": "२५.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 5197,
+"old": "२६",
+"new": "२६.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 5237,
+"old": "२७",
+"new": "२७.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 5611,
+"old": "२८",
+"new": "२८.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 5707,
+"old": "२९",
+"new": "२९.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 5874,
+"old": "३०",
+"new": "३०.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 5968,
+"old": "३१",
+"new": "३१.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 6026,
+"old": "३२",
+"new": "३२.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 6117,
+"old": "३३",
+"new": "३३.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 6251,
+"old": "३४",
+"new": "३४.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 6376,
+"old": "३५",
+"new": "३५.",
+"day": 20810500
+}
+]
+},
+"sch:6": {
+"adopted": "fbd3be4fb9234f495e67d442ab14ea7e2fa86b7a478e4d2e0e6fc32d746632ab",
+"today": "b6fcf978a841a515ec7427939f3fabd4a6ad8719a0c07f597910dcd9514ebc28",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 480,
+"old": "विषयहरू",
+"new": "विषयहरु",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 502,
+"old": "१",
+"new": "१.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 507,
+"old": "प्रदेश",
+"new": "प्रदेशको",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 618,
+"old": "२",
+"new": "२.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 941,
+"old": "३",
+"new": "३.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1029,
+"old": "४",
+"new": "४.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1349,
+"old": "५",
+"new": "५.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1457,
+"old": "६",
+"new": "६.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 1481,
+"old": "तथ्यांक",
+"new": "तथ्याङ्क",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1506,
+"old": "७",
+"new": "७.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1650,
+"old": "८",
+"new": "८.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1805,
+"old": "९",
+"new": "९.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1851,
+"old": "१०",
+"new": "१०.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1970,
+"old": "११",
+"new": "११.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2040,
+"old": "१२",
+"new": "१२.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2092,
+"old": "१३",
+"new": "१३.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2166,
+"old": "१४",
+"new": "१४.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2348,
+"old": "१५",
+"new": "१५.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2411,
+"old": "१६",
+"new": "१६.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2505,
+"old": "१७",
+"new": "१७.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2583,
+"old": "१८",
+"new": "१८.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2735,
+"old": "१९",
+"new": "१९.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2905,
+"old": "२०",
+"new": "२०.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3075,
+"old": "यातायात,",
+"new": "यातायात",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3097,
+"old": "२१",
+"new": "२१.",
+"day": 20810500
+}
+]
+},
+"sch:7": {
+"adopted": "e112c99a699eee266a3f251533031c2ee6784c7efb37cccd626ad33137695b2e",
+"today": "916876afc8435a6decf71ca8b34e2329ef277780be6ce42ec56dc53e77d0cef6",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 304,
+"old": "विषयहरू",
+"new": "विषयहरु",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 326,
+"old": "१",
+"new": "१.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 612,
+"old": "२",
+"new": "२.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 811,
+"old": "३",
+"new": "३.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1110,
+"old": "४",
+"new": "४.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1293,
+"old": "५",
+"new": "५.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1695,
+"old": "६",
+"new": "६.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1821,
+"old": "७",
+"new": "७.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1936,
+"old": "८",
+"new": "८.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2027,
+"old": "९",
+"new": "९.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2068,
+"old": "१०",
+"new": "१०.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2191,
+"old": "११",
+"new": "११.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2486,
+"old": "१२",
+"new": "१२.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2762,
+"old": "१३",
+"new": "१३.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2919,
+"old": "१४",
+"new": "१४.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2990,
+"old": "१५",
+"new": "१५.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3088,
+"old": "१६",
+"new": "१६.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3141,
+"old": "१७",
+"new": "१७.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3342,
+"old": "१८",
+"new": "१८.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3424,
+"old": "१९",
+"new": "१९.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3501,
+"old": "२०",
+"new": "२०.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3601,
+"old": "२१",
+"new": "२१.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3679,
+"old": "२२",
+"new": "२२.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 3840,
+"old": "२३",
+"new": "२३.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 4034,
+"old": "२४",
+"new": "२४.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 4120,
+"old": "२५",
+"new": "२५.",
+"day": 20810500
+}
+]
+},
+"sch:8": {
+"adopted": "4a27deeb8a6805d2572bc47174ac191831727539bb0b1319e80528f7f73355bb",
+"today": "fa99e6fba661520780311d88afa683a4d3d9803ede4217fe4be5e0be88e18fee",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 353,
+"old": "विषयहरू",
+"new": "विषयहरु",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 375,
+"old": "१",
+"new": "१.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 409,
+"old": "२",
+"new": "२.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 452,
+"old": "३",
+"new": "३.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 494,
+"old": "४",
+"new": "४.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 995,
+"old": "५",
+"new": "५.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1072,
+"old": "६",
+"new": "६.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 1099,
+"old": "तथ्यांक",
+"new": "तथ्याङ्क",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1163,
+"old": "७",
+"new": "७.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1288,
+"old": "८",
+"new": "८.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1363,
+"old": "९",
+"new": "९.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1441,
+"old": "१०",
+"new": "१०.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1602,
+"old": "११",
+"new": "११.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1719,
+"old": "१२",
+"new": "१२.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1935,
+"old": "१३",
+"new": "१३.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2015,
+"old": "१४",
+"new": "१४.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2091,
+"old": "१५",
+"new": "१५.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2270,
+"old": "१६",
+"new": "१६.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 2320,
+"old": "अपांगता",
+"new": "अपाङ्गता",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2446,
+"old": "१७",
+"new": "१७.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 2485,
+"old": "तथ्यांक",
+"new": "तथ्याङ्क",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2526,
+"old": "१८",
+"new": "१८.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2655,
+"old": "१९",
+"new": "१९.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2791,
+"old": "२०",
+"new": "२०.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2843,
+"old": "२१",
+"new": "२१.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 2983,
+"old": "२२",
+"new": "२२.",
+"day": 20810500
+}
+]
+},
+"sch:9": {
+"adopted": "082c18765412b554ab9d3f57fc18b75d6936d2181578db69c82c6dad142625d1",
+"today": "fc0d9aecd594b78b9ae0ebcf7e347e892b65c2ae17127978bcbee0512d713d5a",
+"edits": [
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 526,
+"old": "१",
+"new": "१.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 550,
+"old": "२",
+"new": "२.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 632,
+"old": "३",
+"new": "३.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 665,
+"old": "४",
+"new": "४.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 683,
+"old": "५",
+"new": "५.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 794,
+"old": "६",
+"new": "६.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1027,
+"old": "७",
+"new": "७.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1235,
+"old": "८",
+"new": "८.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1276,
+"old": "९",
+"new": "९.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1325,
+"old": "१०",
+"new": "१०.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1416,
+"old": "११",
+"new": "११.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "print:nasal",
+"pos": 1520,
+"old": "तथ्यांक",
+"new": "तथ्याङ्क",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1545,
+"old": "१२",
+"new": "१२.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1652,
+"old": "१३",
+"new": "१३.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1722,
+"old": "१४",
+"new": "१४.",
+"day": 20810500
+},
+{
+"src": "print3",
+"stage": "ne-2081",
+"kind": "unexplained",
+"pos": 1827,
+"old": "१५",
+"new": "१५.",
+"day": 20810500
+}
+]
+}
+}
+}

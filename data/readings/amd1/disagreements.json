@@ -1,0 +1,115 @@
+{
+ "how": "Glyph reading vs Tesseract 5.4 (nep, 300 dpi, psm 6), word diff after tools/norm.py. verdict g = glyph reading matches the page image, s = odd printed form kept as printed. settled_by 'page image' = looked at the crop (hash given); 'reuse' = identical glyph and Tesseract words to a hunk settled that way earlier (see tools/review.py).",
+ "hunks": 8,
+ "by": {
+  "page image/g": 7,
+  "reused/g": 1
+ },
+ "open": 0,
+ "rows": [
+  {
+   "id": "001-01",
+   "page": 1,
+   "glyph": "संक्षिप्त",
+   "tesseract": "संक्षिप",
+   "context": "छ । १. | नाम र प्रारम्भः",
+   "auto_class": "different letters",
+   "verdict": "g",
+   "settled_by": "page image",
+   "reused_from": "",
+   "note": "",
+   "crop_sha256": "48227b00db475426acea016cddca7d9dbc36702fa6906acae583802e9615b266"
+  },
+  {
+   "id": "001-02",
+   "page": 1,
+   "glyph": "२०७२” रहेको",
+   "tesseract": "२०७२”रहेको",
+   "context": "संविधान (पहिलो संशोधन), | छ । (२)",
+   "auto_class": "spacing or punctuation differs",
+   "verdict": "g",
+   "settled_by": "page image",
+   "reused_from": "",
+   "note": "",
+   "crop_sha256": "a182db568cd5bd236caeedba5e26b4ca3f1a3a136e4dd5c972e29d4dc757e162"
+  },
+  {
+   "id": "001-03",
+   "page": 1,
+   "glyph": "छः-",
+   "tesseract": "छःः-",
+   "context": "उपधारा (१) राखिएको | “(१) आर्थिक, सामाजिक",
+   "auto_class": "vowel sign or diacritic differs",
+   "verdict": "g",
+   "settled_by": "page image",
+   "reused_from": "",
+   "note": "",
+   "crop_sha256": "7ca7c71beb170408d0b417d27dfb8da72af7e0c1a5633d45ea470cb64fc9bda8"
+  },
+  {
+   "id": "001-04",
+   "page": 1,
+   "glyph": "लैंङ्गिक",
+   "tesseract": "लैङ्गिक",
+   "context": "अपाङ्गता भएका व्यक्ति, | तथा यौनिक अल्पसंख्यक,",
+   "auto_class": "vowel sign or diacritic differs",
+   "verdict": "g",
+   "settled_by": "reuse",
+   "reused_from": "same glyph and Tesseract words as ne-2081:001-08",
+   "note": "",
+   "crop_sha256": null
+  },
+  {
+   "id": "001-05",
+   "page": 1,
+   "glyph": "यौनिक",
+   "tesseract": "योनिक",
+   "context": "व्यक्ति, लैंङ्गिक तथा | अल्पसंख्यक, किसान, श्रमिक,",
+   "auto_class": "vowel sign or diacritic differs",
+   "verdict": "g",
+   "settled_by": "page image",
+   "reused_from": "",
+   "note": "",
+   "crop_sha256": "83617dda9c60cd220178b7f8202de35f5d128e64ae391ad5bb378678a1dec76b"
+  },
+  {
+   "id": "001-06",
+   "page": 1,
+   "glyph": "आर्यलाई",
+   "tesseract": "अआर्यलाई",
+   "context": "रुपले विपन्न खस | समानुपातिक समावेशी सिद्धान्तका",
+   "auto_class": "different letters",
+   "verdict": "g",
+   "settled_by": "page image",
+   "reused_from": "",
+   "note": "",
+   "crop_sha256": "f7c8caf6ebbd053e36fbf2fff59e78e4593a9d67b87e77a10e6143925fe87645"
+  },
+  {
+   "id": "001-07",
+   "page": 1,
+   "glyph": "आधारमा”",
+   "tesseract": "आधारमा“",
+   "context": "अनुकुलता तथा विशिष्टताका | भन्ने शब्दहरु राखिएका",
+   "auto_class": "different letters",
+   "verdict": "g",
+   "settled_by": "page image",
+   "reused_from": "",
+   "note": "",
+   "crop_sha256": "719018e3f5365de343bd94bc5e8c97392f6069af32884836ec30fe188da95a25"
+  },
+  {
+   "id": "001-08",
+   "page": 1,
+   "glyph": "“(५)",
+   "tesseract": "«[५)",
+   "context": "(५) राखिएको छः- | निर्वाचन क्षेत्र निर्धारण",
+   "auto_class": "different letters",
+   "verdict": "g",
+   "settled_by": "page image",
+   "reused_from": "",
+   "note": "",
+   "crop_sha256": "f899b2d2a68499d0ed7c2443c3d879e6d070338472d5739e4354b95cbe769742"
+  }
+ ]
+}

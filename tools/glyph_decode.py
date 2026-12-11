@@ -20,12 +20,17 @@ for g in (464,465,466,467,468): lab[g]=("ि","P")
 for g,s in {469:"ु",471:"ू",473:"ृ",545:"ा",546:"ी",547:"ी",554:"ो",555:"ौ",556:"ः",559:"े",560:"ै",561:"ँ",562:"ं"}.items(): lab[g]=(s,"M")
 for g,m in {566:"े",567:"ै",568:"ी",574:"ो"}.items(): lab[g]=(m,"MR")
 # ---- labelled in the second round (all 53 remaining Kalimati glyphs, by shape and in-page context) ----
-NEWK={14:(",","O"),15:("-","O"),97:("ऊ","V"),98:("ऋ","V"),106:("ओ","V"),107:("औ","V"),132:("ङ","C"),137:("ञ","C"),
+# Glyph 668 is the dotted circle itself (shape sheet scratch/dates/g668s.png), not a े. Phase 1 read it as े. Marks that follow it
+# (and a pre-base ि before it) are drawn on the circle, so it is a base: "◌" + mark. Changed in phase 2, which found the same pattern
+# 15 times in the Ministry base text (e.g. base p83 निवृत्त◌िभरण). The 2081 reading was rebuilt with this rule; see data/printed_forms.json.
+NEWK={19:("१","O"),24:("६","O"),463:("न्न","C"),
+ 376:("स्र्","H"),417:("ख्न","C"),427:("द्भ","C"),432:("श्न","C"),435:("श्व","C"),   # Ministry base text (shapes in scratch/dates/shapes_base.png, words checked in context; 376 = स + ra-below + halant, the text layer agrees)   # phase 2: first amendment (shapes in scratch/dates/shapes_amd1.png)
+ 14:(",","O"),15:("-","O"),97:("ऊ","V"),98:("ऋ","V"),106:("ओ","V"),107:("औ","V"),132:("ङ","C"),137:("ञ","C"),
  203:("घ्","H"),204:("ङ्","H"),208:("झ्","H"),211:("ठ्","H"),212:("ड्","H"),213:("ढ्","H"),222:("ब्","H"),223:("भ्","H"),
  226:("र्","H"),233:("ह्","H"),234:("क्ष्","H"),275:("घ्र","C"),278:("छ्र","C"),293:("फ्र","C"),294:("ब्र","C"),295:("भ्र","C"),
  296:("म्र","C"),301:("व्र","C"),305:("ह्र","C"),361:("द्र्","H"),373:("र्व्","H"),423:("द्द","C"),431:("प्त","C"),433:("श्च","C"),
  434:("श्ल","C"),443:("ह्य","C"),446:("ह्व","C"),506:("दृ","C"),548:("ी","M"),551:("ी","M"),582:("ैं","M"),587:("ौं","M"),
- 589:("ं","MR"),622:("द्","H"),668:("े","M"),670:("क्क","C"),675:("ट्ट","C"),676:("ट्ठ","C"),679:("ठ्ठ","C"),680:("ड्ड","C"),
+ 589:("ं","MR"),622:("द्","H"),668:("◌","C"),670:("क्क","C"),675:("ट्ट","C"),676:("ट्ठ","C"),679:("ठ्ठ","C"),680:("ड्ड","C"),
  683:("ट्य","C"),684:("ठ्य","C"),685:("ड्य","C"),694:("ञ्च","C"),695:("ञ्ज","C"),
  583:("ैं","M")}   # 583 relabelled: the page prints a dot beside the ai-sign (it is not the dot of the ङ), same shape as 582
 for g,(s,k) in NEWK.items(): lab[g]=(N(s),k)
@@ -34,32 +39,51 @@ HIM={19:"०",20:"१",21:"२",22:"३",23:"४",24:"५",25:"६",26:"७",27:
 HIM_NEW={21,23,24,26,28}
 PRE={3:(" ","S"),15:(",","O"),11:(N("९"),"O"),80:("","PH"),113:("र्","H"),116:("","K")}   # Preeti (simple font)
 PRE_NEW={11,80,113,116}
-OTHER={25:{179:"“",180:"”"},60:{148:N("◈")},65:{3:N(" ")},115:{3:N(" ")},152:{105:N("-")},347:{11:N("(")},354:{9:N("\U0001F56E"),19:N("\U0001F4C1")}}
+# other fonts, keyed by (font name without subset prefix, font type). Same labels as before, now independent of the PDF's object numbers.
+# Preeti Type0 103: small raised mark after the final danda on amd2 p2 (stray printed mark).
+# Wingdings 2 193 = first-amendment note marker in the Ministry consolidated copies.
+# Calibri, Arial and Times New Roman glyphs below were read from the embedded font's own cmap and confirmed against the drawn shape (tools/glyph_shape.py).
+CAL={3:N(" "),853:N(","),854:N(";"),862:N("“"),863:N("”"),884:N("–"),894:N("("),895:N(")")}
+# Page-number fonts of the Ministry files (the number itself is dropped before comparing; each glyph still needs a label from its shape)
+BLACK={3:N(" "),11:N("("),12:N(")")}; BLACK.update({19+i:N(str(i)) for i in range(10)})
+FONT={3:N(" "),11:N("("),12:N(")")}; FONT.update({19+i:N("०१२३४५६७८९"[i]) for i in range(10)})
+OTHER={("Times New Roman","Type0"):{179:"“",180:"”"},("Wingdings 2","Type0"):{148:N("◈"),193:N("✱")},("Calibri","TrueType"):dict(CAL),("Calibri","Type0"):dict(CAL),
+ ("Arial","Type0"):{179:N("“"),180:N("”")},("PCS NEPALI","TrueType"):{4:N("")},   # PCS NEPALI 4: bottom-centre of the amendment pages, draws nothing (300 dpi crop is blank)
+ ("Calibri-Bold","TrueType"):{3:N(" ")},("Calibri,Bold","TrueType"):{3:N(" ")},("Himalli","TrueType"):{3:N(" ")},
+ ("BlackadderITC-Regular","TrueType"):BLACK,("Fontasy Himali","TrueType"):FONT,
+ ("Symbol","Type0"):{105:N("♦")},   # second-amendment note marker in the Ministry consolidated copy (consol2 p205)
+ ("Wingdings2","Type0"):{148:N("◈"),193:N("✱")},("Wingdings-Regular","Type0"):{9:N("\U0001F56E"),19:N("\U0001F4C1")},   # same fonts, named without a space in consol1
+ ("Mangal","Type0"):{3:N(" ")},("Preeti","Type0"):{105:N("-"),103:N("‘")},("Kokila","Type0"):{11:N("(")},("Wingdings","Type0"):{9:N("\U0001F56E"),19:N("\U0001F4C1")}}
+COLLECT=None     # set to a dict to collect unlabelled glyphs instead of raising: (font name, type, gid) -> count
+def miss(r,g,what):
+    if COLLECT is None: raise DecodeError(f"unlabelled {what} glyph {g} in font {r.get('name')} {r.get('ftype')} (object {r['font']})")
+    COLLECT[(r.get("name"),r.get("ftype"),g)]=COLLECT.get((r.get("name"),r.get("ftype"),g),0)+1
+    return ("\uFFFD","C")
 def tokens(r):
-    f=r["font"]
+    f=r["font"]; nm=r.get("name"); ft=r.get("ftype")
     if r.get("ascii"):
         out=[]
         for g in r["gids"]:
             if g==171: out.append(("«","O")); continue   # Times New Roman WinAnsi 0xAB; page 178 prints it inside टे«डमार्क (image checked)
-            if not 32<=g<127: raise DecodeError(f"non-ASCII code {g} in unembedded font {f}")
+            if not 32<=g<127:
+                out.append(miss(r,g,"unembedded-font code")); continue
             out.append((chr(g),"A"))
         return out
     out=[]
     for g in r["gids"]:
-        if f in (12,19):
-            if g not in lab: raise DecodeError(f"unlabelled Kalimati glyph {g}")
-            out.append(lab[g])
-        elif f==10:
-            if g not in HIM: raise DecodeError(f"unlabelled Himalaya glyph {g}")
+        if nm=="Kalimati":
+            out.append(lab[g] if g in lab else miss(r,g,"Kalimati"))
+        elif nm=="HIMALAYA TT FONT":
+            if g not in HIM: out.append(miss(r,g,"Himalaya")); continue
             out.append((N(HIM[g]) if g in HIM_NEW else HIM[g], "S" if g==3 else "O"))
-        elif f==17:
-            if g not in PRE: raise DecodeError(f"unlabelled Preeti glyph {g}")
+        elif nm=="Preeti" and ft=="TrueType":
+            if g not in PRE: out.append(miss(r,g,"Preeti")); continue
             s,k=PRE[g]; out.append((N(s) if (g in PRE_NEW and s) else s,k) if g!=11 else (s,k))
             if g in (80,116): out[-1]=(NEW_OPEN+NEW_CLOSE,k)
-        elif f in OTHER:
-            if g not in OTHER[f]: raise DecodeError(f"unlabelled glyph {g} in font {f}")
-            s=OTHER[f][g]; out.append((s,"S" if s.strip("")==" " else "O"))
-        else: raise DecodeError(f"unknown font xref {f}")
+        elif (nm,ft) in OTHER:
+            if g not in OTHER[(nm,ft)]: out.append(miss(r,g,"other-font")); continue
+            s=OTHER[(nm,ft)][g]; out.append((s,"S" if s.strip("")==" " else "O"))
+        else: out.append(miss(r,g,"unknown-font"))
     return out
 def logical(toks):
     out=[]; st={"pre":False,"cons":[],"mat":[],"reph":False,"lastC":False}
@@ -98,7 +122,7 @@ def logical(toks):
             else: raise DecodeError("प-to-फ stroke with no प before it")
             st["cons"][i]=NEW_OPEN+st["cons"][i]+NEW_CLOSE
         elif k=="V": flush(); st["cons"]=[s]; st["lastC"]=True   # independent vowel can carry ँ ं ः
-        elif k=="S" and st["cons"] and not st["lastC"]: pass   # space glyph right after a half-form is not a word gap
+        elif k=="S" and st["cons"] and not st["lastC"]: pass   # a space glyph right after a half-form is not a word gap (it also sits inside conjuncts, e.g. सम्पन् न). Known cost: consol2 p47 मन्त्रिपरिषद् गठन loses its gap; see data/known_limits.json
         else: flush(); out.append(s)
     flush(); return "".join(out)
 def decode_page(pn,runs):

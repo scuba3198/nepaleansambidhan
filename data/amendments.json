@@ -1,0 +1,59 @@
+{
+ "note": "Amendment instructions, read from the amendment text in sources/moljpa and written as data. `quote_after` names words in the amendment that stand just before the quoted new words; the new words themselves are copied from the amendment reading by tools/amend.py, never typed here. Dates are as printed on the amendment's own page. The second amendment's page prints 2077-03-18; the second consolidated copy prints 2077-03-04 for it. Both are kept (see PLAN.md).",
+ "amd1": {
+  "title": "Constitution of Nepal (First Amendment), 2072",
+  "printed_date_bs": "2072-11-16",
+  "source": "moljpa-1st-amd",
+  "edits": [
+   {
+    "id": "1st-s2",
+    "unit": "art:42",
+    "op": "replace_clause",
+    "from": "(१) सामाजिक",
+    "until": " (२) आर्थिक रूपले",
+    "quote_after": "देहायको उपधारा (१) राखिएको छः–"
+   },
+   {
+    "id": "1st-s3",
+    "unit": "art:84",
+    "op": "replace_words",
+    "old_after": "खण्ड (क) मा रहेका",
+    "new_after": "भन्ने शब्दहरुको सट्टा",
+    "old_in_unit": "भूगोल र जनसंख्या आधारमा"
+   },
+   {
+    "id": "1st-s4-1",
+    "unit": "art:286",
+    "op": "replace_clause",
+    "from": "(५) निर्वाचन क्षेत्र निर्धारण आयोगले",
+    "until": " (६) उपधारा",
+    "quote_after": "देहायको उपधारा (५) राखिएको छः–"
+   },
+   {
+    "id": "1st-s4-2",
+    "unit": "art:286",
+    "op": "insert_after",
+    "search_from": "(६) ",
+    "after": "निर्वाचन क्षेत्र निर्धारण गर्दा",
+    "quote_after": "भन्ने शब्दहरु पछि"
+   }
+  ]
+ },
+ "amd2": {
+  "title": "Constitution of Nepal (Second Amendment), 2077",
+  "printed_date_bs": "2077-03-18",
+  "other_date_bs": "2077-03-04",
+  "other_date_source": "moljpa-consol-2nd page 1",
+  "source": "moljpa-2nd-amd",
+  "edits": [
+   {
+    "id": "2nd-s2",
+    "unit": "sch:3",
+    "op": "replace_unit",
+    "quote_after": "राखिएको छ ।",
+    "strip_prefix": "अनुसूची-३ ",
+    "note": "The new Schedule 3 carries a new picture of the national emblem. Replay checks the words only."
+   }
+  ]
+ }
+}

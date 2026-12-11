@@ -40,7 +40,8 @@
    "sha256": "c35127df68246618e097bc4c41d16a92cbb94acea307d4c9ded3d83df98ef6f7",
    "bytes": 4232064,
    "fetch": "curl, certificate verification ON, default settings, 2026-12-11 (HTTP 200). File name read from the page's download dialog in the built-in browser.",
-   "role": "base text for replay; page 1 prints 'राजपत्रमा प्रकाशित मिति २०७२।०६।०३'; NOT a Gazette scan"
+   "role": "base text for replay (adopted text); read with two readers in phase 2",
+   "label": "Ministry of Law copy from moljpa.gov.np. Not a Gazette scan. Not the Nepal Gazette (rajpatra.dop.gov.np was unreachable)."
   },
   {
    "id": "moljpa-1st-amd",
@@ -51,7 +52,8 @@
    "sha256": "3c9f52a7f525ef433f23a8aa818ba2492c9cffdeaa350bbd346c853e618073c2",
    "bytes": 149725,
    "fetch": "curl, certificate verification ON, default settings, 2026-12-11 (HTTP 200). File name read from the page's download dialog in the built-in browser.",
-   "role": "amendment 1; prints 'राजपत्रमा प्रकाशित मिति २०७२।११।१६'; NOT a Gazette scan"
+   "role": "amendment 1; its own page prints 2072-11-16 (Devanagari digits); amendment words are copied from this reading",
+   "label": "Ministry of Law copy from moljpa.gov.np. Not a Gazette scan. Not the Nepal Gazette (rajpatra.dop.gov.np was unreachable)."
   },
   {
    "id": "moljpa-2nd-amd",
@@ -62,7 +64,8 @@
    "sha256": "c954bdc45934e3367ef4f82462b4a0f190b77eb62b5aa7ba587ec99e572a6ce4",
    "bytes": 260568,
    "fetch": "curl, certificate verification ON, default settings, 2026-12-11 (HTTP 200). File name read from the page's download dialog in the built-in browser.",
-   "role": "amendment 2; prints 'राजपत्रमा प्रकाशित मिति २०७७।०३।१८' (not 03-04); NOT a Gazette scan"
+   "role": "amendment 2; its own page prints 2077-03-18; the second consolidated copy prints 2077-03-04 for the same amendment (both kept, see PLAN.md); new Schedule 3 carries a picture that text replay cannot check",
+   "label": "Ministry of Law copy from moljpa.gov.np. Not a Gazette scan. Not the Nepal Gazette (rajpatra.dop.gov.np was unreachable)."
   },
   {
    "id": "moljpa-consol-1st",
@@ -73,7 +76,8 @@
    "sha256": "e07e055d4147ddc9305523e1de0996be4671e3de12f7c5aeb313c6180d187044",
    "bytes": 4253454,
    "fetch": "curl, certificate verification ON, default settings, 2026-12-11 (HTTP 200). File name read from the page's download dialog in the built-in browser.",
-   "role": "reference only, not read yet"
+   "role": "first consolidated copy; base + amendment 1 is checked against it unit by unit",
+   "label": "Ministry of Law copy from moljpa.gov.np. Not a Gazette scan. Not the Nepal Gazette (rajpatra.dop.gov.np was unreachable)."
   },
   {
    "id": "moljpa-consol-2nd",
@@ -84,7 +88,8 @@
    "sha256": "8f6f732a623c516294e48dc474bc3979e5ffa6ce8721daad8b267e9a028afb28",
    "bytes": 4135376,
    "fetch": "curl, certificate verification ON, default settings, 2026-12-11 (HTTP 200). File name read from the page's download dialog in the built-in browser.",
-   "role": "reference only, not read yet"
+   "role": "second consolidated copy; the replay is checked against it and then against the 2081 text",
+   "label": "Ministry of Law copy from moljpa.gov.np. Not a Gazette scan. Not the Nepal Gazette (rajpatra.dop.gov.np was unreachable)."
   }
  ],
  "models": [
@@ -110,10 +115,58 @@
   "printed_forms": "data/printed_forms.json"
  },
  "derived_sha256": {
-  "data/constitution.json": "682dff53deea5c3fdc25b95cebed315b8cc74fe87874956731bd366b07649fb1",
-  "data/disagreements.json": "49961c7e251daf5d4ea044781f07b969618f3a19d4cf92d6e9ff19be1f16ffe8",
-  "data/rare_glyph_review.json": "08f23d6aa7b6c719e91b21a9753e0a47fb6a6e217ad5bafde3289543a21aded8",
-  "data/printed_forms.json": "d1b55b7503bfd72ac51365201b8c72c0ef0e179a5399b5d4a3a8bb99301c3686"
+  "data/constitution.json": "4465f346fc5c8b9f7bd713c1f23478ef864a40ed10e2dae4f71120b06125ed48",
+  "data/disagreements.json": "baddabf00c0915865b8848367232b1d9028207cb49cbce66bf5e5ad085f73adc",
+  "data/rare_glyph_review.json": "3896ed9a00ddcd02e9376527c59c834bf92ed9246f06845d415b9b94d1045170",
+  "data/printed_forms.json": "6b2b65aa96aaf5ee0dcf0f8d0312843a854909ad2206b77a3945a4fe089c8b25",
+  "data/known_limits.json": "70b2d4f2de82510888e8133104fa24894584909c57f5784d07c647a778b0c314",
+  "data/amendments.json": "f9777deb7df22455dd7891ed7cc45a006442412b096348bcd17e2294d024aff0",
+  "data/edits.json": "8618f60487734a636b3b8d52eaf01e3d99825c15c97e17524259265b96a46659",
+  "data/replay_report.json": "50a83c6ee19bc18e0cf456d299a72fffd6e1fe260c4e35997034f53b41a44aee",
+  "data/texts/base.canon.json": "37ff1febcd1f1c1ad43734188cd778734956a4e8261642526349b57fbfd08084",
+  "data/texts/base.json": "f3743f79a19f29b9202bfb68ac894b488fdf8ddac1ddca3b4296ff1253c0e640",
+  "data/texts/consol1.canon.json": "98bca4ef230b974f440b631299b0e7713c04e56106be3d056bea2903780cca34",
+  "data/texts/consol1.json": "5edc089551691d74b92debcd686e5dc47d1421b2272e79a715ed1d4156d5128e",
+  "data/texts/consol2.canon.json": "58de79532b88508503f1140bb8f34cdeb1fb4eb3df1715b53a93b1a3ee8c5f80",
+  "data/texts/consol2.json": "a740f1f402af2c38e808115124a75d6a455db541c02fdac23371e153b82752ce",
+  "data/texts/ne-2081.canon.json": "332e74613d9c9b38b2212c22dcdbc60a2a14792cfa03c14b785fee1906666c1a",
+  "data/readings/amd1/disagreements.json": "4d28be03bcb1b6ea5f5ab1adddd6050db1d4b80de4dfa56bf7185b76d9b93a5e",
+  "data/readings/amd2/disagreements.json": "51e078392bba0e4ffeb3135dccc3fe5f8a1e82a8769b5d945222fa1b230fda53",
+  "data/readings/base/disagreements.json": "6e9ee9e2c428f8841f2b0e61d1630c94e9db6aeb87c7848daa72e21c41741da5",
+  "data/readings/consol1/disagreements.json": "ec658811d0eb58f38d4be0c39727bf805092187aa0522aa23960600c847f62a0",
+  "data/readings/consol2/disagreements.json": "6a265132228b1d3b9076351443be65c67a54c68d01c77635796dc707fee04cf7",
+  "data/verdicts/00.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/01.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/02.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/03.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/04.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/05.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/06.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/07.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/08.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/09.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/10.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/11.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/12.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/13.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/14.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/15.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/16.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/17.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/18.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/19.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/20.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/21.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/22.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/23.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/24.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/25.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/26.json/": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "data/verdicts/amd1/": "4a0b67ef19fa8bbac1556d235fe63e1d700a888a0709e9442b3d4124746f4cdc",
+  "data/verdicts/amd2/": "eb62df4a3f7c477b1c69b4f4a12948dea2a03a3b0d146f149e7a5036671fc15a",
+  "data/verdicts/base/": "d16c69464a9434358b9d9a7d1a60e6eeba8bfb33900ee42f398760aa476bcdb2",
+  "data/verdicts/consol1/": "9bac0b9273cec8c00ebd16748f6598eaec4cc73d851a2c05f1146cd8be42c747",
+  "data/verdicts/consol2/": "88a80cb272f474167b1f17cd30dfdda1e83717470ff29c0e3dc3f8e6873a0ec2"
  },
  "upstream": {
   "project": "https://github.com/Kuberwastaken/leanvidhan",
@@ -129,5 +182,42 @@
    }
   }
  },
- "glyph_reading_set_sha256": "28987f550aa0bc1677f78c55dd71bfb3816346b701eb54276e9810c4b5d72c65"
+ "reading_sets": {
+  "ne-2081": {
+   "source_id": "ne-2081",
+   "pages": 183,
+   "glyph_sha256": "e97c1081a25e35d2e4a182755101355978146e779eeb108c20da79a9856eb313",
+   "tesseract_sha256": "f6fe82b666a1d8ab10fc567f25d7501f134a5f9c4c95c6e965052d17618a210b"
+  },
+  "base": {
+   "source_id": "moljpa-base-2072",
+   "pages": 219,
+   "glyph_sha256": "136abb140e8025bf4a1af991898fb54983bbba8f9bf529773ce8cd00f4131ef6",
+   "tesseract_sha256": "52b3bc2a006b31637d754f4649bae21e754758aa33350860ca740e5f2e96b4a0"
+  },
+  "amd1": {
+   "source_id": "moljpa-1st-amd",
+   "pages": 1,
+   "glyph_sha256": "7eee320e95699683106f62475596a0e42a0f55da9ec6eaf8d01983f7d6feadfb",
+   "tesseract_sha256": "9e37092286558c8cc79b72913bda41ffe30a885058f28dc5024e9ff24bbb820e"
+  },
+  "consol1": {
+   "source_id": "moljpa-consol-1st",
+   "pages": 219,
+   "glyph_sha256": "f414772e2dcfc393388a07a3b662e51f5b0e5a8b44b9fffc9e27dddd5c46524f",
+   "tesseract_sha256": "8f9749fe15095351c1b07ab94749ef55c0f40b541561506b47ca383ffcfd4ca9"
+  },
+  "amd2": {
+   "source_id": "moljpa-2nd-amd",
+   "pages": 2,
+   "glyph_sha256": "4e9221f6e7bd01116fe956303f92df71f48e85972b547cc899ac83a7c2dbfe9e",
+   "tesseract_sha256": "e6f6f6ea253094c1d6577afac54e2a007fb376e25a70b15754696c8f2bd887a0"
+  },
+  "consol2": {
+   "source_id": "moljpa-consol-2nd",
+   "pages": 218,
+   "glyph_sha256": "6aa4cb227f46840e3c8680d46d3292b4367370c14e1c783f4bf47edc7ef208b9",
+   "tesseract_sha256": "ee835ed2b3dc6b79f480a5d952b3aa392aff45f0bc9f910185d3a7a8a75efd15"
+  }
+ }
 }

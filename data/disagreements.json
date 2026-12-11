@@ -318,13 +318,13 @@
   {
    "id": "007-04",
    "page": 7,
-   "glyph": "पर्नेेे,",
+   "glyph": "पर्नेे,",
    "tesseract": "पर्ने?,",
    "context": "सम्प्रदायबीचको सु-सम्बन्धमा खलल | जातीय भेदभाव वा",
    "auto_class": "different letters",
    "verdict": "s",
    "resolution": "page image shows an odd printed form; glyph reading kept as printed",
-   "note": "stray vowel signs printed (glyph 668 on dotted circle)",
+   "note": "stray vowel signs printed (glyph 668 on dotted circle) Phase 2: the glyph reading now shows the dotted circle (U+25CC) the page prints; tools/norm.py deletes it before comparing. Page crop checked again.",
    "crop_sha256": "cc855532d1ac019d91854f6afe9511658e2e1778713314fdd5709c2f83533651"
   },
   {
@@ -702,13 +702,13 @@
   {
    "id": "013-06",
    "page": 13,
-   "glyph": "आफ्नोेे",
+   "glyph": "आफ्नोे",
    "tesseract": "आफ्नोः",
    "context": "राख्ने प्रत्येक व्यक्तिलाई | आस्था अनुसार धर्मको",
    "auto_class": "vowel sign or diacritic differs",
    "verdict": "s",
    "resolution": "page image shows an odd printed form; glyph reading kept as printed",
-   "note": "stray vowel signs printed (glyph 668)",
+   "note": "stray vowel signs printed (glyph 668) Phase 2: the glyph reading now shows the dotted circle (U+25CC) the page prints; tools/norm.py deletes it before comparing. Page crop checked again.",
    "crop_sha256": "7720d6ccc7bb20dae00be819a7170fca859227dfba0388df7764f390a5be3577"
   },
   {
@@ -2334,13 +2334,13 @@
   {
    "id": "053-02",
    "page": 53,
-   "glyph": "आफंेै",
+   "glyph": "आफंै",
    "tesseract": "आफ?",
    "context": "संसदले आफ्नो कार्यविधि | नियमित गर्नेछ ।",
    "auto_class": "different letters",
    "verdict": "s",
    "resolution": "page image shows an odd printed form; glyph reading kept as printed",
-   "note": "stray े on dotted circle printed beside ं and ै (glyph 668), kept in stream order",
+   "note": "stray े on dotted circle printed beside ं and ै (glyph 668), kept in stream order Phase 2: the glyph reading now shows the dotted circle (U+25CC) the page prints; tools/norm.py deletes it before comparing. Page crop checked again.",
    "crop_sha256": "66b209ebc9d01e85d14eb778fa05adedb1063528fb832ba0d15e857c746e57e5"
   },
   {
@@ -6486,13 +6486,13 @@
   {
    "id": "123-07",
    "page": 123,
-   "glyph": "निर्वाचनकोेे",
+   "glyph": "निर्वाचनकोे",
    "tesseract": "निर्वाचनको?",
    "context": "स्थानीय तहका सदस्यको | संचालन, रेखदेख, निर्देशन",
    "auto_class": "different letters",
    "verdict": "s",
    "resolution": "page image shows an odd printed form; glyph reading kept as printed",
-   "note": "printed stray े on dotted circle (glyph 668) after निर्वाचनको, kept as printed",
+   "note": "printed stray े on dotted circle (glyph 668) after निर्वाचनको, kept as printed Phase 2: the glyph reading now shows the dotted circle (U+25CC) the page prints; tools/norm.py deletes it before comparing. Page crop checked again.",
    "crop_sha256": "437e63cafc7a8fa8cbddfbf07d0405a0801eea26950579274f22d01f7e392355"
   },
   {
@@ -6726,13 +6726,13 @@
   {
    "id": "129-03",
    "page": 129,
-   "glyph": "गर्नेेेछ",
+   "glyph": "गर्नेेछ",
    "tesseract": "गर्नेछ",
    "context": "र सदस्यको नियुक्ति | । (३) राष्ट्रिय",
    "auto_class": "vowel sign or diacritic differs",
    "verdict": "s",
    "resolution": "page image shows an odd printed form; glyph reading kept as printed",
-   "note": "printed stray े on dotted circle (glyph 668) in गर्नेछ, kept as printed",
+   "note": "printed stray े on dotted circle (glyph 668) in गर्नेछ, kept as printed Phase 2: the glyph reading now shows the dotted circle (U+25CC) the page prints; tools/norm.py deletes it before comparing. Page crop checked again.",
    "crop_sha256": "ba73a86ff68cb18400aa867aab0c5ff314dd01204ef243bc9d50309cf89e55e6"
   },
   {
@@ -7326,13 +7326,13 @@
   {
    "id": "137-03",
    "page": 137,
-   "glyph": "गर्नेेेछ",
+   "glyph": "गर्नेेछ",
    "tesseract": "गर्ने?छ",
    "context": "र सदस्यको नियुक्ति | । (३) राष्ट्रिय",
    "auto_class": "different letters",
    "verdict": "s",
    "resolution": "page image shows an odd printed form; glyph reading kept as printed",
-   "note": "printed stray े on dotted circle (glyph 668) in गर्नेछ, kept as printed",
+   "note": "printed stray े on dotted circle (glyph 668) in गर्नेछ, kept as printed Phase 2: the glyph reading now shows the dotted circle (U+25CC) the page prints; tools/norm.py deletes it before comparing. Page crop checked again.",
    "crop_sha256": "717b99dfbde795c59a910b0dd8f23e6d4e4b8e275074c44d51fa1bad92d961ec"
   },
   {
@@ -8730,13 +8730,13 @@
   {
    "id": "159-02",
    "page": 159,
-   "glyph": "उपराष्ट्रपतिकोेे",
+   "glyph": "उपराष्ट्रपतिकोे",
    "tesseract": "उपराष्ट्रपतिको?",
    "context": "निर्वाचित राष्ट्रपति वा | पद कुनै कारणले",
    "auto_class": "different letters",
    "verdict": "s",
    "resolution": "page image shows an odd printed form; glyph reading kept as printed",
-   "note": "printed stray े on dotted circle (glyph 668) after उपराष्ट्रपतिको, kept as printed",
+   "note": "printed stray े on dotted circle (glyph 668) after उपराष्ट्रपतिको, kept as printed Phase 2: the glyph reading now shows the dotted circle (U+25CC) the page prints; tools/norm.py deletes it before comparing. Page crop checked again.",
    "crop_sha256": "f72fd529ff15147765dd8d1e860df07fb55438572bf6567a02474945e506293c"
   },
   {

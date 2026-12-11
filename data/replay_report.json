@@ -1,0 +1,37 @@
+{
+ "units": 318,
+ "units_changed_by_amendment": {
+  "amd1": [
+   "art:286",
+   "art:42",
+   "art:84"
+  ],
+  "amd2": [
+   "sch:3"
+  ]
+ },
+ "edits_by_kind": {
+  "insert_after": 1,
+  "print:circle": 8,
+  "print:dash": 5,
+  "print:nasal": 100,
+  "print:space": 53,
+  "print:vowel": 11,
+  "replace_clause": 2,
+  "replace_unit": 1,
+  "replace_words": 1,
+  "unexplained": 174
+ },
+ "units_with_edits_by_source": {
+  "amd1": 3,
+  "amd2": 1,
+  "print1": 8,
+  "print2": 7,
+  "print3": 90
+ },
+ "units_equal_after_amendments_only": {
+  "consol1": 310,
+  "consol2": 304,
+  "ne-2081": 221
+ }
+}

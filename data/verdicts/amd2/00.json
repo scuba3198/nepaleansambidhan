@@ -1,0 +1,22 @@
+{
+"001-01": {
+"verdict": "g",
+"note": "underline stroke under blank spaces, no letter; glyph reading rightly has nothing"
+},
+"001-02": {
+"verdict": "g",
+"note": ""
+},
+"002-01": {
+"verdict": "g",
+"note": ""
+},
+"002-02": {
+"verdict": "g",
+"note": "the emblem picture; Tesseract text is noise from the drawing"
+},
+"002-03": {
+"verdict": "s",
+"note": "small raised mark after the final danda, printed; kept as read (Preeti glyph 103)"
+}
+}
