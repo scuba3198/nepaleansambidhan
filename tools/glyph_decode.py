@@ -85,6 +85,13 @@ def tokens(r):
             s=OTHER[(nm,ft)][g]; out.append((s,"S" if s.strip("")==" " else "O"))
         else: out.append(miss(r,g,"unknown-font"))
     return out
+# half-form + space glyph + consonant pairs that are one conjunct. Each was seen in the 2081 text or a Ministry copy, in words where no gap is printed
+# (प्त न्न ञ्च श्व ख्न श्न श्च ह्य क्य द्भ ञ्ज फ्न ष्ट, and र्य after a reph-marked half form). A pair not listed here is read as a word gap.
+CONJ={("प्","त"),("न्","न"),("ञ्","च"),("श्","व"),("ख्","न"),("श्","न"),("र्","य"),("श्","च"),("ह्","य"),("क्","य"),("द्","भ"),("ञ्","ज"),("फ्","न"),("ष्","ट")}
+def _inside_conjunct(half, nxt):
+    s,k=nxt
+    if k!="C": return True      # a space or other glyph after the half-form: keep the old rule (no extra gap)
+    return (half.replace(NEW_OPEN,"").replace(NEW_CLOSE,""), s.replace(NEW_OPEN,"").replace(NEW_CLOSE,"")) in CONJ
 def logical(toks):
     out=[]; st={"pre":False,"cons":[],"mat":[],"reph":False,"lastC":False}
     def open_(): return bool(st["cons"] or st["pre"])
@@ -92,7 +99,7 @@ def logical(toks):
         if st["cons"] or st["pre"] or st["mat"] or st["reph"]:
             out.append(("र्" if st["reph"] else "")+"".join(st["cons"])+("ि" if st["pre"] else "")+"".join(st["mat"]))
         st.update(pre=False,cons=[],mat=[],reph=False,lastC=False)
-    for s,k in toks:
+    for _i,(s,k) in enumerate(toks):
         if k=="P":
             if not (st["cons"] and not st["lastC"]): flush()
             st["pre"]=True
@@ -122,7 +129,7 @@ def logical(toks):
             else: raise DecodeError("प-to-फ stroke with no प before it")
             st["cons"][i]=NEW_OPEN+st["cons"][i]+NEW_CLOSE
         elif k=="V": flush(); st["cons"]=[s]; st["lastC"]=True   # independent vowel can carry ँ ं ः
-        elif k=="S" and st["cons"] and not st["lastC"]: pass   # a space glyph right after a half-form is not a word gap (it also sits inside conjuncts, e.g. सम्पन् न). Known cost: consol2 p47 मन्त्रिपरिषद् गठन loses its gap; see data/known_limits.json
+        elif k=="S" and st["cons"] and not st["lastC"] and _inside_conjunct(st["cons"][-1], toks[_i+1] if _i+1<len(toks) else (None,None)): pass   # a space glyph right after a half-form is part of a conjunct (सम्पन् न) when the next glyph completes one of CONJ; otherwise it is a word gap (consol2 p47 मन्त्रिपरिषद् गठन)
         else: flush(); out.append(s)
     flush(); return "".join(out)
 def decode_page(pn,runs):

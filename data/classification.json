@@ -1,0 +1,1410 @@
+{
+ "counts": {
+  "print": 152,
+  "spelling_letter": 2,
+  "words": 20
+ },
+ "fixed_reading_errors": [
+  {
+   "source": "consol2",
+   "page": 47,
+   "was": "मन्त्रिपरिषद्गठन",
+   "page_shows": "मन्त्रिपरिषद् गठन",
+   "fix": "tools/glyph_decode.py: a space glyph after a half-form is part of a conjunct only for the pairs in CONJ; otherwise it is a word gap. All six sources re-decoded: only this page changed."
+  }
+ ],
+ "edits": [
+  {
+   "unit": "preamble",
+   "edit_index": 1,
+   "old": "लैंगिक",
+   "new": "लैंङ्गिक",
+   "class": "print",
+   "reason": "The same word spelled with a dot beside the vowel sign and ङ् in the 2081 text."
+  },
+  {
+   "unit": "art:12",
+   "edit_index": 0,
+   "old": "लैंगिक",
+   "new": "लैंङ्गिक",
+   "class": "print",
+   "reason": "The same word spelled with a dot beside the vowel sign and ङ् in the 2081 text."
+  },
+  {
+   "unit": "art:12",
+   "edit_index": 1,
+   "old": "लैंगिक",
+   "new": "लैंङ्गिक",
+   "class": "print",
+   "reason": "The same word spelled with a dot beside the vowel sign and ङ् in the 2081 text."
+  },
+  {
+   "unit": "art:17",
+   "edit_index": 4,
+   "old": "कार्यमा",
+   "new": "कार्र्यमा",
+   "class": "print",
+   "reason": "The 2081 page draws the sign for र twice in the word; same word."
+  },
+  {
+   "unit": "art:18",
+   "edit_index": 3,
+   "old": "लैंगिक",
+   "new": "लैंङ्गिक",
+   "class": "print",
+   "reason": "The same word spelled with a dot beside the vowel sign and ङ् in the 2081 text."
+  },
+  {
+   "unit": "art:18",
+   "edit_index": 5,
+   "old": "लैंगिक",
+   "new": "लैंङ्गिक",
+   "class": "print",
+   "reason": "The same word spelled with a dot beside the vowel sign and ङ् in the 2081 text."
+  },
+  {
+   "unit": "art:18",
+   "edit_index": 6,
+   "old": "लैंगिक",
+   "new": "लैंङ्गिक",
+   "class": "print",
+   "reason": "The same word spelled with a dot beside the vowel sign and ङ् in the 2081 text."
+  },
+  {
+   "unit": "art:19",
+   "edit_index": 0,
+   "old": "लैंगिक",
+   "new": "लैंङ्गिक",
+   "class": "print",
+   "reason": "The same word spelled with a dot beside the vowel sign and ङ् in the 2081 text."
+  },
+  {
+   "unit": "art:38",
+   "edit_index": 1,
+   "old": "लैंगिक",
+   "new": "लैंङ्गिक",
+   "class": "print",
+   "reason": "The same word spelled with a dot beside the vowel sign and ङ् in the 2081 text."
+  },
+  {
+   "unit": "art:42",
+   "edit_index": 1,
+   "old": "जनजाती,",
+   "new": "जनजाति,",
+   "class": "print",
+   "reason": "Vowel length only."
+  },
+  {
+   "unit": "art:42",
+   "edit_index": 2,
+   "old": "मधेशी,",
+   "new": "मधेसी,",
+   "class": "spelling_letter",
+   "reason": "Name of a group written with श in one copy and स in the other."
+  },
+  {
+   "unit": "art:42",
+   "edit_index": 3,
+   "old": "थारु,",
+   "new": "थारू,",
+   "class": "print",
+   "reason": "Vowel length only."
+  },
+  {
+   "unit": "art:42",
+   "edit_index": 4,
+   "old": "रुपले",
+   "new": "रूपले",
+   "class": "print",
+   "reason": "Vowel length only."
+  },
+  {
+   "unit": "art:42",
+   "edit_index": 5,
+   "old": "राज्यका",
+   "new": "राज्यको",
+   "class": "words",
+   "reason": "One ending changes: राज्यका निकायमा / राज्यको निकायमा. The amendment's own page prints राज्यका."
+  },
+  {
+   "unit": "art:50",
+   "edit_index": 0,
+   "old": "लैंगिक",
+   "new": "लैंङ्गिक",
+   "class": "print",
+   "reason": "The same word spelled with a dot beside the vowel sign and ङ् in the 2081 text."
+  },
+  {
+   "unit": "art:51",
+   "edit_index": 3,
+   "old": "पुनस्र्थापना",
+   "new": "पुनर्स्थापना",
+   "class": "print",
+   "reason": "The same word; the Ministry copy draws the reph after स."
+  },
+  {
+   "unit": "art:76",
+   "edit_index": 2,
+   "old": " मन्त्रिपरिषद् ",
+   "new": " मन्त्रिपरिषद ",
+   "class": "print",
+   "reason": "The 2081 page prints मन्त्रिपरिषद without the halant sign; same word."
+  },
+  {
+   "unit": "art:84",
+   "edit_index": 1,
+   "old": "विशिष्टताका",
+   "new": "विशिष्टता",
+   "class": "words",
+   "reason": "The word-ending का is absent from the 2081 text. The amendment's own page prints विशिष्टताका."
+  },
+  {
+   "unit": "art:104",
+   "edit_index": 1,
+   "old": "आफै",
+   "new": "आफं◌ै",
+   "class": "print",
+   "reason": "The 2081 page draws a vowel sign on a dotted circle after a nasal dot; same word."
+  },
+  {
+   "unit": "art:169",
+   "edit_index": 0,
+   "old": "(ख)",
+   "new": "९ख)",
+   "class": "print",
+   "reason": "The 2081 page draws the opening bracket as a glyph that looks like ९; same clause label."
+  },
+  {
+   "unit": "art:242",
+   "edit_index": 0,
+   "old": "तर",
+   "new": "र",
+   "class": "words",
+   "reason": "A proviso in Article 242 opens with तर (but) in the Ministry copy and with र (and) in the 2081 text. Both pages were read at full size."
+  },
+  {
+   "unit": "art:250",
+   "edit_index": 2,
+   "old": "(८)",
+   "new": "८)",
+   "class": "print",
+   "reason": "The 2081 page has no opening bracket on this clause label."
+  },
+  {
+   "unit": "art:252",
+   "edit_index": 0,
+   "old": "लैंगिक",
+   "new": "लैंङ्गिक",
+   "class": "print",
+   "reason": "The same word spelled with a dot beside the vowel sign and ङ् in the 2081 text."
+  },
+  {
+   "unit": "art:253",
+   "edit_index": 1,
+   "old": "लैंगिक",
+   "new": "लैंङ्गिक",
+   "class": "print",
+   "reason": "The same word spelled with a dot beside the vowel sign and ङ् in the 2081 text."
+  },
+  {
+   "unit": "art:286",
+   "edit_index": 5,
+   "old": "आयोगबाट",
+   "new": "आयोगले",
+   "class": "words",
+   "reason": "Article 286(5) and (6) are worded differently in the two copies: who fixes the areas (आयोगबाट / आयोगले), the basis for dividing them, and the minimum of one constituency per district."
+  },
+  {
+   "unit": "art:286",
+   "edit_index": 6,
+   "old": "धारा",
+   "new": "जनसंख्या",
+   "class": "words",
+   "reason": "Article 286(5) and (6) are worded differently in the two copies: who fixes the areas (आयोगबाट / आयोगले), the basis for dividing them, and the minimum of one constituency per district."
+  },
+  {
+   "unit": "art:286",
+   "edit_index": 7,
+   "old": "८४",
+   "new": "र",
+   "class": "words",
+   "reason": "Article 286(5) and (6) are worded differently in the two copies: who fixes the areas (आयोगबाट / आयोगले), the basis for dividing them, and the minimum of one constituency per district."
+  },
+  {
+   "unit": "art:286",
+   "edit_index": 8,
+   "old": "को",
+   "new": "भूगोललाई",
+   "class": "words",
+   "reason": "Article 286(5) and (6) are worded differently in the two copies: who fixes the areas (आयोगबाट / आयोगले), the basis for dividing them, and the minimum of one constituency per district."
+  },
+  {
+   "unit": "art:286",
+   "edit_index": 9,
+   "old": "उपधारा",
+   "new": "प्रतिनिधित्वको",
+   "class": "words",
+   "reason": "Article 286(5) and (6) are worded differently in the two copies: who fixes the areas (आयोगबाट / आयोगले), the basis for dividing them, and the minimum of one constituency per district."
+  },
+  {
+   "unit": "art:286",
+   "edit_index": 10,
+   "old": "(१)",
+   "new": "आधार",
+   "class": "words",
+   "reason": "Article 286(5) and (6) are worded differently in the two copies: who fixes the areas (आयोगबाट / आयोगले), the basis for dividing them, and the minimum of one constituency per district."
+  },
+  {
+   "unit": "art:286",
+   "edit_index": 11,
+   "old": "को",
+   "new": "मानी देहाय बमोजिम गर्नेछः– (क) मुख्य रुपमा जनसंख्यालाई आधार मानी जनसंख्या र सदस्य संख्याको अनुपात यथासम्भव सम्मान हुने गरी, (ख)",
+   "class": "words",
+   "reason": "Article 286(5) and (6) are worded differently in the two copies: who fixes the areas (आयोगबाट / आयोगले), the basis for dividing them, and the minimum of one constituency per district."
+  },
+  {
+   "unit": "art:286",
+   "edit_index": 12,
+   "old": "को अधीनमा रही प्रतिनिधित्वको लागि जनसंख्यालाई मुख्य र भूगोललाई दोस्रो आधार मानी संघीय कानून ",
+   "new": "",
+   "class": "words",
+   "reason": "Article 286(5) and (6) are worded differently in the two copies: who fixes the areas (आयोगबाट / आयोगले), the basis for dividing them, and the minimum of one constituency per district."
+  },
+  {
+   "unit": "art:286",
+   "edit_index": 13,
+   "old": " प्रदेशमा",
+   "new": "",
+   "class": "words",
+   "reason": "Article 286(5) and (6) are worded differently in the two copies: who fixes the areas (आयोगबाट / आयोगले), the basis for dividing them, and the minimum of one constituency per district."
+  },
+  {
+   "unit": "art:286",
+   "edit_index": 14,
+   "old": "गरिनेछ",
+   "new": "गर्दा",
+   "class": "words",
+   "reason": "Article 286(5) and (6) are worded differently in the two copies: who fixes the areas (आयोगबाट / आयोगले), the basis for dividing them, and the minimum of one constituency per district."
+  },
+  {
+   "unit": "art:286",
+   "edit_index": 15,
+   "old": "र",
+   "new": "यो",
+   "class": "words",
+   "reason": "Article 286(5) and (6) are worded differently in the two copies: who fixes the areas (आयोगबाट / आयोगले), the basis for dividing them, and the minimum of one constituency per district."
+  },
+  {
+   "unit": "art:286",
+   "edit_index": 16,
+   "old": "प्रदेशभित्र",
+   "new": "संविधान प्रारम्भ हुँदाका बखत कायम",
+   "class": "words",
+   "reason": "Article 286(5) and (6) are worded differently in the two copies: who fixes the areas (आयोगबाट / आयोगले), the basis for dividing them, and the minimum of one constituency per district."
+  },
+  {
+   "unit": "art:286",
+   "edit_index": 17,
+   "old": " प्रत्येक",
+   "new": "",
+   "class": "words",
+   "reason": "Article 286(5) and (6) are worded differently in the two copies: who fixes the areas (आयोगबाट / आयोगले), the basis for dividing them, and the minimum of one constituency per district."
+  },
+  {
+   "unit": "art:286",
+   "edit_index": 18,
+   "old": " छन् ",
+   "new": " गरी ",
+   "class": "words",
+   "reason": "Article 286(5) and (6) are worded differently in the two copies: who fixes the areas (आयोगबाट / आयोगले), the basis for dividing them, and the minimum of one constituency per district."
+  },
+  {
+   "unit": "art:297",
+   "edit_index": 1,
+   "old": "अर्को",
+   "new": "अर्का",
+   "class": "words",
+   "reason": "अर्को राष्ट्रपति / अर्का राष्ट्रपति: the form of the word changes."
+  },
+  {
+   "unit": "sch:1",
+   "edit_index": 1,
+   "old": "व्यासार्द्धले",
+   "new": "व्यासाद्र्धले",
+   "class": "print",
+   "reason": "व्यासार्द्ध / व्यासाद्र्ध: the same word; the 2081 page draws the signs in another order."
+  },
+  {
+   "unit": "sch:1",
+   "edit_index": 2,
+   "old": "व्यासार्द्धले",
+   "new": "व्यासाद्र्धले",
+   "class": "print",
+   "reason": "व्यासार्द्ध / व्यासाद्र्ध: the same word; the 2081 page draws the signs in another order."
+  },
+  {
+   "unit": "sch:1",
+   "edit_index": 3,
+   "old": "व्यासार्द्धले",
+   "new": "व्यासाद्र्धले",
+   "class": "print",
+   "reason": "व्यासार्द्ध / व्यासाद्र्ध: the same word; the 2081 page draws the signs in another order."
+  },
+  {
+   "unit": "sch:1",
+   "edit_index": 4,
+   "old": "व्यासार्द्ध",
+   "new": "व्यासाद्र्ध",
+   "class": "print",
+   "reason": "व्यासार्द्ध / व्यासाद्र्ध: the same word; the 2081 page draws the signs in another order."
+  },
+  {
+   "unit": "sch:1",
+   "edit_index": 5,
+   "old": "व्यासार्द्ध",
+   "new": "व्यासाद्र्ध",
+   "class": "print",
+   "reason": "व्यासार्द्ध / व्यासाद्र्ध: the same word; the 2081 page draws the signs in another order."
+  },
+  {
+   "unit": "sch:1",
+   "edit_index": 6,
+   "old": "व्यासार्द्धले",
+   "new": "व्यासाद्र्धले",
+   "class": "print",
+   "reason": "व्यासार्द्ध / व्यासाद्र्ध: the same word; the 2081 page draws the signs in another order."
+  },
+  {
+   "unit": "sch:1",
+   "edit_index": 7,
+   "old": "व्यासार्द्धले",
+   "new": "व्यासाद्र्धले",
+   "class": "print",
+   "reason": "व्यासार्द्ध / व्यासाद्र्ध: the same word; the 2081 page draws the signs in another order."
+  },
+  {
+   "unit": "sch:2",
+   "edit_index": 1,
+   "old": "सयौं",
+   "new": "सयौ",
+   "class": "spelling_letter",
+   "reason": "National anthem: the sign ं is present in one copy and absent in the other."
+  },
+  {
+   "unit": "sch:4",
+   "edit_index": 1,
+   "old": "",
+   "new": "प्रदेश नं. ७ ",
+   "class": "print",
+   "reason": "Row 'प्रदेश नं. ७' of the district table is set in another place because the table is laid out in columns in one copy and across a page break in the other. Same names."
+  },
+  {
+   "unit": "sch:4",
+   "edit_index": 2,
+   "old": "प्रदेश नं. ७ ",
+   "new": "",
+   "class": "print",
+   "reason": "Row 'प्रदेश नं. ७' of the district table is set in another place because the table is laid out in columns in one copy and across a page break in the other. Same names."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 0,
+   "old": "विषयहरू",
+   "new": "विषयहरु",
+   "class": "print",
+   "reason": "Vowel length only."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 1,
+   "old": "१",
+   "new": "१.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 2,
+   "old": "२",
+   "new": "२.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 3,
+   "old": "३",
+   "new": "३.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 4,
+   "old": "४",
+   "new": "४.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 5,
+   "old": "५",
+   "new": "५.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 6,
+   "old": "६",
+   "new": "६.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 7,
+   "old": "७",
+   "new": "७.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 8,
+   "old": "८",
+   "new": "८.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 9,
+   "old": "९",
+   "new": "९.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 10,
+   "old": "१०",
+   "new": "१०.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 11,
+   "old": "११",
+   "new": "११.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 12,
+   "old": "१२",
+   "new": "१२.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 13,
+   "old": "१३",
+   "new": "१३.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 15,
+   "old": "१४",
+   "new": "१४.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 16,
+   "old": "१५",
+   "new": "१५.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 17,
+   "old": "१६",
+   "new": "१६.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 18,
+   "old": "१७",
+   "new": "१७.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 19,
+   "old": "१८",
+   "new": "१८.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 20,
+   "old": "१९",
+   "new": "१९.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 21,
+   "old": "२०",
+   "new": "२०.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 22,
+   "old": "२१",
+   "new": "२१.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 23,
+   "old": "२२",
+   "new": "२२.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 24,
+   "old": "२३",
+   "new": "२३.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 25,
+   "old": "२४",
+   "new": "२४.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 26,
+   "old": "ट्रेडमार्क",
+   "new": "टे«डमार्क",
+   "class": "print",
+   "reason": "The 2081 page prints the word with a legacy-font sign in place of ्र."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 27,
+   "old": "२५",
+   "new": "२५.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 28,
+   "old": "२६",
+   "new": "२६.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 29,
+   "old": "२७",
+   "new": "२७.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 30,
+   "old": "२८",
+   "new": "२८.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 31,
+   "old": "२९",
+   "new": "२९.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 32,
+   "old": "३०",
+   "new": "३०.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 33,
+   "old": "३१",
+   "new": "३१.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 34,
+   "old": "३२",
+   "new": "३२.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 35,
+   "old": "३३",
+   "new": "३३.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 36,
+   "old": "३४",
+   "new": "३४.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:5",
+   "edit_index": 37,
+   "old": "३५",
+   "new": "३५.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 0,
+   "old": "विषयहरू",
+   "new": "विषयहरु",
+   "class": "print",
+   "reason": "Vowel length only."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 1,
+   "old": "१",
+   "new": "१.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 2,
+   "old": "प्रदेश",
+   "new": "प्रदेशको",
+   "class": "words",
+   "reason": "Row 1 of Schedule 6: प्रदेश प्रहरी / प्रदेशको प्रहरी."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 3,
+   "old": "२",
+   "new": "२.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 4,
+   "old": "३",
+   "new": "३.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 5,
+   "old": "४",
+   "new": "४.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 6,
+   "old": "५",
+   "new": "५.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 7,
+   "old": "६",
+   "new": "६.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 9,
+   "old": "७",
+   "new": "७.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 10,
+   "old": "८",
+   "new": "८.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 11,
+   "old": "९",
+   "new": "९.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 12,
+   "old": "१०",
+   "new": "१०.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 13,
+   "old": "११",
+   "new": "११.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 14,
+   "old": "१२",
+   "new": "१२.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 15,
+   "old": "१३",
+   "new": "१३.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 16,
+   "old": "१४",
+   "new": "१४.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 17,
+   "old": "१५",
+   "new": "१५.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 18,
+   "old": "१६",
+   "new": "१६.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 19,
+   "old": "१७",
+   "new": "१७.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 20,
+   "old": "१८",
+   "new": "१८.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 21,
+   "old": "१९",
+   "new": "१९.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 22,
+   "old": "२०",
+   "new": "२०.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 23,
+   "old": "यातायात,",
+   "new": "यातायात",
+   "class": "words",
+   "reason": "Row 20 of Schedule 6: a comma after यातायात is present in the Ministry copy and absent in the 2081 text."
+  },
+  {
+   "unit": "sch:6",
+   "edit_index": 24,
+   "old": "२१",
+   "new": "२१.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 0,
+   "old": "विषयहरू",
+   "new": "विषयहरु",
+   "class": "print",
+   "reason": "Vowel length only."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 1,
+   "old": "१",
+   "new": "१.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 2,
+   "old": "२",
+   "new": "२.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 3,
+   "old": "३",
+   "new": "३.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 4,
+   "old": "४",
+   "new": "४.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 5,
+   "old": "५",
+   "new": "५.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 6,
+   "old": "६",
+   "new": "६.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 7,
+   "old": "७",
+   "new": "७.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 8,
+   "old": "८",
+   "new": "८.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 9,
+   "old": "९",
+   "new": "९.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 10,
+   "old": "१०",
+   "new": "१०.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 11,
+   "old": "११",
+   "new": "११.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 12,
+   "old": "१२",
+   "new": "१२.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 13,
+   "old": "१३",
+   "new": "१३.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 14,
+   "old": "१४",
+   "new": "१४.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 15,
+   "old": "१५",
+   "new": "१५.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 16,
+   "old": "१६",
+   "new": "१६.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 17,
+   "old": "१७",
+   "new": "१७.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 18,
+   "old": "१८",
+   "new": "१८.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 19,
+   "old": "१९",
+   "new": "१९.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 20,
+   "old": "२०",
+   "new": "२०.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 21,
+   "old": "२१",
+   "new": "२१.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 22,
+   "old": "२२",
+   "new": "२२.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 23,
+   "old": "२३",
+   "new": "२३.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 24,
+   "old": "२४",
+   "new": "२४.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:7",
+   "edit_index": 25,
+   "old": "२५",
+   "new": "२५.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 0,
+   "old": "विषयहरू",
+   "new": "विषयहरु",
+   "class": "print",
+   "reason": "Vowel length only."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 1,
+   "old": "१",
+   "new": "१.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 2,
+   "old": "२",
+   "new": "२.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 3,
+   "old": "३",
+   "new": "३.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 4,
+   "old": "४",
+   "new": "४.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 5,
+   "old": "५",
+   "new": "५.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 6,
+   "old": "६",
+   "new": "६.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 8,
+   "old": "७",
+   "new": "७.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 9,
+   "old": "८",
+   "new": "८.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 10,
+   "old": "९",
+   "new": "९.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 11,
+   "old": "१०",
+   "new": "१०.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 12,
+   "old": "११",
+   "new": "११.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 13,
+   "old": "१२",
+   "new": "१२.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 14,
+   "old": "१३",
+   "new": "१३.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 15,
+   "old": "१४",
+   "new": "१४.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 16,
+   "old": "१५",
+   "new": "१५.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 17,
+   "old": "१६",
+   "new": "१६.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 19,
+   "old": "१७",
+   "new": "१७.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 21,
+   "old": "१८",
+   "new": "१८.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 22,
+   "old": "१९",
+   "new": "१९.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 23,
+   "old": "२०",
+   "new": "२०.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 24,
+   "old": "२१",
+   "new": "२१.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:8",
+   "edit_index": 25,
+   "old": "२२",
+   "new": "२२.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:9",
+   "edit_index": 0,
+   "old": "१",
+   "new": "१.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:9",
+   "edit_index": 1,
+   "old": "२",
+   "new": "२.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:9",
+   "edit_index": 2,
+   "old": "३",
+   "new": "३.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:9",
+   "edit_index": 3,
+   "old": "४",
+   "new": "४.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:9",
+   "edit_index": 4,
+   "old": "५",
+   "new": "५.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:9",
+   "edit_index": 5,
+   "old": "६",
+   "new": "६.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:9",
+   "edit_index": 6,
+   "old": "७",
+   "new": "७.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:9",
+   "edit_index": 7,
+   "old": "८",
+   "new": "८.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:9",
+   "edit_index": 8,
+   "old": "९",
+   "new": "९.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:9",
+   "edit_index": 9,
+   "old": "१०",
+   "new": "१०.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:9",
+   "edit_index": 10,
+   "old": "११",
+   "new": "११.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:9",
+   "edit_index": 12,
+   "old": "१२",
+   "new": "१२.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:9",
+   "edit_index": 13,
+   "old": "१३",
+   "new": "१३.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:9",
+   "edit_index": 14,
+   "old": "१४",
+   "new": "१४.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  },
+  {
+   "unit": "sch:9",
+   "edit_index": 15,
+   "old": "१५",
+   "new": "१५.",
+   "class": "print",
+   "reason": "List number printed with a full stop in the 2081 text, without one in the Ministry copy."
+  }
+ ]
+}

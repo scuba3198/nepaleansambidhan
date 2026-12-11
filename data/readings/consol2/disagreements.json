@@ -1840,7 +1840,7 @@
    "verdict": "l",
    "settled_by": "page image",
    "reused_from": "",
-   "note": "page image shows a gap after मन्त्रिपरिषद्; the glyph decoder drops a space glyph after a half-form (it also sits inside conjuncts such as सम्पन् न), so the glyph reading joins the words. Known decoder limit, listed in data/known_limits.json. Not edited.",
+   "note": "page image shows a gap after मन्त्रिपरिषद्; the glyph decoder drops a space glyph after a half-form (it also sits inside conjuncts such as सम्पन् न), so the glyph reading joins the words. Known decoder limit at the time; fixed afterwards in tools/glyph_decode.py (CONJ list), so the glyph reading now has the gap. The `glyph` field above is the reading as it was when this was settled.",
    "crop_sha256": "a679061745c7aefce3c2359ec57f0350a297dde21c8611901bcb17cfc557c485"
   },
   {

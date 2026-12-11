@@ -6,7 +6,9 @@
   "glyph": "मन्त्रिपरिषद्गठन",
   "page_shows": "मन्त्रिपरिषद् गठन",
   "cause": "glyph decoder drops a space glyph that follows a half-form; the same space glyph occurs inside conjuncts, so the rule cannot be narrowed (tried, 492 lines broke)",
-  "effect": "one word gap missing in the glyph reading of the second consolidated copy",
-  "edited": false
+  "effect": "none now; kept as a record",
+  "edited": false,
+  "status": "fixed",
+  "fixed_in": "tools/glyph_decode.py (CONJ list); the glyph reading of consol2 page 47 now has the gap"
  }
 ]
