@@ -1,0 +1,23 @@
+Nepaleansambidhan
+Copyright 2026 the Nepaleansambidhan contributors
+
+This project is built from Leanvidhan by Kuber Mehta (https://github.com/Kuberwastaken/leanvidhan), licensed under the Apache License, Version 2.0.
+The upstream notice follows. It is kept as required by section 4(d) of the licence.
+
+---- Leanvidhan NOTICE ----
+Leanvidhan
+Copyright 2026 Kuber Mehta
+
+The code, proofs, readings and site are licensed under the Apache License, Version 2.0.
+
+The text of the Constitution of India, of Acts of Parliament and of bills is the work of the Government and Parliament of India and is
+reproduced from the sources listed in data/MANIFEST.json. This licence does not cover it.
+
+The central Acts come from open-laws (https://github.com/kanoonhq/open-laws), under its own licence.
+Fonts in site/fonts are under the SIL Open Font Licence: Tiro Devanagari Hindi (Tiro Typeworks), Anek Latin (Ek Type), Fira Code.
+---- end of Leanvidhan NOTICE ----
+
+Our code and readings are under the Apache License, Version 2.0 (see LICENSE).
+The text of the Constitution of Nepal is the work of the Government of Nepal. It is read from the Nepal Law Commission PDFs listed
+with their sha256 in data/MANIFEST.json. This licence does not cover it.
+Tesseract (Apache 2.0) and the tessdata_best nep model (Apache 2.0) are used as a second reading and are not shipped.

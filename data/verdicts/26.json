@@ -1,0 +1,90 @@
+{
+"179-04": {
+"verdict": "g",
+"note": "Schedules 6 to 9 (pp179-183) checked line by line against full page images; glyph text matches, Tesseract returns noise on the small-print tables"
+},
+"180-01": {
+"verdict": "g",
+"note": ""
+},
+"180-02": {
+"verdict": "g",
+"note": ""
+},
+"180-03": {
+"verdict": "g",
+"note": ""
+},
+"180-04": {
+"verdict": "g",
+"note": ""
+},
+"180-05": {
+"verdict": "g",
+"note": ""
+},
+"180-06": {
+"verdict": "g",
+"note": ""
+},
+"180-07": {
+"verdict": "g",
+"note": ""
+},
+"180-08": {
+"verdict": "g",
+"note": ""
+},
+"180-09": {
+"verdict": "g",
+"note": ""
+},
+"180-10": {
+"verdict": "g",
+"note": ""
+},
+"181-01": {
+"verdict": "g",
+"note": ""
+},
+"181-02": {
+"verdict": "g",
+"note": ""
+},
+"181-03": {
+"verdict": "g",
+"note": ""
+},
+"182-01": {
+"verdict": "g",
+"note": ""
+},
+"182-02": {
+"verdict": "g",
+"note": ""
+},
+"182-03": {
+"verdict": "g",
+"note": ""
+},
+"183-01": {
+"verdict": "g",
+"note": ""
+},
+"183-02": {
+"verdict": "g",
+"note": ""
+},
+"183-03": {
+"verdict": "g",
+"note": ""
+},
+"183-04": {
+"verdict": "g",
+"note": ""
+},
+"183-05": {
+"verdict": "g",
+"note": ""
+}
+}

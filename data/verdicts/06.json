@@ -1,0 +1,130 @@
+{
+"053-01": {
+"verdict": "g",
+"note": ""
+},
+"053-02": {
+"verdict": "s",
+"note": "stray े on dotted circle printed beside ं and ै (glyph 668), kept in stream order"
+},
+"053-03": {
+"verdict": "g",
+"note": "narrow space glyph after the number"
+},
+"053-04": {
+"verdict": "g",
+"note": ""
+},
+"053-05": {
+"verdict": "g",
+"note": ""
+},
+"055-01": {
+"verdict": "g",
+"note": ""
+},
+"055-02": {
+"verdict": "g",
+"note": ""
+},
+"055-03": {
+"verdict": "g",
+"note": ""
+},
+"055-04": {
+"verdict": "g",
+"note": ""
+},
+"055-05": {
+"verdict": "g",
+"note": ""
+},
+"055-06": {
+"verdict": "g",
+"note": ""
+},
+"055-07": {
+"verdict": "g",
+"note": ""
+},
+"055-08": {
+"verdict": "g",
+"note": ""
+},
+"056-01": {
+"verdict": "g",
+"note": ""
+},
+"056-02": {
+"verdict": "g",
+"note": ""
+},
+"057-01": {
+"verdict": "g",
+"note": ""
+},
+"057-02": {
+"verdict": "g",
+"note": ""
+},
+"058-01": {
+"verdict": "g",
+"note": ""
+},
+"058-02": {
+"verdict": "g",
+"note": ""
+},
+"059-01": {
+"verdict": "g",
+"note": "narrow space glyph after the number"
+},
+"059-02": {
+"verdict": "g",
+"note": ""
+},
+"059-03": {
+"verdict": "g",
+"note": ""
+},
+"059-04": {
+"verdict": "g",
+"note": "narrow space glyph after the number"
+},
+"059-05": {
+"verdict": "g",
+"note": ""
+},
+"059-06": {
+"verdict": "g",
+"note": "narrow space glyph after the number"
+},
+"059-07": {
+"verdict": "g",
+"note": ""
+},
+"059-08": {
+"verdict": "g",
+"note": "narrow space glyph after the number"
+},
+"060-01": {
+"verdict": "g",
+"note": ""
+},
+"060-02": {
+"verdict": "g",
+"note": ""
+},
+"060-03": {
+"verdict": "g",
+"note": ""
+},
+"060-04": {
+"verdict": "g",
+"note": "narrow space glyph after the number"
+},
+"060-05": {
+"verdict": "g",
+"note": ""
+}
+}

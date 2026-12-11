@@ -1,0 +1,130 @@
+{
+"009-02": {
+"verdict": "g",
+"note": ""
+},
+"009-03": {
+"verdict": "g",
+"note": ""
+},
+"009-04": {
+"verdict": "g",
+"note": ""
+},
+"009-05": {
+"verdict": "g",
+"note": ""
+},
+"009-06": {
+"verdict": "g",
+"note": ""
+},
+"009-07": {
+"verdict": "g",
+"note": ""
+},
+"009-08": {
+"verdict": "g",
+"note": ""
+},
+"010-01": {
+"verdict": "g",
+"note": ""
+},
+"010-02": {
+"verdict": "g",
+"note": ""
+},
+"011-01": {
+"verdict": "g",
+"note": ""
+},
+"011-02": {
+"verdict": "g",
+"note": ""
+},
+"011-03": {
+"verdict": "g",
+"note": ""
+},
+"011-04": {
+"verdict": "g",
+"note": ""
+},
+"011-05": {
+"verdict": "g",
+"note": ""
+},
+"012-01": {
+"verdict": "g",
+"note": ""
+},
+"012-02": {
+"verdict": "g",
+"note": ""
+},
+"012-03": {
+"verdict": "g",
+"note": ""
+},
+"012-04": {
+"verdict": "g",
+"note": ""
+},
+"012-05": {
+"verdict": "g",
+"note": ""
+},
+"012-06": {
+"verdict": "g",
+"note": ""
+},
+"013-01": {
+"verdict": "g",
+"note": ""
+},
+"013-02": {
+"verdict": "g",
+"note": ""
+},
+"013-03": {
+"verdict": "g",
+"note": ""
+},
+"013-04": {
+"verdict": "g",
+"note": ""
+},
+"013-05": {
+"verdict": "s",
+"note": "printed सटृा (ट with vocalic-R sign), not सट्टा"
+},
+"013-06": {
+"verdict": "s",
+"note": "stray vowel signs printed (glyph 668)"
+},
+"014-01": {
+"verdict": "g",
+"note": ""
+},
+"014-02": {
+"verdict": "g",
+"note": ""
+},
+"014-03": {
+"verdict": "g",
+"note": ""
+},
+"015-01": {
+"verdict": "g",
+"note": ""
+},
+"015-02": {
+"verdict": "g",
+"note": ""
+},
+"015-03": {
+"verdict": "g",
+"note": ""
+}
+}

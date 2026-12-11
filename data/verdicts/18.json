@@ -1,0 +1,130 @@
+{
+"132-04": {
+"verdict": "g",
+"note": ""
+},
+"132-05": {
+"verdict": "g",
+"note": ""
+},
+"132-06": {
+"verdict": "g",
+"note": ""
+},
+"133-01": {
+"verdict": "g",
+"note": ""
+},
+"133-02": {
+"verdict": "g",
+"note": ""
+},
+"133-03": {
+"verdict": "g",
+"note": ""
+},
+"133-04": {
+"verdict": "g",
+"note": ""
+},
+"133-05": {
+"verdict": "g",
+"note": ""
+},
+"133-06": {
+"verdict": "g",
+"note": ""
+},
+"133-07": {
+"verdict": "g",
+"note": ""
+},
+"133-08": {
+"verdict": "g",
+"note": ""
+},
+"133-09": {
+"verdict": "g",
+"note": ""
+},
+"134-01": {
+"verdict": "g",
+"note": ""
+},
+"134-02": {
+"verdict": "g",
+"note": ""
+},
+"134-03": {
+"verdict": "g",
+"note": ""
+},
+"134-04": {
+"verdict": "g",
+"note": ""
+},
+"134-05": {
+"verdict": "g",
+"note": ""
+},
+"135-01": {
+"verdict": "g",
+"note": ""
+},
+"135-02": {
+"verdict": "g",
+"note": ""
+},
+"135-03": {
+"verdict": "g",
+"note": ""
+},
+"135-04": {
+"verdict": "g",
+"note": ""
+},
+"135-05": {
+"verdict": "g",
+"note": ""
+},
+"135-06": {
+"verdict": "g",
+"note": ""
+},
+"135-07": {
+"verdict": "g",
+"note": ""
+},
+"135-08": {
+"verdict": "g",
+"note": ""
+},
+"136-01": {
+"verdict": "g",
+"note": ""
+},
+"136-02": {
+"verdict": "g",
+"note": ""
+},
+"136-03": {
+"verdict": "g",
+"note": ""
+},
+"136-04": {
+"verdict": "g",
+"note": "zoom 5x, छुवाछूत matches (short ु then long ू)"
+},
+"136-05": {
+"verdict": "g",
+"note": ""
+},
+"136-06": {
+"verdict": "g",
+"note": "zoom 5x, छूवाछूत matches (both long ू); Tesseract collapsed ू to ु"
+},
+"137-01": {
+"verdict": "g",
+"note": ""
+}
+}

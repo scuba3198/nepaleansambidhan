@@ -1,0 +1,78 @@
+{
+ "fetched": "2026-12-11",
+ "sources": [
+  {
+   "id": "ne-2081",
+   "title": "Constitution of Nepal, Nepali, unicode भाद्र २०८१, 183 pages",
+   "address": "https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A4%95%E0%A5%8B%20%E0%A4%B8_%E0%A4%82%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BE%E0%A4%A8%20unicode%20%E0%A4%AD%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%B0%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A7_mtbuyjt.pdf",
+   "file": "sources/constitution-ne-2081.pdf",
+   "sha256": "5110a034bd4e37d5970a9515a4f9d937614b47509082642542aa3c004d1ff6b4",
+   "bytes": 3209892,
+   "fetch": "curl, certificate verification ON, default settings, 2026-12-11 (HTTP 200); first fetch used -k and --http1.1, refetched verified and the hash is identical",
+   "role": "the text parsed and proved"
+  },
+  {
+   "id": "en-2nd-amd",
+   "title": "Constitution of Nepal, English, 2nd amendment, 202 pages",
+   "address": "http://giwmscdnone.gov.np/media/files/Constitution%20of%20Nepal%20(2nd%20amd.%20English)_xf33zb3.pdf",
+   "file": "sources/constitution-en-2nd-amd.pdf",
+   "sha256": "13e93bd7caf254c49229b09bf8b3a9ca8f7d4d8a2c5cc1c077150f553cab2176",
+   "bytes": 3869599,
+   "fetch": "curl, certificate verification ON, default settings, 2026-12-11 (HTTP 200); the http address answers 301 to https, followed with -L",
+   "role": "reference only, not parsed in phase 1"
+  },
+  {
+   "id": "landing",
+   "title": "Law Commission landing page",
+   "address": "https://lawcommission.gov.np/content/13437/",
+   "file": null,
+   "sha256": "17caeadd1680b25d653fea39c98ac7d21494500deaa30561f0c864bbd66b907c",
+   "bytes": 135171,
+   "fetch": "curl, certificate verification ON, default settings, 2026-12-11 (HTTP 200)",
+   "role": "where the two PDF links were found; page itself not kept"
+  }
+ ],
+ "models": [
+  {
+   "id": "tesseract-nep",
+   "file": "tools-cache/tessdata/nep.traineddata",
+   "sha256": "54907633d05bb9fae7dbfb3d8a61ddf2f579127375aa53b8afc657efb34a79f0",
+   "note": "tessdata_best nep.traineddata, not committed; fetch it again and check this hash"
+  }
+ ],
+ "tools": {
+  "tesseract": "tesseract v5.4.0.20240606",
+  "python": "3.13.17",
+  "pymupdf": "1.26.7",
+  "pillow": "13.0.0"
+ },
+ "derived": {
+  "glyph_reading": "data/readings/glyph/",
+  "tesseract_reading": "data/readings/tesseract/",
+  "parsed": "data/constitution.json",
+  "disagreements": "data/disagreements.json",
+  "rare_glyph_review": "data/rare_glyph_review.json",
+  "printed_forms": "data/printed_forms.json"
+ },
+ "derived_sha256": {
+  "data/constitution.json": "682dff53deea5c3fdc25b95cebed315b8cc74fe87874956731bd366b07649fb1",
+  "data/disagreements.json": "49961c7e251daf5d4ea044781f07b969618f3a19d4cf92d6e9ff19be1f16ffe8",
+  "data/rare_glyph_review.json": "08f23d6aa7b6c719e91b21a9753e0a47fb6a6e217ad5bafde3289543a21aded8",
+  "data/printed_forms.json": "d1b55b7503bfd72ac51365201b8c72c0ef0e179a5399b5d4a3a8bb99301c3686"
+ },
+ "upstream": {
+  "project": "https://github.com/Kuberwastaken/leanvidhan",
+  "license": "Apache-2.0",
+  "files": {
+   "LICENSE": {
+    "address": "https://raw.githubusercontent.com/Kuberwastaken/leanvidhan/main/LICENSE",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+   },
+   "NOTICE (upstream, kept as a block inside our NOTICE)": {
+    "address": "https://raw.githubusercontent.com/Kuberwastaken/leanvidhan/main/NOTICE",
+    "sha256": "a104dc93231a014822ad5622a75a882f7aac09f9080f48d39147e9160db24f76"
+   }
+  }
+ },
+ "glyph_reading_set_sha256": "28987f550aa0bc1677f78c55dd71bfb3816346b701eb54276e9810c4b5d72c65"
+}

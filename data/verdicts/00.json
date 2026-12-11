@@ -1,0 +1,130 @@
+{
+"001-01": {
+"verdict": "g",
+"note": ""
+},
+"001-02": {
+"verdict": "g",
+"note": ""
+},
+"001-03": {
+"verdict": "g",
+"note": ""
+},
+"001-04": {
+"verdict": "g",
+"note": ""
+},
+"001-05": {
+"verdict": "g",
+"note": ""
+},
+"001-06": {
+"verdict": "g",
+"note": ""
+},
+"001-07": {
+"verdict": "g",
+"note": ""
+},
+"001-08": {
+"verdict": "g",
+"note": ""
+},
+"001-09": {
+"verdict": "g",
+"note": ""
+},
+"002-01": {
+"verdict": "g",
+"note": ""
+},
+"003-01": {
+"verdict": "g",
+"note": ""
+},
+"003-02": {
+"verdict": "g",
+"note": ""
+},
+"003-03": {
+"verdict": "g",
+"note": ""
+},
+"003-04": {
+"verdict": "g",
+"note": ""
+},
+"003-05": {
+"verdict": "g",
+"note": ""
+},
+"004-01": {
+"verdict": "g",
+"note": ""
+},
+"005-01": {
+"verdict": "g",
+"note": ""
+},
+"005-02": {
+"verdict": "g",
+"note": ""
+},
+"006-01": {
+"verdict": "g",
+"note": ""
+},
+"006-02": {
+"verdict": "g",
+"note": ""
+},
+"006-03": {
+"verdict": "g",
+"note": ""
+},
+"006-04": {
+"verdict": "g",
+"note": ""
+},
+"007-01": {
+"verdict": "g",
+"note": ""
+},
+"007-02": {
+"verdict": "g",
+"note": ""
+},
+"007-03": {
+"verdict": "g",
+"note": ""
+},
+"007-04": {
+"verdict": "s",
+"note": "stray vowel signs printed (glyph 668 on dotted circle)"
+},
+"007-05": {
+"verdict": "g",
+"note": ""
+},
+"008-01": {
+"verdict": "g",
+"note": ""
+},
+"008-02": {
+"verdict": "g",
+"note": ""
+},
+"008-03": {
+"verdict": "s",
+"note": "extra ra hook printed (glyph 226)"
+},
+"008-04": {
+"verdict": "g",
+"note": ""
+},
+"009-01": {
+"verdict": "g",
+"note": ""
+}
+}

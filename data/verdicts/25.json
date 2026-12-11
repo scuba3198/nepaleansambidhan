@@ -1,0 +1,130 @@
+{
+"175-12": {
+"verdict": "g",
+"note": ""
+},
+"175-13": {
+"verdict": "g",
+"note": ""
+},
+"176-01": {
+"verdict": "g",
+"note": ""
+},
+"176-02": {
+"verdict": "g",
+"note": ""
+},
+"176-03": {
+"verdict": "g",
+"note": ""
+},
+"176-04": {
+"verdict": "g",
+"note": ""
+},
+"176-05": {
+"verdict": "g",
+"note": ""
+},
+"176-06": {
+"verdict": "g",
+"note": ""
+},
+"176-07": {
+"verdict": "g",
+"note": "table cells in the glyph reading are the same names as the page; layout only"
+},
+"176-08": {
+"verdict": "g",
+"note": "same as row 9"
+},
+"176-09": {
+"verdict": "g",
+"note": ""
+},
+"176-10": {
+"verdict": "g",
+"note": ""
+},
+"176-11": {
+"verdict": "g",
+"note": ""
+},
+"177-01": {
+"verdict": "g",
+"note": ""
+},
+"177-02": {
+"verdict": "g",
+"note": "small print; whole p177 table checked against the page image, matches"
+},
+"177-03": {
+"verdict": "g",
+"note": ""
+},
+"177-04": {
+"verdict": "g",
+"note": "small print; p177 checked against page image"
+},
+"177-05": {
+"verdict": "g",
+"note": ""
+},
+"177-06": {
+"verdict": "g",
+"note": ""
+},
+"177-07": {
+"verdict": "g",
+"note": "small print; p177 checked"
+},
+"177-08": {
+"verdict": "g",
+"note": "small print; p177 checked"
+},
+"177-09": {
+"verdict": "g",
+"note": ""
+},
+"177-10": {
+"verdict": "g",
+"note": ""
+},
+"177-11": {
+"verdict": "g",
+"note": "small print; p177 checked"
+},
+"178-01": {
+"verdict": "s",
+"note": "p178 checked against page image; टे«डमार्क printed with « as kept"
+},
+"178-02": {
+"verdict": "g",
+"note": ""
+},
+"178-03": {
+"verdict": "g",
+"note": "small print; p178 checked"
+},
+"178-04": {
+"verdict": "g",
+"note": ""
+},
+"178-05": {
+"verdict": "g",
+"note": ""
+},
+"179-01": {
+"verdict": "g",
+"note": ""
+},
+"179-02": {
+"verdict": "g",
+"note": "p179 table text; checked in sheet 26 review"
+},
+"179-03": {
+"verdict": "g",
+"note": "p179 table text; checked in sheet 26 review"
+}
+}

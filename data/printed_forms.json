@@ -1,0 +1,104 @@
+{
+ "policy": "Kept as printed. The glyph reading is a transcription of the PDF, so a typo in the PDF stays in data/readings/glyph and in data/constitution.json. Nothing is hand-edited. Correcting any of them is a separate, recorded step for a later phase.",
+ "forms": [
+  {
+   "text": "विरुद्व",
+   "what": "printed द्व where द्ध is expected (article 38(3))",
+   "pages": {
+    "16": 1
+   }
+  },
+  {
+   "text": "छ्रैन",
+   "what": "printed form",
+   "pages": {
+    "73": 1
+   }
+  },
+  {
+   "text": "अनुकुलता",
+   "what": "printed कु where कू is expected",
+   "pages": {
+    "42": 1,
+    "154": 1
+   }
+  },
+  {
+   "text": "ब्यहोर्नु",
+   "what": "printed ब्य where व्य is expected",
+   "pages": {
+    "26": 1
+   }
+  },
+  {
+   "text": "सटृा",
+   "what": "ट with the ृ sign where ट्ट is expected",
+   "pages": {
+    "13": 1
+   }
+  },
+  {
+   "text": "कार्र्यमा",
+   "what": "extra ra hook (Kalimati glyph 226) after reph",
+   "pages": {
+    "8": 1
+   }
+  },
+  {
+   "text": "सम्पूर्र्ण",
+   "what": "extra ra hook (Kalimati glyph 226) after reph",
+   "pages": {
+    "148": 1
+   }
+  },
+  {
+   "text": "व्यासाद्र्ध",
+   "what": "reph after द् in the figure text",
+   "pages": {
+    "170": 7
+   }
+  },
+  {
+   "text": "टे«डमार्क",
+   "what": "« (Times New Roman code 171) printed inside the word",
+   "pages": {
+    "178": 1
+   }
+  },
+  {
+   "text": "९ख)",
+   "what": "a ९-shaped mark where ( is expected (Preeti glyph 11)",
+   "pages": {
+    "84": 1
+   }
+  },
+  {
+   "text": "ेे",
+   "what": "stray े drawn on a dotted circle (Kalimati glyph 668) (p53 आफंेै has one े beside ं and ै)",
+   "pages": {
+    "7": 1,
+    "13": 1,
+    "123": 1,
+    "129": 1,
+    "137": 1,
+    "159": 1,
+    "53": 1
+   }
+  }
+ ],
+ "decoder_rules": [
+  {
+   "rule": "reph on a lone ई (gid 95) with no matra is dropped",
+   "why": "the page image (p79 व्यक्तिलाई) shows the reph merged into the ई curl, no separate mark; pixel diff of 76 px",
+   "logged_in": "glyph_decode.OVERLAID"
+  },
+  {
+   "rule": "reph on a lone इ (gid 94) with no matra becomes ई",
+   "why": "p125 पुर्‍याई prints the reph over इ as ई"
+  },
+  {
+   "rule": "Preeti gid 113 and Kalimati gid 226 are a half-form ra (hook) between a cluster and ya, not a reph",
+   "why": "पुर्‍याउनु, दोहोर्‍याउने on the page images"
+  }
+ ]
+}

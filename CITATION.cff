@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "This project is built from Leanvidhan by Kuber Mehta. Please cite both."
+title: "Nepaleansambidhan"
+type: software
+license: Apache-2.0
+references:
+  - type: software
+    title: "Leanvidhan"
+    authors:
+      - family-names: Mehta
+        given-names: Kuber
+    url: "https://github.com/Kuberwastaken/leanvidhan"
+    license: Apache-2.0

@@ -1,0 +1,130 @@
+{
+"032-01": {
+"verdict": "g",
+"note": ""
+},
+"033-01": {
+"verdict": "g",
+"note": ""
+},
+"033-02": {
+"verdict": "g",
+"note": ""
+},
+"034-01": {
+"verdict": "g",
+"note": ""
+},
+"034-02": {
+"verdict": "g",
+"note": ""
+},
+"034-03": {
+"verdict": "g",
+"note": ""
+},
+"034-04": {
+"verdict": "g",
+"note": ""
+},
+"034-05": {
+"verdict": "g",
+"note": ""
+},
+"035-01": {
+"verdict": "g",
+"note": ""
+},
+"035-02": {
+"verdict": "g",
+"note": ""
+},
+"035-03": {
+"verdict": "g",
+"note": ""
+},
+"036-01": {
+"verdict": "g",
+"note": ""
+},
+"036-02": {
+"verdict": "g",
+"note": ""
+},
+"036-03": {
+"verdict": "g",
+"note": ""
+},
+"037-01": {
+"verdict": "g",
+"note": ""
+},
+"037-02": {
+"verdict": "g",
+"note": ""
+},
+"039-01": {
+"verdict": "g",
+"note": ""
+},
+"039-02": {
+"verdict": "g",
+"note": ""
+},
+"039-03": {
+"verdict": "g",
+"note": ""
+},
+"040-01": {
+"verdict": "g",
+"note": ""
+},
+"040-02": {
+"verdict": "g",
+"note": ""
+},
+"042-01": {
+"verdict": "g",
+"note": ""
+},
+"042-02": {
+"verdict": "g",
+"note": ""
+},
+"042-03": {
+"verdict": "g",
+"note": "page prints अनुकुलता (short u)"
+},
+"042-04": {
+"verdict": "g",
+"note": ""
+},
+"042-05": {
+"verdict": "g",
+"note": ""
+},
+"042-06": {
+"verdict": "g",
+"note": ""
+},
+"042-07": {
+"verdict": "g",
+"note": ""
+},
+"042-08": {
+"verdict": "g",
+"note": "Tesseract read the footnote diamond marker as a letter"
+},
+"043-01": {
+"verdict": "g",
+"note": ""
+},
+"043-02": {
+"verdict": "g",
+"note": ""
+},
+"043-03": {
+"verdict": "g",
+"note": ""
+}
+}

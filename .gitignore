@@ -1,0 +1,4 @@
+scratch/
+tools-cache/
+__pycache__/
+*.pyc

@@ -1,0 +1,130 @@
+{
+"170-15": {
+"verdict": "g",
+"note": ""
+},
+"171-01": {
+"verdict": "g",
+"note": ""
+},
+"171-02": {
+"verdict": "g",
+"note": ""
+},
+"171-03": {
+"verdict": "g",
+"note": ""
+},
+"171-04": {
+"verdict": "g",
+"note": ""
+},
+"171-05": {
+"verdict": "g",
+"note": ""
+},
+"171-06": {
+"verdict": "g",
+"note": "diagram letters match"
+},
+"172-01": {
+"verdict": "g",
+"note": ""
+},
+"172-02": {
+"verdict": "g",
+"note": ""
+},
+"173-01": {
+"verdict": "g",
+"note": ""
+},
+"173-02": {
+"verdict": "g",
+"note": "crop is the coat of arms image, no text; Tesseract output is noise"
+},
+"173-03": {
+"verdict": "g",
+"note": "marker 🕮 plus दोस्रो; glyph matches"
+},
+"174-01": {
+"verdict": "g",
+"note": "Tesseract splits table rows, glyph reading joins the same cells; words match (see row 21)"
+},
+"174-02": {
+"verdict": "g",
+"note": ""
+},
+"174-03": {
+"verdict": "g",
+"note": ""
+},
+"174-04": {
+"verdict": "g",
+"note": ""
+},
+"174-05": {
+"verdict": "g",
+"note": ""
+},
+"174-06": {
+"verdict": "g",
+"note": ""
+},
+"174-07": {
+"verdict": "g",
+"note": ""
+},
+"174-08": {
+"verdict": "g",
+"note": ""
+},
+"174-09": {
+"verdict": "g",
+"note": "glyph reading lists the eight district cells in order, same words as Tesseract rows 13-20"
+},
+"175-01": {
+"verdict": "g",
+"note": "crop reads प्रदेश नं. ३"
+},
+"175-02": {
+"verdict": "g",
+"note": "table cells joined into one line by the glyph reader, same names as the crops; layout only"
+},
+"175-03": {
+"verdict": "g",
+"note": ""
+},
+"175-04": {
+"verdict": "g",
+"note": ""
+},
+"175-05": {
+"verdict": "g",
+"note": ""
+},
+"175-06": {
+"verdict": "g",
+"note": ""
+},
+"175-07": {
+"verdict": "g",
+"note": ""
+},
+"175-08": {
+"verdict": "g",
+"note": ""
+},
+"175-09": {
+"verdict": "g",
+"note": ""
+},
+"175-10": {
+"verdict": "g",
+"note": ""
+},
+"175-11": {
+"verdict": "g",
+"note": ""
+}
+}

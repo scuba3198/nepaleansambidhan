@@ -1,0 +1,155 @@
+# nepaleansambidhan: plan
+
+**Goal.** The Constitution of Nepal as Lean 4 code, with its amendments replayed as exact edits, a language for writing bills against it, and a static site. The Nepali text is the text proved in Lean. English sits beside it as a reading aid. Built from [Kuberwastaken/leanvidhan](https://github.com/Kuberwastaken/leanvidhan) (Apache 2.0). We keep its LICENSE and NOTICE and credit the author in README, NOTICE and CITATION.cff.
+
+**Hard rules** (from Brief.md). Never hand-edit legal text to force a match. No `sorry`, no `native_decide`, no new axioms. Every source gets its address and sha256 in `data/MANIFEST.json`. Nothing is called a legal error unless Lean proves it. Static site on GitHub Pages, no backend, no secrets.
+
+Library name `Nepaleansambidhan`, repo `nepaleansambidhan`.
+
+## What the prototype showed (2026-12-11, 10 articles plus the whole document)
+
+Scripts: [prototype/](prototype/). They are throwaway. Outputs went to a scratch folder.
+
+| Question | Result | Evidence |
+|---|---|---|
+| Does the Nepali PDF's text layer extract correctly? | **No.** 41% of words survive (49 of 120, articles 35 to 37) against my reading of the page image. | `prototype/score.py`. Page 16 image is clean. Text layer reads `िक` for `हक`, `स्िास््य` for `स्वास्थ्य`, `मनःशुल्क` for `निःशुल्क`. |
+| Why? | The embedded Kalimati font's ToUnicode CMap is lossy. Different glyph IDs map to the same character (`<0088>` and `<008F>` both give `ि`), and the file was made by Word 2013 from a legacy-font draft. | `fitz` dump of font object 12 on page 16. The font subset has 696 glyphs, most named `glyphNNNNN`, so glyph names do not decode it. |
+| Is the problem confined to a few pages? | No. Page 1, page 6 and page 16 all show it. | Same dump. |
+| Does Lean check Devanagari fast enough? | **Yes.** 10 articles (14.8 KB): 3.5 s, almost all import load. All 304 headings (647 KB): 6.7 s. Axioms: `propext` only, using `decide +kernel`. | `prototype/genlean.py`, Lean 4.36.0, reference kernel files copied unchanged. |
+| Does the reference kernel accept Devanagari unchanged? | Yes. `Text` stores UTF-8 bytes in a Nat, and `law!"..."` takes any string literal. | Compiled as is. |
+
+Caveats. The Lean test used unverified extracted text and one synthetic one-word edit per article. It proves speed and kernel acceptance, not legal content. The 41% figure was read by eye on three articles only (the reader trial below measures it again on five pages).
+
+**Consequence.** The text layer is not a source of truth. Phase 1 starts there.
+
+## Reader trial (2026-12-11, 5 pages, Nepali PDF only)
+
+Pages: 1 (title and preamble), 16 (articles 34 to 38, underlined headings), 101 (Part 17, articles 214 and 215), 161 (clauses (7) to (13) with sub-lists), 183 (Schedule 9, a ruled table). All five carry a light grey watermark. Page images (300 dpi) and the side-by-side view are in `trial/` (`trial/compare.html`). Scripts: `trial/glyphs.py`, `decode.py`, `score.py`.
+
+**Routes.**
+- *Text layer* as shipped (PyMuPDF).
+- *Tesseract 5.4.0 + `nep.traineddata`* (tessdata_best), raw 300 dpi image, psm 6 for prose and psm 4 for the table page. Installed with winget `UB-Mannheim.TesseractOCR`. Model fetched over verified TLS from `https://github.com/tesseract-ocr/tessdata_best/raw/main/nep.traineddata`, sha256 `54907633d05bb9fae7dbfb3d8a61ddf2f579127375aa53b8afc657efb34a79f0`, kept in `tools-cache/` (not committed). Thresholding or table-line removal made the OCR worse, so it is not used.
+- *Glyph-ID decode*: read the glyph ids from the content stream (Kalimati is an Identity-H font whose glyph ids are exact, even though its ToUnicode map is lossy), label each id from its drawn shape (`trial/sheet12.png`, `zoom.png`, `zoom2.png`), then undo the visual order (pre-base `ि` moves after its cluster, reph moves to the front).
+
+**Reference text.** The reference is the glyph decode, with every word where it and Tesseract disagreed (about 25 places) settled by looking at the page image. Result: the glyph route was right in all of them except 2 stray spaces (`२१४.स्थानीय`, `२१५.गाउँ` print with no gap). Limits: (1) the glyph score is partly circular because the reference started from it; the Tesseract and text-layer scores are independent of that. (2) A word both routes got wrong the same way would not show up. (3) Only I have read these pages so far. Treat the reference as "reviewed once", not as proved. The side-by-side page is there so you can check it.
+
+| Route | Word accuracy | Character accuracy |
+|---|---|---|
+| Text layer | 48.7% (520 of 1014 words wrong) | 86.4% |
+| Tesseract `nep`, raw | 96.6% (35 wrong) | 99.5% (33 wrong of 7029) |
+| Glyph-ID decode | 99.6% (4 wrong) | 99.97% (2 wrong) |
+
+Normalisation used for all three: NFC, drop ZWJ/ZWNJ, `:` equals visarga (the font draws them the same), all dash types equal, page number and header line removed. Real finding: article 38(3) prints `विरुद्व` (द्व), not `विरुद्ध`. It is what the page shows, so the text keeps it. It is a printed form, not something we may "correct" or call an error.
+
+**Decision: use the glyph-ID route as the reader, Tesseract as the second reading.** Why: it is exact where the font is exact, it needs no model, and Tesseract is an independent check with a different failure profile (it loses commas, `ँ`, `ं`, and confuses `भौ/वी`, `३६/२६`). The Phase 1 agreement rule (two readings agree line by line) then runs glyph vs Tesseract, and the 96.6% word agreement means roughly 3 words per 100 go to the review list.
+
+**What is still open on the glyph route.**
+- Round 2 (done): the other 53 Kalimati glyphs and the minor fonts are now labelled from their drawn shape and an in-page crop, so every glyph on all 183 pages has a label. The decoder (`trial/decode.py`) now stops with an error on any unlabelled glyph, unknown font, or mark with nothing to attach to. Correction to round 1: glyph 583 is `ैं` (the page prints a dot beside the ai-sign), so the round-1 reference had `लैङ्गिक` where the page prints `लैंङ्गिक` (pages 1 and 16); the 99.6% above was scored against that wrong word. Shape-labelled oddities to look at: 668 draws `े` on a dotted circle (p. 7, after `पर्ने`); 278 reads `छ्रैन` (p. 73); 361 reads `द्र्ध` where `र्ध` may be meant (p. 170); Preeti glyph 11 is a `९`-shaped mark where `(` is expected (p. 84). These are printed forms, not proved errors.
+- Round 2 test: 5 random pages never used for tuning or label-reading (seed 20261211; pages 54, 69, 111, 143, 167), decoder untouched afterwards. Glyph vs Tesseract disagree in 12 places (16 words) of 894 words; see `trial/compare2.html`. None is settled yet, so there is no accuracy figure for it.
+- The decoder was developed while looking at these same five pages, so 99.6% is optimistic for other pages. First-pass bugs I fixed from structure, not from the reference: pre-base `ि` placed inside a half-form cluster; four combined matra+reph glyphs (`े ै ी ो` with reph); a space glyph that follows a half-form is not a word gap; marks sit at a slightly different y than the line. Expect a few more such rules on unseen pages. The way to find them is the Tesseract comparison on the whole document.
+- Other fonts exist but are minor: Himalaya TT (page numbers, legacy ASCII-mapped), Preeti, Mangal, Kokila, Wingdings on a few pages.
+- Dash and colon: the glyph for `ः` is used where a colon is meant, and `—` has one glyph. The text layer says `–` (en dash). We cannot tell en from em dash by shape alone; decide the policy in the normalisation step.
+
+**304 versus 308 articles.** Explained. The Constitution has 308 articles and all 308 headings are in the text layer. The prototype's regex required a full stop and a space (`१०८. `). Four headings print without the space or the stop: `१०८.पाररश्रममकः` (p. 54), `१३२.प्रधान न्यायाधीश` (p. 65), `१३५ बिस पैरिी` (p. 67, no stop), `२७०.राजनीमिक` (p. 145). 304 + these four = 308, none missing, none duplicated. Fix: match `^N\.?\s*` and require the numbers to run in order 1 to 308.
+
+**Source check.** Both PDFs in `sources/` (copied from the earlier download folder, which is where they were; the project had no `sources/` folder before) match the recorded sha256 values exactly. No mismatch. The landing-page hash was not rechecked (the page is not stored locally).
+
+**Looking for the 2072 base text and the two amendment Acts.** Not found as separate files yet. What I found:
+- The Law Commission's constitution page (`https://lawcommission.gov.np/content/13437/`) offers only the consolidated Nepali PDF and the English PDF. Its Constitution category (`/category/1807`) lists nothing else.
+- Older consolidated copy: `https://lawcommission.gov.np/np/wp-content/uploads/2021/01/नेपालको-स‌ंविधान.pdf` (percent-encoded in the real address, with a ZWNJ in the name). Also consolidated copies at `https://www.snp.gov.np/uploads/legislation/1622799453.pdf`, `https://www.moljpa.gov.np/public/uploads/cff6c0ea-7736-412f-bafd-75b64afcdf17.pdf` and a Madhesh province copy "with second amendment". Not yet fetched, so no hashes. A consolidated copy can't give the base text.
+- The Nepal Gazette collection index is at `https://dop.gov.np/pages/nepal-gazette-collection-main-table-of-contents-book/`. The base text should be in the Gazette of 2072-06-03 and each amendment in its own Gazette (2072-11-16 and 2077-03-04). The Department of Printing's own archive is the place to look next; I did not get into it.
+- `https://nepallaws.com` has the constitution as HTML text. It is unofficial but could serve as an independent third reading.
+Search results gave conflicting AD dates for the amendments, so do not convert BS dates until we have a checked table.
+
+**TLS.** With default (verified) settings, curl to `lawcommission.gov.np` and `giwmscdnone.gov.np` fails (`Connection was aborted`). I did not turn certificate checks off. The built-in browser (Chromium, verified) opens the Law Commission pages fine, so fetches for Phase 1 should go through a browser-based or Python `requests` path. Not yet tried: `requests`/`urllib` with a pinned TLS version.
+
+## Sources recorded so far
+
+| Source | Address | sha256 |
+|---|---|---|
+| Landing page, fetched 2026-12-11 | https://lawcommission.gov.np/content/13437/ | `17caeadd1680b25d653fea39c98ac7d21494500deaa30561f0c864bbd66b907c` |
+| Nepali PDF, "unicode भाद्र २०८१", 183 pp, Word 2013, 2024-09-18 | `https://giwmscdnone.gov.np/media/pdf_upload/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A4%95%E0%A5%8B%20%E0%A4%B8_%E0%A4%82%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BE%E0%A4%A8%20unicode%20%E0%A4%AD%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%B0%20%E0%A5%A8%E0%A5%A6%E0%A5%AE%E0%A5%A7_mtbuyjt.pdf` | `5110a034bd4e37d5970a9515a4f9d937614b47509082642542aa3c004d1ff6b4` |
+| English PDF, "2nd amd.", 202 pp | `http://giwmscdnone.gov.np/media/files/Constitution%20of%20Nepal%20(2nd%20amd.%20English)_xf33zb3.pdf` | `13e93bd7caf254c49229b09bf8b3a9ca8f7d4d8a2c5cc1c077150f553cab2176` |
+
+Two fetch problems to fix in Phase 1. The site's TLS handshake failed with default curl settings, and I got through with `-k` (certificate not verified) and, for the Nepali PDF, `--http1.1`. The hashes still pin the bytes, but the fetch tool must record how it connected, and a verified-TLS fetch should be tried first. The PDF's own header lists two amendments (1st, 2072-11-16; 2nd, 2077-03-04) on a base promulgated 2072-06-03.
+
+## Reuse from the reference
+
+I read these reference files closely: `Kernel/Text`, `Syntax`, `History`, `Search` (headers), `Lang/Bill`, `Lang/Test` (headers), `Rules/Basic`, both workflows, `NOTICE`, tool and site file lists. The rest is judged from names and sizes and must be checked when each phase starts.
+
+**Copy, then rename `Vidhan`/`Leanvidhan` to `Nepaleansambidhan` (keep the credit):**
+- `lean-toolchain`, `lakefile.toml`, `LICENSE`, `NOTICE` (extended), `CITATION.cff` (extended), `.gitignore`, `.gitattributes`
+- `Kernel/Text.lean`, `Syntax.lean`, `Cite.lean`, `Search.lean`: text as a Nat of UTF-8 bytes, `law!`, search. Proved working on Devanagari.
+- `Kernel/History.lean`: `Edit`, `Op.run`, `replay`, `Article.ok`, `ok_sound`. Needs the two changes below.
+- `Lang/Bill.lean`, `Lang/Test.lean`, `Lang/Lint.lean`, `Lang/Statute.lean`: bill and test language. Checked in Phase 3.
+- `Rules/Basic.lean`: typed rule kinds with quotes tied to positions.
+- `Audit.lean`, `tools/audit.sh`, `tools/lean.sh`: axiom audit and fast single-file compile.
+- `tools/replay.py` (Python second replay), `tools/gen_lean.py` (data to Lean), `tools/fetch.py` (sources and MANIFEST), `tools/agree.mjs`, `tools/words.mjs`, `tools/standalone.mjs` (browser engine agrees with Lean).
+- `.github/workflows/build.yml` and `site.yml` (drop the custom domain, see Phase 4).
+- `site/engine.js`, `editor.js`, `write.js`, `bill.js`, `leanfile.js`, `float.js`, `build.py` (static shell). Fonts: Tiro Devanagari Hindi is already bundled under the SIL OFL and fits Nepali.
+
+**Rewrite or replace (India-specific or broken for Nepali):**
+- All data and generated Lean: `Const/*`, `Rules/Part*`, `Acts/*`, `Central/*`, `data/*`, `Findings`, `Charter`, `Refs`.
+- `Model/*` (Federation, Emergency, President, Parliament, Sunsets, Hindsight, Amendment-as-Gödel): India's story. Nepal gets its own, small, only after Phase 2.
+- `tools/parse_today.py`, `collate_1949.py`, `ocr_scans.ps1`, `align.py`, `acts.py`, `central.py`, `powers.py`, `proposals.py`, `bills.py`, `faults.py`: source-specific. Rewrite on the new reader.
+- **Dates.** Reference uses `yyyymmdd` AD. Nepali sources use Bikram Sambat. Store the BS date as printed, plus a checked BS-to-AD table, and make ordering use one of them only.
+- **Edit positions are UTF-8 byte offsets.** Devanagari is 3 bytes per letter. A splice at a non-boundary byte would pass `Text.has` and still corrupt the text. Add a proved `Utf8Boundary` check to `Op.run` and to the bill compiler. Also add a grapheme rule (do not cut between a consonant and its matra, virama or ZWJ).
+- **Normalisation.** Fix NFC and a policy for ZWJ/ZWNJ and the danda `।` before any hash or edit is made. Apply it identically in Lean, Python and JS.
+- All site copy, case pages, charts and prompts: English and India-bound. Rewrite in Nepali with English alongside.
+- `prompts/*`: replace with Nepal prompts only if the same agent workflow is used. Otherwise drop.
+
+## Phases
+
+Each phase ends only when its gate passes in CI. Later phases do not start on a failed gate.
+
+### Phase 1: sources and parsing
+Work:
+1. Reader decided by the trial above: glyph-ID decode first, Tesseract `nep` as the second reading. Still to do: label the other 53 glyphs, handle the minor fonts, and check Hindi (`hin`) against `nep` only if Tesseract's error profile turns out to matter. Still worth trying (a): another official file of the same text (Gazette PDF or Word file) as a third reading.
+2. Run the reader on the 10-article set and then the whole document. Compare against the page images.
+3. Rule for text entering `data/`: two independent readings must agree line by line. Every disagreement goes to a review list, is settled by looking at the page image, and the resolution is recorded with page number and crop sha256. Final text is never patched to pass a check.
+4. Split into Parts, chapters, articles, clauses, schedules. Heading rule: `^N\.?\s*`, numbers must run 1 to 308 in order (this fixes the 304 count, see the trial).
+5. Fetch tool writes `data/MANIFEST.json` (URL, how it was fetched, date, sha256, size). Also fetch the base 2072 text and the two amendment texts, because replay needs them.
+6. Normalisation policy from the rewrite list.
+
+Gate: 10-article trial reaches 0 unresolved disagreements, all 308 articles are found, schedules are included, and every source has a manifest line.
+
+### Phase 2: amendment replay and Lean proofs with CI
+Work: encode base (2072) text, the two amendments as exact byte edits, and today's text (2081). `Article.ok` proves base plus edits equals today for every article. Add the UTF-8 boundary check. Port the Python replay and the browser engine, and check all three agree. Set up the CI from `build.yml`: `lake build`, `audit.sh`, Python replay, generated files up to date, `agree.mjs`.
+
+Gate: `lake build` green, `Audit.lean` shows no `sorry`, no `native_decide`, no axioms beyond `propext` and the standard set, build time under 2 minutes (measured baseline: 6.7 s for all text without proofs of edits), and a deliberate one-word corruption of the data makes CI fail.
+
+### Phase 3: bill language and tests
+Work: adapt `Lang/Bill`, `Test`, `Lint`. Keep the keywords as the reference has them, with Nepali quoted text; decide in this phase whether Nepali keywords are worth the parser cost. Write 5 to 10 example bills and 10 or so tests (for example, rights that article 273 emergency powers cannot suspend). Mutation tests from `Tests/Mutation.lean` ported.
+
+Gate: bills compile, wrong quoted text fails with an error naming the clause, tests pass on the real text and flag a change on a sample bill.
+
+### Phase 4: website with browser editor
+Work: static build with `site/build.py`. Reading view with Nepali beside English, search, per-article history, and a "write a bill" page that runs the JS engine in the browser. GitHub Pages under `/nepaleansambidhan/`, so every link is relative and there is no CNAME. Nothing is sent anywhere. Bundle the OFL fonts.
+
+Gate: `agree.mjs` passes, the deployed site works with network disabled after load, Nepali renders correctly on a phone-width screen, no external requests, no secrets in the repo.
+
+### Phase 5: rules and faults
+Work: typed rules per article, each tied to a quote and a position and checked by `Reading.quotes`. A fault is either a **candidate** (a heuristic hit shown as "worth a look") or **proved** (a Lean theorem). The word "error" appears only on proved ones. Candidates to try first: references to a missing article or clause, deadlines that contradict each other, terms defined twice, mentions of the repealed Interim Constitution 2063.
+
+Gate: each proved fault ships with its theorem, each candidate is labelled as one, and the site never uses "error" for a candidate.
+
+### Phase 6: cross-references in other Nepali Acts
+Work: pick a bounded first set (for example 20 Acts that cite the Constitution), fetch each with address and sha256, and read them with the Phase 1 reader (many will be in legacy fonts, so budget for that). Extract references to articles and check they point at an article that exists and still says what is cited. Check the site's terms before any bulk fetch, and fetch slowly.
+
+Gate: every reference is classed as resolves, resolves to changed text, or dangling, and each class has a Lean or Python check that anyone can rerun.
+
+## Main risks
+
+1. **Reading the PDF.** Reduced, not gone. On 5 pages the glyph decode and Tesseract agree on 96.6% of words and I settled the rest by eye. It is untested on the other 178 pages and 53 glyphs are unlabelled. The reference text is reviewed only by me so far.
+2. **Base and amendment sources.** Replay needs the 2072 gazette text and the two amendment Acts. Their addresses are not yet found. If only the consolidated text exists, Phase 2 shrinks to "today's text is internally recorded" and must say so.
+3. **TLS on the source host.** Handshake failed with defaults. Hashes still pin content, but the manifest must say how each file was fetched.
+4. **Grapheme and normalisation bugs** in Devanagari edits. Handled by the Phase 1 policy and the Phase 2 boundary proof.
+5. **Scale of the reference.** About 16,000 lines of Lean there. Nepal's text is much smaller, so copy the machinery and none of the content.
+
+## Decisions for you
+
+- Tesseract and `nep` model: installed (decision made).
+- Please check the five pages in `trial/compare.html` against the images before we treat the reference text as settled.
+- Show BS dates first with AD beside them, or the reverse?
+- Folder rename: done, the folder is `nepaleansambidhan`.
+- Which route to the Gazette archive for the base text and amendments (browser-driven fetch, or you download the files)?
