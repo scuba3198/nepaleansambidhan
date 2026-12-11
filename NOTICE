@@ -20,4 +20,6 @@ Fonts in site/fonts are under the SIL Open Font Licence: Tiro Devanagari Hindi (
 Our code and readings are under the Apache License, Version 2.0 (see LICENSE).
 The text of the Constitution of Nepal is the work of the Government of Nepal. It is read from the Nepal Law Commission PDFs listed
 with their sha256 in data/MANIFEST.json. This licence does not cover it.
+The two source PDFs kept in the repository, sources/constitution-ne-2081.pdf and sources/constitution-en-2nd-amd.pdf, are Government of Nepal works.
+The project licence does not cover them. They are included unchanged so the recorded sha256 values can be checked.
 Tesseract (Apache 2.0) and the tessdata_best nep model (Apache 2.0) are used as a second reading and are not shipped.

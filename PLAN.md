@@ -120,6 +120,8 @@ Work:
 Gate: 10-article trial reaches 0 unresolved disagreements, all 308 articles are found, schedules are included, and every source has a manifest line.
 
 ### Phase 2: amendment replay and Lean proofs with CI
+**CI rule (decided 2026-12-11).** CI runs on committed data only and never downloads from government sites. Source PDFs under `sources/` are ignored by git, except the two older ones already tracked (`constitution-ne-2081.pdf`, `constitution-en-2nd-amd.pdf`), which stay tracked. The three Ministry PDFs in `sources/moljpa/` are never in a CI checkout. So Phase 2 must commit the extracted text of the base text and both amendments, together with the source address and sha256 of each PDF it came from, and CI checks the committed text against those recorded hashes, not against the PDFs. A local check against the real PDFs stays a local step.
+
 Work: encode base (2072) text, the two amendments as exact byte edits, and today's text (2081). `Article.ok` proves base plus edits equals today for every article. Add the UTF-8 boundary check. Port the Python replay and the browser engine, and check all three agree. Set up the CI from `build.yml`: `lake build`, `audit.sh`, Python replay, generated files up to date, `agree.mjs`.
 
 Gate: `lake build` green, `Audit.lean` shows no `sorry`, no `native_decide`, no axioms beyond `propext` and the standard set, build time under 2 minutes (measured baseline: 6.7 s for all text without proofs of edits), and a deliberate one-word corruption of the data makes CI fail.
