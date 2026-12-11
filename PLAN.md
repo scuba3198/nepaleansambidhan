@@ -61,6 +61,12 @@ Normalisation used for all three: NFC, drop ZWJ/ZWNJ, `:` equals visarga (the fo
 - `https://nepallaws.com` has the constitution as HTML text. It is unofficial but could serve as an independent third reading.
 Search results gave conflicting AD dates for the amendments, so do not convert BS dates until we have a checked table.
 
+**Base text and amendments: found (2026-12-11), decision made to use the Ministry of Law copies.** The Gazette issues themselves were not found. The Department of Printing's new site holds only 2080 to 2083 and 2008 to 2014. The 2072 and 2077 lists are on `rajpatra.dop.gov.np`, which resolves but does not accept connections from here (ports 80 and 443 time out, browser and curl). The Ministry of Law, Justice and Parliamentary Affairs lists the base text and both amendments as separate files at https://www.moljpa.gov.np/constitution-detail/389, and they are now in `sources/moljpa/` with addresses and sha256 in `data/MANIFEST.json`. They are Word-made PDFs (March 2025) with a Ministry watermark, not Gazette scans, so they are a Ministry reading of the Gazette text, one step from the source. Phase 2 must say so wherever it cites them.
+- Base: 219 pp, prints `राजपत्रमा प्रकाशित मिति २०७२।०६।०३`. First amendment: 1 p, prints `२०७२।११।१६`. Second amendment: 2 pp, prints `२०७७।०३।१८`, not 2077-03-04 as this plan said earlier. Do not pick between them until a checked source says which is the passage date and which the Gazette date.
+- Two consolidated Ministry files (with first amendment, with second amendment) are also stored. Not read yet. They can serve as an independent check on replay.
+- Not yet done: the glyph-ID decoder has not been run on these files (they may use other fonts), and only the first pages were read by eye.
+- Still open: the Gazette PDFs from the old site, if you can reach it. If so they replace these files as the source.
+
 **TLS.** With default (verified) settings, curl to `lawcommission.gov.np` and `giwmscdnone.gov.np` fails (`Connection was aborted`). I did not turn certificate checks off. The built-in browser (Chromium, verified) opens the Law Commission pages fine, so fetches for Phase 1 should go through a browser-based or Python `requests` path. Not yet tried: `requests`/`urllib` with a pinned TLS version.
 
 ## Sources recorded so far
@@ -152,4 +158,4 @@ Gate: every reference is classed as resolves, resolves to changed text, or dangl
 - Please check the five pages in `trial/compare.html` against the images before we treat the reference text as settled.
 - Dates (decided): store BS exactly as printed, and show AD beside it. AD comes from a checked conversion table, never from search results (they disagreed on the amendment dates). The BS string is the stored value and the AD is derived.
 - Folder rename: done, the folder is `nepaleansambidhan`.
-- Which route to the Gazette archive for the base text and amendments (browser-driven fetch, or you download the files)?
+- Base text and amendments (decided): use the Ministry of Law copies in `sources/moljpa/`. Gazette scans replace them only if you can fetch them from `rajpatra.dop.gov.np`.

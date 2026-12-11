@@ -30,6 +30,61 @@
    "bytes": 135171,
    "fetch": "curl, certificate verification ON, default settings, 2026-12-11 (HTTP 200)",
    "role": "where the two PDF links were found; page itself not kept"
+  },
+  {
+   "id": "moljpa-base-2072",
+   "title": "Constitution of Nepal as issued, Ministry of Law copy (Word 2021, 219 pp)",
+   "address": "https://www.moljpa.gov.np/public/uploads/f33e852c-56a6-41a7-8864-faccf56a4dee.pdf",
+   "listed_on": "https://www.moljpa.gov.np/constitution-detail/389",
+   "file": "sources/moljpa/1-base-2072-06-03.pdf",
+   "sha256": "c35127df68246618e097bc4c41d16a92cbb94acea307d4c9ded3d83df98ef6f7",
+   "bytes": 4232064,
+   "fetch": "curl, certificate verification ON, default settings, 2026-12-11 (HTTP 200). File name read from the page's download dialog in the built-in browser.",
+   "role": "base text for replay; page 1 prints 'राजपत्रमा प्रकाशित मिति २०७२।०६।०३'; NOT a Gazette scan"
+  },
+  {
+   "id": "moljpa-1st-amd",
+   "title": "Constitution (First Amendment) 2072, Ministry of Law copy (Word 2013, 1 p)",
+   "address": "https://www.moljpa.gov.np/public/uploads/c2cb256b-c748-4fc3-8e5c-ef08b94f0560.pdf",
+   "listed_on": "https://www.moljpa.gov.np/constitution-detail/389",
+   "file": "sources/moljpa/2-first-amendment-2072-11-16.pdf",
+   "sha256": "3c9f52a7f525ef433f23a8aa818ba2492c9cffdeaa350bbd346c853e618073c2",
+   "bytes": 149725,
+   "fetch": "curl, certificate verification ON, default settings, 2026-12-11 (HTTP 200). File name read from the page's download dialog in the built-in browser.",
+   "role": "amendment 1; prints 'राजपत्रमा प्रकाशित मिति २०७२।११।१६'; NOT a Gazette scan"
+  },
+  {
+   "id": "moljpa-2nd-amd",
+   "title": "Constitution (Second Amendment) 2077, Ministry of Law copy (Word 2013, 2 pp)",
+   "address": "https://www.moljpa.gov.np/public/uploads/0e62c905-62a5-45ec-8f56-590ba2f79ea4.pdf",
+   "listed_on": "https://www.moljpa.gov.np/constitution-detail/389",
+   "file": "sources/moljpa/4-second-amendment-2077-03-04.pdf",
+   "sha256": "c954bdc45934e3367ef4f82462b4a0f190b77eb62b5aa7ba587ec99e572a6ce4",
+   "bytes": 260568,
+   "fetch": "curl, certificate verification ON, default settings, 2026-12-11 (HTTP 200). File name read from the page's download dialog in the built-in browser.",
+   "role": "amendment 2; prints 'राजपत्रमा प्रकाशित मिति २०७७।०३।१८' (not 03-04); NOT a Gazette scan"
+  },
+  {
+   "id": "moljpa-consol-1st",
+   "title": "Constitution consolidated with 1st amendment, Ministry copy, 219 pp",
+   "address": "https://www.moljpa.gov.np/public/uploads/becfcc6f-4354-41a4-aaa3-f9ac6a2d1706.pdf",
+   "listed_on": "https://www.moljpa.gov.np/constitution-detail/389",
+   "file": "sources/moljpa/3-consolidated-with-first.pdf",
+   "sha256": "e07e055d4147ddc9305523e1de0996be4671e3de12f7c5aeb313c6180d187044",
+   "bytes": 4253454,
+   "fetch": "curl, certificate verification ON, default settings, 2026-12-11 (HTTP 200). File name read from the page's download dialog in the built-in browser.",
+   "role": "reference only, not read yet"
+  },
+  {
+   "id": "moljpa-consol-2nd",
+   "title": "Constitution consolidated with 2nd amendment, Ministry copy (218 pp)",
+   "address": "https://www.moljpa.gov.np/public/uploads/2f6eae19-1c40-40be-ac6b-f110bc3ead33.pdf",
+   "listed_on": "https://www.moljpa.gov.np/constitution-detail/389",
+   "file": "sources/moljpa/5-consolidated-with-second.pdf",
+   "sha256": "8f6f732a623c516294e48dc474bc3979e5ffa6ce8721daad8b267e9a028afb28",
+   "bytes": 4135376,
+   "fetch": "curl, certificate verification ON, default settings, 2026-12-11 (HTTP 200). File name read from the page's download dialog in the built-in browser.",
+   "role": "reference only, not read yet"
   }
  ],
  "models": [
