@@ -153,6 +153,13 @@ Gate: `lake build` green, `Audit.lean` shows no `sorry`, no `native_decide`, no 
 - Agent-read only: the Gazette second amendment pages print `मिति २०७७।०३।०४` in the header and `प्रमाणीकरण मिति: २०७७।३।४`; the first amendment prints `प्रमाणीकरण मिति: २०७२।११।१६`. A person should check these on the images before they are used.
 
 
+**Gazette comparison, round 2 (2026-12-12).** Fixes marked "FIXED in round 2" on the pages. No finding's status changed. All readings are agent-read, not human-verified.
+- F10, F12, F19, F20: the 2081 passage was found by searching the committed 2081 reading text (data/readings/glyph), not Tesseract: F10 pages 153 (lines 28-29) and 154 (lines 2-4), F12 page 154 lines 4-5, F19 page 179 lines 6-8, F20 page 179 lines 28-30. The earlier F12 crop (Article 286 heading) is replaced.
+- F18: the finding's edit is at byte 2736 of the 2081 text of Article 297, in clause (5). The Ministry copy's clause (5) (consol2 page 190, lines 12-14) matches the Gazette's clause (5), the first Gazette line (page 166). The Gazette clause (ग) line also has `अर्को`, and both later printings print `अर्को` there, so no finding is on it. This settles which line, not which wording is right. Gazette crops are enlarged 2x from the 1599 px scan (size only, no new detail). Ministry and 2081 crops are at full 300 dpi.
+- A fresh blind subagent read the 8 new crops (neutral names, no labels, no first reading): all 8 agree with reader 1 (Gazette `अर्को` in both lines, Ministry `अर्को`, 2081 `अर्का`). The round 1 F18 2081 disagreement is superseded by this clearer crop; the round 1 record is kept in `data/gazette_readings.json`. F18 stays open as a finding.
+- Still open: F10's 2081 crop now exists, but the Ministry-side pairing is unchanged. Gazette crops for Schedule 6 (F19, F20) are still placed by neighbouring lines, and the 11 round 1 open readings stand.
+
+
 ### Phase 3: bill language and tests
 Work: adapt `Lang/Bill`, `Test`, `Lint`. Keep the keywords as the reference has them, with Nepali quoted text; decide in this phase whether Nepali keywords are worth the parser cost. Write 5 to 10 example bills and 10 or so tests (for example, rights that article 273 emergency powers cannot suspend). Mutation tests from `Tests/Mutation.lean` ported.
 

@@ -20,6 +20,8 @@
      ],
      "how": "line",
      "note": "Article 42(1), the line with the words 'राज्यको निकायमा सहभागिताको हक'",
+     "enlarged": null,
+     "finding_line": null,
      "source_sha256": "6f167f8ec8df647df8a20230233617405894aaffb77e82aba08861feb327e005",
      "crop": "crops/cfd65a759edcb3e5.png",
      "crop_sha256": "cfd65a759edcb3e551917d1bea1faea9306f970fc39496b66903e0168669598f"
@@ -57,6 +59,8 @@
      ],
      "how": "line",
      "note": "Article 84(1)(a) of the base text. The words around the 2081 and Ministry place stand differently here (the base text predates the first amendment)",
+     "enlarged": null,
+     "finding_line": null,
      "source_sha256": "20e5611f6b77a06272554d46b6958f8c0caea5df00392831480982bd648170a4",
      "crop": "crops/6758772e39178382.png",
      "crop_sha256": "6758772e39178382929dec918de5b53ebd044e931376d3a8de02f115e7e7935b"
@@ -94,6 +98,8 @@
      ],
      "how": "line",
      "note": "Article 242 proviso beginning 'तर चरम आर्थिक विश्रृंखला'",
+     "enlarged": null,
+     "finding_line": null,
      "source_sha256": "782bfed3537b6980a63b8f128159478890ba1174aab8cd67997c58f297a98560",
      "crop": "crops/922a708549e87bac.png",
      "crop_sha256": "922a708549e87bac0dfdc0ed00447f3169c6831576765628fd381c27c29f8515"
@@ -131,6 +137,8 @@
      ],
      "how": "line",
      "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "enlarged": null,
+     "finding_line": null,
      "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
      "crop": "crops/02ec73478dd53acb.png",
      "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
@@ -168,6 +176,8 @@
      ],
      "how": "line",
      "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "enlarged": null,
+     "finding_line": null,
      "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
      "crop": "crops/02ec73478dd53acb.png",
      "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
@@ -205,6 +215,8 @@
      ],
      "how": "line",
      "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "enlarged": null,
+     "finding_line": null,
      "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
      "crop": "crops/02ec73478dd53acb.png",
      "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
@@ -242,6 +254,8 @@
      ],
      "how": "line",
      "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "enlarged": null,
+     "finding_line": null,
      "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
      "crop": "crops/02ec73478dd53acb.png",
      "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
@@ -279,6 +293,8 @@
      ],
      "how": "line",
      "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "enlarged": null,
+     "finding_line": null,
      "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
      "crop": "crops/02ec73478dd53acb.png",
      "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
@@ -316,6 +332,8 @@
      ],
      "how": "line",
      "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "enlarged": null,
+     "finding_line": null,
      "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
      "crop": "crops/02ec73478dd53acb.png",
      "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
@@ -353,6 +371,8 @@
      ],
      "how": "line",
      "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "enlarged": null,
+     "finding_line": null,
      "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
      "crop": "crops/02ec73478dd53acb.png",
      "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
@@ -366,8 +386,14 @@
    },
    "lc2081": {
     "source": "ne-2081",
-    "page": null,
-    "note": "passage not found by the locator; no crop"
+    "page": [
+     153,
+     154
+    ],
+    "crop": "crops/4f5f5c6509cbfab3.png",
+    "crop_sha256": "4f5f5c6509cbfab3ed55096d4b73ba6cd92b5997e073918ac212c4dff00e8517",
+    "fix": "round 2: the passage was not found before. Words 'मानी देहाय बमोजिम गर्नेछः– (क) मुख्य रुपमा ... (ख)' end Article 286(5) on page 153 and run on to the top of page 154.",
+    "how": "searched the committed reading text"
    }
   },
   "F11": {
@@ -389,6 +415,8 @@
      ],
      "how": "line",
      "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "enlarged": null,
+     "finding_line": null,
      "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
      "crop": "crops/02ec73478dd53acb.png",
      "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
@@ -426,6 +454,8 @@
      ],
      "how": "line",
      "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "enlarged": null,
+     "finding_line": null,
      "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
      "crop": "crops/02ec73478dd53acb.png",
      "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
@@ -439,9 +469,11 @@
    },
    "lc2081": {
     "source": "ne-2081",
-    "page": 153,
-    "crop": "crops/c4074b2cbe83b9d4.png",
-    "crop_sha256": "c4074b2cbe83b9d41e36bd09fba47c73b0d2fc56fb3eb04a1c9b3d9303279206"
+    "page": 154,
+    "crop": "crops/5d7d9c55f77278d7.png",
+    "crop_sha256": "5d7d9c55f77278d713ae15ae53927043e87618d92cd557948815c6911abe2f7a",
+    "fix": "round 2: the crop showed the Article 286 heading, not this clause. Re-found by text.",
+    "how": "searched the committed reading text"
    }
   },
   "F13": {
@@ -463,6 +495,8 @@
      ],
      "how": "line",
      "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "enlarged": null,
+     "finding_line": null,
      "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
      "crop": "crops/02ec73478dd53acb.png",
      "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
@@ -500,6 +534,8 @@
      ],
      "how": "line",
      "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "enlarged": null,
+     "finding_line": null,
      "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
      "crop": "crops/02ec73478dd53acb.png",
      "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
@@ -537,6 +573,8 @@
      ],
      "how": "line",
      "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "enlarged": null,
+     "finding_line": null,
      "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
      "crop": "crops/02ec73478dd53acb.png",
      "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
@@ -574,6 +612,8 @@
      ],
      "how": "line",
      "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "enlarged": null,
+     "finding_line": null,
      "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
      "crop": "crops/02ec73478dd53acb.png",
      "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
@@ -611,6 +651,8 @@
      ],
      "how": "line",
      "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "enlarged": null,
+     "finding_line": null,
      "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
      "crop": "crops/02ec73478dd53acb.png",
      "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
@@ -642,44 +684,53 @@
      "page": 166,
      "bbox": [
       0,
-      180,
+      190,
       1565,
-      380
+      372
      ],
      "how": "line",
-     "note": "Article 297, clause with 'निर्वाचक मण्डलबाट अर्को राष्ट्रपति वा उपराष्ट्रपति' (first of two such lines)",
+     "note": "Article 297, clause (5): 'पदावधि धारा ६२ बमोजिमको निर्वाचक मण्डलबाट अर्को राष्ट्रपति वा उपराष्ट्रपति ...'. THIS is the line the finding refers to (see the matching below). Enlarged 2x from the 1599 px scan: more size, no more detail",
+     "enlarged": 2,
+     "finding_line": true,
      "source_sha256": "709cc661e2784904b2a516b26d29a470b40c8edaa88cae0bde1bc356119f8bbb",
-     "crop": "crops/e4126afd90782742.png",
-     "crop_sha256": "e4126afd90782742ea5155158be5e38c8e737bc445cdf4f483ac793d2de382b4"
+     "crop": "crops/c2ff44f29145337b.png",
+     "crop_sha256": "c2ff44f29145337b6e652b02081d6c2c666ef5ec9235448ef2012cf708193f74"
     },
     {
      "issue": "22517",
      "page": 166,
      "bbox": [
       0,
-      770,
+      775,
       1565,
-      900
+      915
      ],
      "how": "line",
-     "note": "Article 297, a second line with the same words; the pointer cannot say which one the finding means",
+     "note": "Article 297, clause (ग): 'धारा ६२ बमोजिमको निर्वाचक मण्डलबाट अर्को राष्ट्रपति वा उपराष्ट्रपति ...'. NOT the finding's line: both later printings print अर्को here. Enlarged 2x from the 1599 px scan",
+     "enlarged": 2,
+     "finding_line": false,
      "source_sha256": "709cc661e2784904b2a516b26d29a470b40c8edaa88cae0bde1bc356119f8bbb",
-     "crop": "crops/f66977f2f24cd3eb.png",
-     "crop_sha256": "f66977f2f24cd3eb3811c647136fbbf5f7eced1142b99153ca83773ea4ced2a3"
+     "crop": "crops/bbffd04560e630c4.png",
+     "crop_sha256": "bbffd04560e630c4be8288c7a3d77f945812940598fea063a390d2748bf42bbc"
     }
    ],
    "ministry": {
     "source": "consol2",
     "page": 190,
-    "crop": "crops/97ec4da26e536559.png",
-    "crop_sha256": "97ec4da26e536559171beaf357b9609d4217a6a813e8cc7b7e89ceb94611c499"
+    "crop": "crops/15f2170e3695baae.png",
+    "crop_sha256": "15f2170e3695baae5a769bb46db2a002e818ca6618217390dcfb81e1bfc18e91",
+    "fix": "round 2: clause (5) in full, at full 300 dpi. This is the line used to match the finding to the Gazette.",
+    "how": "searched the committed reading text"
    },
    "lc2081": {
     "source": "ne-2081",
     "page": 159,
-    "crop": "crops/bcf9fcc59fc8a627.png",
-    "crop_sha256": "bcf9fcc59fc8a627dca8a5a47b7917f8a03f14c693617dae33f7aeba12f7d007"
-   }
+    "crop": "crops/afc3733630562eb7.png",
+    "crop_sha256": "afc3733630562eb75976fb0ddf41a020c4a12a6887d6c9f0f2befc125e812ff8",
+    "fix": "round 2: clause (5) in full, at full 300 dpi.",
+    "how": "searched the committed reading text"
+   },
+   "gazette_line_for_finding": "Clause (5), the first Gazette crop. The finding's edit sits at byte 2736 of the 2081 text of Article 297, inside clause (5) ('पदावधि धारा ६२ बमोजिमको निर्वाचक मण्डलबाट अर्का राष्ट्रपति वा उपराष्ट्रपति निर्वाचित भई कार्यभार नसम्हालेसम्म'). The Ministry copy has the same clause (5) with 'अर्को' (page 190, lines 12 to 14), and its words follow the same order as the Gazette's clause (5). The other 'अर्को' in the unit, in clause (ग) at byte 3739, is printed 'अर्को' in both later printings, so no finding sits there. Matching is by position and word order in the committed text; it settles which line, not which word is right."
   },
   "F19": {
    "finding": "F19",
@@ -700,6 +751,8 @@
      ],
      "how": "neighbour",
      "note": "Schedule 6, top of the table (row 1). Rows not read by Tesseract; chosen from the heading and the first rows' position",
+     "enlarged": null,
+     "finding_line": null,
      "source_sha256": "c4e2139986d5491f35c58a7cec6b7e4e00833a6019cdd40e9adea3624093d0fb",
      "crop": "crops/7cc7afc63566cfa1.png",
      "crop_sha256": "7cc7afc63566cfa15a6e63de9d063ba6829c6c214ddcb42d5dcaf92ea80e364c"
@@ -714,8 +767,10 @@
    "lc2081": {
     "source": "ne-2081",
     "page": 179,
-    "crop": "crops/76c3eccce8b457dd.png",
-    "crop_sha256": "76c3eccce8b457dd0995ef468dc89c775f003137c219a3398548473b89353d9e"
+    "crop": "crops/3d7da9fdf73bc1b3.png",
+    "crop_sha256": "3d7da9fdf73bc1b3545e38705f93d3c06d28d176c4ad5c5a0db1eb66eb34c13c",
+    "fix": "round 2: re-found by text (heading, table header and row 1).",
+    "how": "searched the committed reading text"
    }
   },
   "F20": {
@@ -737,6 +792,8 @@
      ],
      "how": "neighbour",
      "note": "Schedule 6, rows around 20 and 21. Rows not read by Tesseract; chosen from the neighbouring line 'कृषि तथा पशु विकास ... व्यापार व्यवसाय, यातायात,'",
+     "enlarged": null,
+     "finding_line": null,
      "source_sha256": "411426a721a6e886f1999a726b4fe53fec5b0757f4cf07baa206ad90068316a5",
      "crop": "crops/a09aacedb98e813e.png",
      "crop_sha256": "a09aacedb98e813ef348643a1de2d91f9ca33e9aaa1aa42d174c20d5a9c02282"
@@ -751,8 +808,10 @@
    "lc2081": {
     "source": "ne-2081",
     "page": 179,
-    "crop": "crops/16ea498e2639075c.png",
-    "crop_sha256": "16ea498e2639075ce7d391c55dcb253ce7061826662491565c89dee6d453bc13"
+    "crop": "crops/de6cf7b3441556de.png",
+    "crop_sha256": "de6cf7b3441556de2a59982746ba29274e6a8b9ac3b68ca88b444b60077885f3",
+    "fix": "round 2: re-found by text; the first crop showed row 20 only. Rows 19 to 21 now.",
+    "how": "searched the committed reading text"
    }
   }
  },
