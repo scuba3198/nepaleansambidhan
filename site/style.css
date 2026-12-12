@@ -216,7 +216,6 @@ select option{background:var(--bg);color:var(--ink)}
 @media(max-width:1000px){.net8{grid-template-columns:minmax(0,1fr)}.net3d{display:none}}
 /* the hero's slider: easy to find, easy to grab */
 .tl input{height:84px!important;top:-6px!important}
-#hand::after{width:44px!important;height:30px!important;left:-21px!important;top:42px!important}
 #hand::before{content:attr(data-y);position:absolute;top:-24px;left:0;transform:translateX(-50%);font:600 13px/1 var(--sans);background:var(--ink);color:var(--bg);padding:4px 7px 3px;border-radius:99px;white-space:nowrap}
 #pic{cursor:grab}#pic.scrub{cursor:grabbing}
 /* ------------------------------------------------------------------ this site's own parts */
@@ -243,7 +242,7 @@ canvas.on{cursor:pointer}
 .tl input{position:absolute;left:0;top:0;width:100%;height:84px;margin:0;opacity:0;cursor:ew-resize}
 .tl input:focus-visible+#hand{outline:2px solid var(--e1)}
 #hand{position:absolute;top:8px;bottom:20px;width:2px;margin-left:-1px;background:var(--ink);pointer-events:none}
-#hand::after{content:"‹ ›";position:absolute;left:-21px;top:42px;width:44px;height:30px;border-radius:99px;background:var(--ink);color:var(--bg);font:600 17px/28px var(--sans);text-align:center}
+#hand::after{content:"‹ ›";position:absolute;left:-21px;top:22px;width:44px;height:30px;border-radius:99px;background:var(--ink);color:var(--bg);font:600 17px/28px var(--sans);text-align:center}
 #hand span{position:absolute;top:-22px;left:0;transform:translateX(-50%);font:600 13px/1 var(--sans);background:var(--ink);color:var(--bg);padding:4px 7px 3px;border-radius:99px}
 .rnd .tri{width:0;height:0;border-style:solid;border-width:11px 0 11px 17px;border-color:transparent transparent transparent currentColor;margin-left:5px}
 .rnd.on .tri{width:16px;height:20px;border-width:0 5px;border-color:currentColor;margin:0}
@@ -314,7 +313,7 @@ body{font-size:16.5px}
 .net3d,.net3d canvas{min-height:320px;height:320px}
 .top{flex-wrap:wrap;column-gap:2px}
 .top .brand{font-size:20px}.top .brand .ne{display:none}
-.top .ic,.top .ic+.ic,.top .gh{width:36px;height:36px;margin-left:0}
+.top #th,.top .ic,.top .ic+.ic,.top .gh{width:36px;height:36px;margin-left:0}
 .gh{padding:0;border:0;justify-content:center}.gh span{display:none}
 .mb{display:grid}
 .top nav{order:5;width:100%;display:none;flex-direction:column;align-items:stretch;gap:0;padding:8px 0 14px;border-bottom:1px solid var(--hair)}
