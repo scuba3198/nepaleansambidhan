@@ -91,7 +91,7 @@ export function createApp(doc, env) {
       num.replaceChildren(doc.createTextNode(String(N)));
       count.replaceChildren(doc.createTextNode(`${String(N).length} digits long`));
       eqs.replaceChildren(
-        h('div', { class: 'l' }, h('p', { class: 'eq' }, `N ÷ 256^${rest} =`), h('p', { class: 'dig' }, String(L))),
+        h('div', { class: 'l' }, h('p', { class: 'eq' }, `N / 256^${rest} =`), h('p', { class: 'dig' }, String(L))),
         h('div', { class: 'r' }, h('p', { class: 'eq' }, `remainder`), h('p', { class: 'dig' }, String(R))));
     }
     input.addEventListener('input', run);
