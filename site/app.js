@@ -3,10 +3,11 @@
 import { newLaw, checkBill, unitOf, identOf, EDITION } from './engine.js';
 
 const NDIG = '०१२३४५६७८९';
+const MONTHS = ['Baisakh', 'Jestha', 'Asar', 'Shrawan', 'Bhadra', 'Ashwin', 'Kartik', 'Mangsir', 'Poush', 'Magh', 'Falgun', 'Chaitra'];
 const nd = (n) => String(n).replace(/[0-9]/g, (d) => NDIG[d]);
 const enc = new TextEncoder(), dec = new TextDecoder();
 const SAFE_HREF = /^(?:#\/[A-Za-z0-9:._\-\/?=%]*|review\/[A-Za-z0-9._\-\/]+|https:\/\/[^\s"'<>]+)$/;
-const SAFE_ATTR = /^(?:class|id|lang|href|type|role|rows|for|name|placeholder|tabindex|rel|open|aria-[a-z]+|spellcheck|autocomplete|autocapitalize|autocorrect|enterkeyhint|inputmode|dir)$/;
+const SAFE_ATTR = /^(?:class|id|lang|href|type|role|rows|for|name|placeholder|tabindex|rel|open|aria-[a-z]+|spellcheck|autocomplete|autocapitalize|autocorrect|enterkeyhint|inputmode|dir|min|max|maxlength|step)$/;
 
 /** The only way elements are made. Tag and attribute names are the page's own; every string a reader supplies goes in as a text node. */
 export function makeH(doc) {
@@ -57,64 +58,167 @@ export function createApp(doc, env) {
 
   function show(title, ...kids) {
     stopHero(); view++;
-    const t = h('h1', { tabindex: '-1', lang: /^[\u0900-\u097F\s]+$/.test(title) ? 'ne' : null }, title);
+    const isHome = title === 'नेपालको संविधान';
+    const heading = isHome ? 'The Nepalese Constitution Lean Formalisation Project' : title;
+    const t = h('h1', { tabindex: '-1', class: isHome ? 'w title8' : 'w', lang: /^[\u0900-\u097F\s]+$/.test(heading) ? 'ne' : null }, heading);
     main.replaceChildren(t, ...kids.flat(Infinity).filter((k) => k !== null && k !== undefined && k !== false));
     doc.title = title === 'नेपालको संविधान' ? title : `${title} · नेपालको संविधान`;
-    if (env.setView) env.setView({ home: title === 'नेपालको संविधान' });
+    if (env.setView) env.setView({ home: isHome });
     env.afterShow(t);
   }
 
   // ---- reading ----
+  const toBS = (d) => (d === 20720603 ? '3 Ashwin 2072' : `${Number(String(d).slice(6)) || ''} ${MONTHS[Number(String(d).slice(4, 6)) - 1]} ${String(d).slice(0, 4)}`.trim());
+  const scrollTo_ = (el) => el.scrollIntoView?.({ behavior: 'smooth' });
+
+  /** "Every law is one huge number": the bytes of any words read in base 256, cut and put back. */
+  function numberDemo(edits) {
+    const input = h('input', { id: 'n8', maxlength: '40', 'aria-label': 'Type any words', autocomplete: 'off', spellcheck: 'false' });
+    input.value = 'नेपाल स्वतन्त्र';
+    const tiles = h('div', { class: 'tiles', role: 'group', 'aria-label': 'Choose where to cut' });
+    const num = h('p', { class: 'dig big8' }), count = h('span'), eqs = h('div', { class: 'eqs2' });
+    let cut = 6;
+    const big = (bytes) => bytes.reduce((n, b) => n * 256n + BigInt(b), 0n);
+    function run() {
+      const bytes = [...enc.encode(input.value)].slice(0, 48);
+      cut = Math.max(0, Math.min(bytes.length, cut));
+      const N = big(bytes), L = big(bytes.slice(0, cut)), R = big(bytes.slice(cut)), rest = bytes.length - cut;
+      tiles.replaceChildren(...bytes.map((b, i) => {
+        const t = h('button', { type: 'button', class: `${i < cut ? 'l' : 'r'}${i === cut ? ' cut' : ''}`, 'aria-label': `Cut before byte ${i + 1}` }, h('b', null, String(b)), h('i', null, b.toString(16).padStart(2, '0')));
+        t.addEventListener('click', () => { cut = i; run(); });
+        return t;
+      }));
+      num.replaceChildren(doc.createTextNode(String(N)));
+      count.replaceChildren(doc.createTextNode(`${String(N).length} digits long`));
+      eqs.replaceChildren(
+        h('div', { class: 'l' }, h('p', { class: 'eq' }, `N ÷ 256^${rest} =`), h('p', { class: 'dig' }, String(L))),
+        h('div', { class: 'r' }, h('p', { class: 'eq' }, `remainder`), h('p', { class: 'dig' }, String(R))));
+    }
+    input.addEventListener('input', run);
+    run();
+    const step = (n, title, ...body) => h('li', null, h('b', null, n), h('div', null, h('h4', null, ...title), ...body));
+    return h('div', { class: 'num8' }, h('h3', null, 'Every law is one huge number'),
+      h('p', null, 'Lean checks text by doing arithmetic on it. Type anything, and follow it through four steps.'),
+      h('label', { class: 'nin' }, input),
+      h('ol', { class: 'n8st' },
+        step('1', ['Each byte is a number from 0 to 255'], tiles, h('p', { class: 'k' }, 'A Devanagari letter is three bytes. The white line is a cut: press any number to move it.')),
+        step('2', ['Read in base 256, the words become one whole number, ', count], num),
+        step('3', ['Cutting the text is division'], eqs),
+        step('4', [`An amendment is the same sum: cut, swap in a piece, join. ${edits} recorded edits get from the 2072 text to the 2081 text.`])));
+  }
+
   async function home() {
     let map = null; try { map = await ensureMap(); } catch { map = null; }
     const ix = S.index, byPart = new Map();
     for (const id of ix.order) if (id.startsWith('art:')) { const p = ix.meta[id].part; (byPart.get(p) ?? byPart.set(p, []).get(p)).push(id); }
-    const nArt = ix.order.filter((id) => id.startsWith('art:')).length, nFind = ix.findings.length, fUnits = [...new Set(ix.findings.map((f) => f.unit))];
+    const nFind = ix.findings.length, fUnits = [...new Set(ix.findings.map((f) => f.unit))];
     const idsOf = (id) => ix.findings.filter((f) => f.unit === id).map((f) => f.id).join(', ');
     const lit = map ? ix.order.filter((id) => map.amd.includes(id) || fUnits.includes(id)) : [];
     const ne = (t) => h('span', { class: 'ne', lang: 'ne' }, t);
-    const caption = h('p', { class: 'cap' });
+    const nEdits = map ? map.runs.flat().filter((r) => r[2] > 0).length : 0;
+    const words = map ? map.days.map((_, s) => map.runs.flat().reduce((a, r) => a + (r[2] <= s && r[3] > s ? r[0] : 0), 0)) : [];
+
+    const jump = (el, cls, text) => { const b = h('button', { type: 'button', class: cls }, text); b.addEventListener('click', () => scrollTo_(el)); return b; };
+    const caption = h('p', { class: 'cap', 'aria-live': 'polite' });
+    const idle = 'Point at the cloth to read it. Tap once to read, twice to open.';
     const describe = (u) => {
-      if (!u) return ['Point at a tile, or tap it, to read what it is. A tile is as large as its text.'];
-      const m = ix.meta[u.id], out = [h('b', null, `${labelEn(u.id)} · `), ne(m.title), ` · ${u.len} characters`];
-      if (u.amd) out.push(' · amended');
-      else if (u.diff) out.push(' · wording differs between printings');
+      if (!u) return [idle];
+      const out = [h('b', null, `${labelEn(u.id)} · `), ne(ix.meta[u.id].title), ` · ${u.len} characters`];
+      if (u.amd) out.push(' · amended'); else if (u.diff) out.push(' · wording differs between printings');
       if (u.finds.length) out.push(' · ', h('b', null, `open finding ${u.finds.join(', ')}`), ' (agent-read, not human-verified; not a proved error)');
-      out.push(' · ', h('a', { href: `#/u/${u.id}` }, `Open ${labelEn(u.id)}`));
+      out.push(' · ', h('a', { href: `#/u/${u.id}` }, 'Open'));
       return out;
     };
-    caption.append(...describe(null).map((x) => (typeof x === 'string' ? doc.createTextNode(x) : x)));
-    const canvas = h('canvas', { class: 'viz', role: 'img', 'aria-label': map
-      ? `Map of all ${ix.order.length} units of the Constitution: each tile is as large as its text. ${map.amd.length} units changed by an amendment are gold; ${fUnits.length} units with open findings have a red ring. The same units are listed below the map.` : 'Not drawn' });
-    const legend = map && h('ul', { class: 'plain legend' },
-      h('li', null, h('span', { class: 'sw plain' }), 'Text of the 2081 printing'),
-      h('li', null, h('span', { class: 'sw diff' }), `${map.print.length} units whose wording differs between printings`),
-      h('li', null, h('span', { class: 'sw amd' }), `${map.amd.length} units changed by Amendment 1 or 2`),
-      h('li', null, h('span', { class: 'sw open' }), `${nFind} open findings in ${fUnits.length} units, agent-read, not human-verified`));
-    show('नेपालको संविधान',
-      h('p', { class: 'lede' }, 'Every unit of the 2081 text as a tile, as large as its words. ', map ? `${map.amd.length} are lit gold where an amendment changed them. ${fUnits.length} carry a red ring: ${nFind} places that are still open.` : ''),
-      map ? h('div', { class: 'viz-wrap' }, canvas) : null,
-      map ? caption : null, legend,
-      lit.length ? h('section', { class: 'litbox' }, h('h2', null, 'What is lit'),
-        h('ul', { class: 'plain parts' }, lit.map((id) => h('li', null, h('a', { href: `#/u/${id}` }, h('span', { class: 'n ne', lang: 'ne' }, label(id)), ne(ix.meta[id].title),
-          h('span', { class: 'small' }, map.amd.includes(id) ? h('span', { class: 'chip amd' }, 'amended') : null, fUnits.includes(id) ? [h('span', { class: 'chip' }, `open ${idsOf(id)}`), h('span', { class: 'chip' }, 'agent-read')] : null)))))) : null,
-      h('p', { class: 'muted' }, 'Constitution of Nepal, the Law Commission’s text of भाद्र २०८१ (September 2024), with 2072 base text and two amendments replayed as exact edits.'),
-      h('div', { class: 'note' }, h('b', null, 'This text is unverified. '), 'An AI agent read it from page images, and no person has checked it. Lean proves only that the recorded 2072 text plus the recorded edits gives the recorded 2081 text. An English reading aid beside it has not been built yet. Every difference we found between printings is shown as an ', h('a', { href: '#/findings' }, 'open finding'), ', never as a proved error.'),
-      h('h2', null, 'Read the text'),
+    const say = (u) => caption.replaceChildren(...describe(u).map((x) => (typeof x === 'string' ? doc.createTextNode(x) : x)));
+    say(null);
+
+    const canvas = h('canvas', { id: 'loom', role: 'img', 'aria-label': map ? `All ${ix.order.length} units of the Constitution as threads, one for each, as long as its text. ${map.amd.length} units were changed by an amendment and ${fUnits.length} carry open findings; all are listed further down.` : 'Not drawn' });
+    const strip = h('canvas', { id: 'strip', 'aria-hidden': 'true' });
+    const range = h('input', { id: 't', type: 'range', min: '0', max: '1000', step: '1', 'aria-label': 'Date' });
+    range.value = '1000';
+    const hand = h('div', { id: 'hand' }, h('span'));
+    const play = h('button', { type: 'button', id: 'play', class: 'rnd', 'aria-label': 'Play from 2072 to 2081' }, h('span', { class: 'tri' }));
+    const day = h('b'), size = h('span'), event = h('p');
+    const EVENTS = ['The Constitution is adopted and comes into force. This is the text the Constituent Assembly passed.',
+      'The First Amendment rewrites the right to social justice (Article 42) and changes Articles 84 and 286, on the House and its constituencies.',
+      'The Second Amendment replaces Schedule 3, the national emblem.',
+      `The Law Commission’s printing of 2081. Where its wording differs from earlier copies it shows in green, and ${nFind} places are still open.`];
+    const key = (c, t) => h('span', null, h('i', { class: c }), t);
+    const keys = h('div', { class: 'keys' }, key('e0', '2072, as adopted'), key('e1', 'First Amendment, 2072'), key('e2', 'Second Amendment, 2077'), key('e3', 'differs between printings'), key('e4', 'open finding, not a proved error'));
+    const hero = map && h('section', { class: 'w hero' },
+      h('header', null, h('p', { class: 'sub' }, 'Every word of Nepal’s Constitution, and when it changed.')),
+      h('div', { class: 'pic' }, canvas), caption,
+      h('div', { class: 'tl' }, strip, range, hand),
+      h('div', { class: 'now' }, play, h('div', null, day, size), event),
+      keys);
+
+    const how = h('div', { class: 'w part8 net8' });
+    const netCap = h('figcaption', { class: 'k' }, 'Every unit as a point, joined to the articles it mentions.');
+    const net = h('canvas', { id: 'net3d', role: 'img', 'aria-label': 'Every unit of the Constitution as a point, joined to the articles it mentions.' });
+    how.append(h('div', null, h('span', null, 'How it works'), h('h2', null, 'We wrote the Constitution as code a computer can check'),
+      h('p', null, 'A law is a set of rules written in ordinary language, so its problems stay hidden until somebody is hurt by one. Here the text of 2072 and every recorded edit since are written in Lean, and a computer checks that together they give the 2081 text, byte for byte.')),
+      h('div', { class: 'net3d' }, net, netCap));
+
+    const why = h('section', { class: 'w sec' },
+      h('header', { class: 'fh' }, h('h2', null, 'Why turn a constitution into code?'), h('p', { class: 'lede' }, 'Because a quotation that is off by one letter is a different law. Code can check every letter, every time.')),
+      h('div', { class: 'why' },
+        h('div', null, h('h3', null, 'A bill is a set of exact edits'),
+          h('p', null, 'An amending bill says: in this article, replace these words with those. If the words quoted are not there, or are there twice, the bill does not fit the text. That is a question a computer can answer.'),
+          h('p', null, 'Lean is a programming language made for proof. You write down precisely what you mean, and a computer checks every step.')),
+        h('ol', { class: 'yr26' }, (map ? map.days : []).map((d, i) => h('li', null, h('time', null, i === 3 ? 'Bhadra 2081' : toBS(d)), h('p', null, EVENTS[i]))))),
+      numberDemo(nEdits),
+      h('div', { class: 'test8' }, h('h3', null, 'What the build checks'),
+        h('p', null, 'The numbers below come from the data this page was built from.'),
+        h('div', { class: 'age8' },
+          h('div', null, h('b', null, String(nEdits)), h('span', null, 'recorded edits, which replayed on the 2072 text give the 2081 text exactly')),
+          h('div', null, h('b', null, String(ix.corpus_bills)), h('span', null, 'test bills on which this page and the Lean build must give the same answer')),
+          h('div', null, h('b', null, String(nFind)), h('span', null, 'places where two printings differ in meaning, left open and not called errors')))),
+      h('div', { class: 'kinds8' }, h('h3', null, 'What is proved, and what is only read'),
+        h('p', null, h('b', null, 'This text is unverified. '), 'An AI agent read it from page images, and no person has checked it. Lean proves only that the recorded 2072 text plus the recorded edits gives the recorded 2081 text. An English reading aid beside it has not been built yet.'),
+        h('div', { class: 'kd8' },
+          h('div', null, h('h4', null, 'Proved: the replay'), h('p', null, 'Base text plus edits equals the recorded later text. It says nothing about what the words mean.'), h('p', { class: 'how' }, h('a', { href: '#/sources' }, 'The sources'))),
+          h('div', null, h('h4', null, 'Run: the tests'), h('p', null, `${ix.tests.length} statements about rights, each tied to an exact quotation. A bill that breaks one is shown which.`), h('p', { class: 'how' }, h('a', { href: '#/bill' }, 'Try to break one'))),
+          h('div', null, h('h4', null, 'Read: the text'), h('p', null, 'Transcribed by an agent from page images. Check anything that matters against the Nepal Gazette.'), h('p', { class: 'how' }, h('a', { href: '#/findings' }, 'What is still open'))))));
+
+    const changed = lit.length ? h('section', { class: 'w sec litbox' }, h('header', { class: 'fh' }, h('h2', null, 'What changed, and what is still open')),
+      h('ul', { class: 'can' }, lit.map((id) => h('li', null, h('a', { href: `#/u/${id}` }, h('b', null, `${labelEn(id)} · `, ne(ix.meta[id].title)),
+        h('span', null, map.amd.includes(id) ? 'amended' : '', fUnits.includes(id) ? `${map.amd.includes(id) ? ' · ' : ''}open ${idsOf(id)}, agent-read, not human-verified` : '')))))) : null;
+
+    const read = h('section', { class: 'w sec' }, h('header', { class: 'fh' }, h('h2', null, 'Read the text'), h('p', { class: 'lede' }, 'Constitution of Nepal, the Law Commission’s text of भाद्र २०८१ (September 2024).')),
       h('ul', { class: 'plain parts' },
-        h('li', null, h('a', { href: '#/u/preamble' }, h('span', { class: 'n' }, ''), h('span', { class: 'ne', lang: 'ne' }, 'प्रस्तावना'), h('span', { class: 'muted' }, 'Preamble'))),
+        h('li', null, h('a', { href: '#/u/preamble' }, h('span', { class: 'n' }, ''), h('span', { class: 'ne', lang: 'ne' }, 'प्रस्तावना'), h('span', { class: 'muted small' }, 'Preamble'))),
         ix.parts.map((p) => {
           const ids = byPart.get(p.n) ?? [];
-          return h('li', null, h('a', { href: `#/part/${p.n}` }, h('span', { class: 'n' }, `भाग ${nd(p.n)}`), h('span', { class: 'ne', lang: 'ne' }, p.title), h('span', { class: 'muted small' }, ids.length ? `${labelEn(ids[0])} to ${ids[ids.length - 1].slice(4)}` : '')));
+          return h('li', null, h('a', { href: `#/part/${p.n}` }, h('span', { class: 'n ne', lang: 'ne' }, `भाग ${nd(p.n)}`), h('span', { class: 'ne', lang: 'ne' }, p.title), h('span', { class: 'muted small' }, ids.length ? `${labelEn(ids[0])} to ${ids[ids.length - 1].slice(4)}` : '')));
         }),
-        h('li', null, h('a', { href: '#/part/schedules' }, h('span', { class: 'n' }, 'अनुसूची'), h('span', { class: 'ne', lang: 'ne' }, 'अनुसूचीहरू'), h('span', { class: 'muted small' }, 'Schedules 1 to 9')))));
+        h('li', null, h('a', { href: '#/part/schedules' }, h('span', { class: 'n ne', lang: 'ne' }, 'अनुसूची'), h('span', { class: 'ne', lang: 'ne' }, 'अनुसूचीहरू'), h('span', { class: 'muted small' }, 'Schedules 1 to 9')))));
+
+    const intro = h('section', { class: 'w intro' },
+      h('p', null, 'We wrote the Constitution of Nepal as code, along with both amendments made to it, so that a computer could check it. Doing that turned up ',
+        h('a', { href: '#/findings' }, `${nFind} places where two official printings disagree`), ', and it lets anyone ', h('a', { href: '#/bill' }, 'test an amending bill against the exact words'), ' before it is voted on.'),
+      h('div', { class: 'go' }, h('a', { class: 'btn solid', href: '#/bill' }, 'Test a change to the Constitution'), jump(how, 'btn', 'How it works'), jump(read, 'btn', 'Read the text')));
+
+    show('नेपालको संविधान', hero, intro, map ? how : null, why, changed, read);
     if (!map) return;
     const mine = view;
     import('./hero.js').then((m) => {
       if (mine !== view) return;
-      stopHero = m.mount({ canvas, ix, map,
-        onPick: (u) => caption.replaceChildren(...describe(u).map((x) => (typeof x === 'string' ? doc.createTextNode(x) : x))),
-        onOpen: (id) => { if (env.go) env.go(`#/u/${id}`); } });
+      const cloth = m.mountCloth({ canvas, strip, ix, map, onPick: say, onOpen: (id) => env.go?.(`#/u/${id}`),
+        onPlaying: (on) => { play.classList.toggle('on', on); play.setAttribute('aria-label', on ? 'Pause' : 'Play from 2072 to 2081'); },
+        onStop: (s, p) => {
+          range.value = String(Math.round(p * 1000));
+          hand.style.left = `${p * 100}%`;
+          hand.firstChild.textContent = String(map.days[s]).slice(0, 4);
+          day.textContent = s === 3 ? 'Bhadra 2081' : toBS(map.days[s]);
+          size.textContent = `${ix.order.length} units, ${words[s].toLocaleString('en-US')} characters`;
+          event.textContent = EVENTS[s];
+          range.setAttribute('aria-valuetext', day.textContent);
+        } });
+      range.addEventListener('input', () => cloth.seek(Number(range.value) / 1000));
+      play.addEventListener('click', () => cloth.play());
+      const stopNet = m.mountNet({ canvas: net, ix, map, onOpen: (id) => env.go?.(`#/u/${id}`),
+        onPick: (id) => netCap.replaceChildren(doc.createTextNode(id ? `${labelEn(id)} · ${ix.meta[id].title}` : 'Every unit as a point, joined to the articles it mentions.')) });
+      stopHero = () => { cloth.stop(); stopNet(); };
     }, () => {});
   }
   function part(n) {
@@ -277,7 +381,7 @@ export function createApp(doc, env) {
       h('h2', null, 'Credit'),
       h('p', null, 'The proof kernel, the bill language and this site’s engine come from ', h('a', { href: 'https://github.com/Kuberwastaken/leanvidhan', rel: 'noopener noreferrer' }, 'Leanvidhan'), ' by Kuber Mehta, Apache 2.0, adapted for Nepal.'),
       h('h2', null, 'Not done yet'),
-      h('ul', null, h('li', null, 'The English text beside the Nepali.'), h('li', null, 'A bundled Devanagari font: the page uses the fonts of your device.'), h('li', null, 'Typed rules and proved faults (a later phase).')));
+      h('ul', null, h('li', null, 'The English text beside the Nepali.'), h('li', null, 'Typed rules and proved faults (a later phase).')));
   }
 
   function failed(e) { show('Could not load', h('p', { class: 'err', role: 'alert' }, `The page could not load its data: ${e.message}. Reload the page while you are online.`)); }
@@ -314,7 +418,10 @@ if (typeof document !== 'undefined' && !globalThis.__NO_AUTOSTART__) {
     setView: ({ home }) => document.documentElement.setAttribute('data-page', home ? 'home' : 'page'),
     go: (hash) => { location.hash = hash; },
   });
-  const go = () => app.route(location.hash);
+  const root = document.documentElement, dark = matchMedia('(prefers-color-scheme: dark)'), top = document.querySelector('.top');
+  document.getElementById('th').addEventListener('click', () => { root.dataset.theme = (root.dataset.theme ? root.dataset.theme === 'dark' : dark.matches) ? 'light' : 'dark'; });
+  document.getElementById('mb').addEventListener('click', (e) => { e.currentTarget.setAttribute('aria-expanded', String(top.classList.toggle('open'))); });
+  const go = () => { top.classList.remove('open'); return app.route(location.hash); };
   addEventListener('hashchange', () => { go(); scrollTo(0, 0); });
   go();
   // fetch the whole text once the page has drawn, so everything works with the network off afterwards

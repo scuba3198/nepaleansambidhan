@@ -3,12 +3,13 @@
   _site/index.json                                     small: unit order, titles, parts, open findings, tests, sources (loaded first)
   _site/text.json                                      the 2081 text of every unit (what bills are written against)
   _site/history.json                                   the edits of every unit (base 2072 to 2081)
-  _site/map.json                                       small: what the home page draws (text length per unit, amended units, units that differ between printings)
+  _site/map.json                                       what the home page draws (each unit's text as dated runs, cross-references, amended units, units that differ between printings)
   _site/fonts/                                        Noto Sans Devanagari subset (SIL OFL), woff2
   _site/review/                                        docs/gazette-review and docs/review-2081-vs-ministry.html, with the crops (linked, never preloaded)
 Usage: python tools/build_site.py [--out _site]"""
 import hashlib, json, pathlib, re, shutil, sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
+ADOPTED = 20720603  # BS day the Constitution came into force (3 Ashwin 2072)
 from sources import ROOT
 from units import units
 
@@ -63,12 +64,56 @@ def build_data():
     hist = {u: [{k: e[k] for k in ("src", "kind", "day", "old", "new")} for e in v["edits"]] for u, v in doc["units"].items() if v["edits"]}
     return index, {u: text[u] for u in order}, hist
 
+def runs(base, edits, today, days, finds):
+    """One unit as runs of text with their history: [characters, source, born, died, open]. source: 0 adopted, 1 or 2 amendment,
+    3 wording that differs between printings. born/died are indexes into days (len(days): still there). open: inside an open finding."""
+    end = len(days); rs = [[base.encode("utf8"), 0, 0, end, 0]]
+    def cut(pos):
+        """Split so that a run boundary falls at byte pos of the live text; return the index of the run that starts there."""
+        at = 0
+        for i, r in enumerate(rs):
+            if r[3] != end: continue
+            if at == pos: return i
+            if pos < at + len(r[0]):
+                rs[i:i + 1] = [[r[0][:pos - at], *r[1:]], [r[0][pos - at:], *r[1:]]]
+                return i + 1
+            at += len(r[0])
+        assert at == pos, f"byte {pos} is past the text"
+        return len(rs)
+    for e in edits:
+        day = days.index(e["day"]); old = e["old"].encode("utf8"); new = e["new"].encode("utf8")
+        j = cut(e["pos"] + len(old)); i = cut(e["pos"])
+        j = cut(e["pos"] + len(old))
+        assert b"".join(r[0] for r in rs[i:j] if r[3] == end) == old, f"edit at byte {e['pos']} does not match"
+        for r in rs[i:j]:
+            if r[3] == end: r[3] = day
+        if new: rs.insert(j, [new, int(e["src"][3]) if e["src"].startswith("amd") else 3, day, end, 0])
+    for lo, hi in finds:
+        j = cut(hi); i = cut(lo); j = cut(hi)
+        for r in rs[i:j]:
+            if r[3] == end: r[4] = 1
+    live = b"".join(r[0] for r in rs if r[3] == end)
+    assert live == today.encode("utf8"), "the runs do not rebuild the 2081 text"
+    assert b"".join(r[0] for r in rs if r[2] == 0) == base.encode("utf8"), "the runs do not rebuild the adopted text"
+    return [[len(r[0].decode("utf8")), *r[1:]] for r in rs if r[0]]
+
 def hero_map(index, text, hist):
-    """What the home page draws, derived from data already built here: nothing is typed in. Lengths are characters of the 2081 text, in index["order"]."""
+    """What the home page draws, derived from data already built here: nothing is typed in."""
     srcs = lambda u: {e["src"] for e in hist.get(u, [])}
-    return {"len": [len(text[u]) for u in index["order"]],
-            "amd": [u for u in index["order"] if any(x.startswith("amd") for x in srcs(u))],
-            "print": [u for u in index["order"] if any(x.startswith("print") for x in srcs(u))]}
+    order = index["order"]
+    base = units("base")[0]; edits = load("data/edits.json")["units"]; gs = groups()[1]
+    days = [ADOPTED] + sorted(set(load("data/edits.json")["days"].values()))
+    ids = {u: i for i, u in enumerate(order)}
+    refs = set()
+    for u in order:
+        for m in re.finditer(r"धारा ([०-९]+)", text[u]):
+            v = f"art:{int(m[1])}"
+            if v in ids and v != u: refs.add((ids[u], ids[v]))
+    return {"days": days,
+            "runs": [runs(base[u], edits[u]["edits"], text[u], days, [(g["lo"], g["hi"]) for g in gs if g["unit"] == u]) for u in order],
+            "refs": sorted(refs),
+            "amd": [u for u in order if any(x.startswith("amd") for x in srcs(u))],
+            "print": [u for u in order if any(x.startswith("print") for x in srcs(u))]}
 
 NOTICE = ("<p><strong>This is not an official text and not legal advice.</strong> The differences shown here are unverified: they rest on "
           "Ministry of Law copies and agent-read Wayback scans, not on Gazettes checked by a person.</p>")
