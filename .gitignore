@@ -7,3 +7,5 @@ prototype/
 sources/
 .lake/
 build/
+_site/
+.claude/

@@ -43,3 +43,9 @@ jobs:
         run: python3 tools/test_lean_reject.py
       - name: The browser's engine, Python and Lean agree
         run: node tools/agree.mjs
+      - name: The site builds, escapes what a reader types, stays light, and has no dead link
+        run: |
+          python3 tools/build_site.py
+          node tools/test_site.mjs
+      - name: The browser engine gives Lean's answer on every bill of the corpus
+        run: python3 tools/agree_bills.py --jobs 4 --chunk 40

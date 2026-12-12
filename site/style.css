@@ -1,0 +1,45 @@
+:root{--fg:#1b1b1b;--muted:#555;--bg:#fff;--line:#d8d8d8;--accent:#0b4f8a;--note:#f5f1e3;--warn:#fff1cf;--bad:#fbe4e1;--ok:#e3f2e1;
+  --deva:"Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari","Devanagari Sangam MN","Mangal","Lohit Devanagari",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--fg);background:var(--bg)}
+a{color:var(--accent)}
+.skip{position:absolute;left:-999px}.skip:focus{left:.5rem;top:.5rem;background:#fff;padding:.5rem;z-index:5}
+header{border-bottom:1px solid var(--line);padding:.6rem 1rem;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:center}
+.brand{margin:0;font-size:1.15rem;font-weight:600}.brand a{text-decoration:none;color:var(--fg);font-family:var(--deva)}.brand span{font-weight:400;color:var(--muted);font-size:.85rem;margin-left:.3rem}
+nav{display:flex;flex-wrap:wrap;gap:.2rem .3rem}
+nav a{display:inline-block;padding:.55rem .7rem;min-height:44px;text-decoration:none;border-radius:6px}
+nav a[aria-current=page]{background:var(--note);font-weight:600}
+main{max-width:56rem;margin:0 auto;padding:1rem;outline:none}
+footer{max-width:56rem;margin:2rem auto 1rem;padding:0 1rem;color:var(--muted);font-size:.85rem}
+h1{font-size:1.5rem;line-height:1.3;margin:.2rem 0 .8rem;outline:none}h2{font-size:1.2rem;margin:1.6rem 0 .5rem}h3{font-size:1.05rem;margin:1rem 0 .3rem}
+.ne,.text{font-family:var(--deva)}
+.text p{margin:.5rem 0;font-size:1.1rem;line-height:1.85;overflow-wrap:anywhere}
+.muted{color:var(--muted)}.small{font-size:.85rem}
+.note,.box{background:var(--note);padding:.7rem 1rem;border-radius:8px;margin:.8rem 0}
+.warn{background:var(--warn);padding:.7rem 1rem;border-radius:8px;margin:.8rem 0}
+.err{background:var(--bad);padding:.7rem 1rem;border-radius:8px;margin:.8rem 0;overflow-wrap:anywhere}
+.good{background:var(--ok);padding:.7rem 1rem;border-radius:8px;margin:.8rem 0}
+mark{background:#ffd966;color:inherit;border-radius:3px;padding:0 .1em}
+.chip{display:inline-block;font-size:.78rem;padding:.05rem .5rem;border-radius:99px;border:1px solid #b9923a;background:var(--warn);margin:0 .3rem .2rem 0}
+.chip.plain{border-color:var(--line);background:#f1f1f1}
+ul.plain{list-style:none;padding:0;margin:0}
+ul.plain li{margin:0}
+ul.parts a{display:flex;gap:.6rem;padding:.6rem .2rem;min-height:44px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--fg)}
+ul.parts a .n{min-width:3.4rem;color:var(--muted)}
+details{margin:.5rem 0}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+input[type=search],textarea,select{width:100%;font:inherit;font-size:16px;padding:.6rem;border:1px solid #888;border-radius:6px;background:#fff;color:var(--fg)}
+textarea{min-height:14rem;font-family:ui-monospace,Consolas,monospace,var(--deva);line-height:1.5;tab-size:2}
+button,.btn{font:inherit;min-height:44px;padding:.5rem 1rem;border-radius:6px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer}
+button.alt{background:#fff;color:var(--accent)}
+.row{display:flex;flex-wrap:wrap;gap:.6rem;margin:.6rem 0;align-items:center}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.92rem}th,td{border:1px solid var(--line);padding:.4rem .5rem;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+code,pre{font-family:ui-monospace,Consolas,monospace,var(--deva);font-size:.85rem}
+pre{background:#f6f6f6;padding:.7rem;border-radius:6px;overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+.diff del{background:#fbd5d0;text-decoration:line-through}.diff ins{background:#cfeccb;text-decoration:none}
+.crumbs{margin:.2rem 0 .6rem;font-size:.9rem}
+.pager{display:flex;justify-content:space-between;gap:.6rem;margin:1.4rem 0}.pager a{padding:.6rem .8rem;min-height:44px;border:1px solid var(--line);border-radius:6px;text-decoration:none}
+:focus-visible{outline:3px solid #f0a000;outline-offset:2px}
+@media (max-width:520px){main{padding:.8rem}.text p{font-size:1.05rem}h1{font-size:1.3rem}header{padding:.5rem .6rem}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
