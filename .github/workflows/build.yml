@@ -6,12 +6,17 @@ on:
   push:
   pull_request:
   workflow_dispatch:
+# Pull requests from forks run this file. It gets no secrets and a read-only token; keep it that way, and never add pull_request_target.
+permissions:
+  contents: read
 jobs:
   proof:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Readings and derived data match the manifest
         run: |
           python3 tools/check_sources.py

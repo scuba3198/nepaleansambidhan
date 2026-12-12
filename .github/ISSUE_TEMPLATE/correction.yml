@@ -1,0 +1,31 @@
+name: Correction or check against a source
+description: Report what a printed page shows. A source image is required.
+title: "[source check] "
+body:
+  - type: input
+    id: where
+    attributes:
+      label: What you checked
+      description: Finding number, or Gazette issue and page, or article.
+    validations:
+      required: true
+  - type: textarea
+    id: image
+    attributes:
+      label: Source image
+      description: Drag a photo or scan here. A report without one is closed.
+    validations:
+      required: true
+  - type: input
+    id: publication
+    attributes:
+      label: Publication, date and page of the image
+    validations:
+      required: true
+  - type: textarea
+    id: shows
+    attributes:
+      label: What the image shows
+      description: Type it in Devanagari exactly as printed, and say whether our reading matches.
+    validations:
+      required: true

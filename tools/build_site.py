@@ -70,6 +70,16 @@ def hero_map(index, text, hist):
             "amd": [u for u in index["order"] if any(x.startswith("amd") for x in srcs(u))],
             "print": [u for u in index["order"] if any(x.startswith("print") for x in srcs(u))]}
 
+NOTICE = ("<p><strong>This is not an official text and not legal advice.</strong> The differences shown here are unverified: they rest on "
+          "Ministry of Law copies and agent-read Wayback scans, not on Gazettes checked by a person.</p>")
+
+def add_notice(rv):
+    """The review pages are opened on their own, so each one carries the notice itself."""
+    for p in rv.glob("*.html"):
+        s, n = re.subn(r"<h1[ >]", lambda m: NOTICE + m[0], p.read_text(encoding="utf8"), count=1)
+        assert n == 1, f"no heading to put the notice above in {p.name}"
+        p.write_text(s, encoding="utf8", newline="\n")
+
 def main():
     out = ROOT / (sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else "_site")
     if out.exists(): shutil.rmtree(out)
@@ -84,6 +94,7 @@ def main():
     rv = out / "review"
     shutil.copytree(ROOT / "docs/gazette-review", rv)
     shutil.copy(ROOT / "docs/review-2081-vs-ministry.html", rv / "ministry-vs-2081.html")
+    add_notice(rv)
     sizes = {p.name: p.stat().st_size for p in out.iterdir() if p.is_file()}
     print(json.dumps(sizes, ensure_ascii=False))
 

@@ -143,6 +143,8 @@ for (const f of ['index.html', ...readdirSync(path.join(DIR, 'review')).filter((
 }
 for (const g of ix.findings) if (!existsSync(path.join(DIR, 'review', g.id + '.html'))) dead.push('review page of ' + g.id);
 ok(dead.length === 0, `every relative link and every finding's review page exists${dead.length ? ': ' + dead.slice(0, 5).join('; ') : ''}`);
+const unmarked = ['index.html', ...readdirSync(path.join(DIR, 'review')).filter((x) => x.endsWith('.html')).map((x) => 'review/' + x)].filter((f) => !read(f).includes('not an official text and not legal advice'));
+ok(unmarked.length === 0, `the page and every review page say this is not official and not legal advice${unmarked.length ? ': missing in ' + unmarked.join(', ') : ''}`);
 
 console.log(bad ? `\n${bad} checks failed` : '\nall checks passed');
 process.exit(bad ? 1 : 0);
