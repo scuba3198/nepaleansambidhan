@@ -73,34 +73,29 @@ export function createApp(doc, env) {
     const ne = (t) => h('span', { class: 'ne', lang: 'ne' }, t);
     const caption = h('p', { class: 'cap' });
     const describe = (u) => {
-      if (!u) return ['Point at a dot, or tap it, to see the units it names and the units that name it.'];
+      if (!u) return ['Point at a tile, or tap it, to read what it is. A tile is as large as its text.'];
       const m = ix.meta[u.id], out = [h('b', null, `${labelEn(u.id)} · `), ne(m.title), ` · ${u.len} characters`];
       if (u.amd) out.push(' · amended');
       else if (u.diff) out.push(' · wording differs between printings');
-      out.push(` · names ${u.cites.length}, named by ${u.citedBy.length}`);
       if (u.finds.length) out.push(' · ', h('b', null, `open finding ${u.finds.join(', ')}`), ' (agent-read, not human-verified; not a proved error)');
       out.push(' · ', h('a', { href: `#/u/${u.id}` }, `Open ${labelEn(u.id)}`));
       return out;
     };
     caption.append(...describe(null).map((x) => (typeof x === 'string' ? doc.createTextNode(x) : x)));
     const canvas = h('canvas', { class: 'viz', role: 'img', 'aria-label': map
-      ? `Web of all ${ix.order.length} units of the Constitution on a ring. ${map.refs.length} lines join a unit to a unit it names. ${map.amd.length} units changed by an amendment are gold; ${fUnits.length} units with open findings have a red ring. The same units are listed below.` : 'Not drawn' });
+      ? `Map of all ${ix.order.length} units of the Constitution: each tile is as large as its text. ${map.amd.length} units changed by an amendment are gold; ${fUnits.length} units with open findings have a red ring. The same units are listed below the map.` : 'Not drawn' });
     const legend = map && h('ul', { class: 'plain legend' },
       h('li', null, h('span', { class: 'sw plain' }), 'Text of the 2081 printing'),
       h('li', null, h('span', { class: 'sw diff' }), `${map.print.length} units whose wording differs between printings`),
       h('li', null, h('span', { class: 'sw amd' }), `${map.amd.length} units changed by Amendment 1 or 2`),
-      h('li', null, h('span', { class: 'sw open' }), `${nFind} open findings in ${fUnits.length} units, agent-read, not human-verified`),
-      h('li', null, h('span', { class: 'sw line' }), ne('धारा N'), ` references: ${map.refs.length} lines`));
-    const cited = map ? [...map.refs.reduce((m, [, b, n]) => m.set(b, (m.get(b) || 0) + n), new Map())].sort((x, y) => y[1] - x[1]).slice(0, 5) : [];
+      h('li', null, h('span', { class: 'sw open' }), `${nFind} open findings in ${fUnits.length} units, agent-read, not human-verified`));
     show('नेपालको संविधान',
-      h('p', { class: 'lede' }, 'Every unit is a dot on a ring, and a line joins it to each unit it names as ', ne('धारा N'), '. ', map ? `Gold dots were changed by an amendment. Red rings are the ${nFind} open findings.` : ''),
-      map ? h('div', { class: 'viz-wrap' }, canvas, h('div', { class: 'center', 'aria-hidden': 'true' }, h('span', { class: 'big ne', lang: 'ne' }, nd(nArt)), h('span', { class: 'small' }, 'articles'))) : null,
+      h('p', { class: 'lede' }, 'Every unit of the 2081 text as a tile, as large as its words. ', map ? `${map.amd.length} are lit gold where an amendment changed them. ${fUnits.length} carry a red ring: ${nFind} places that are still open.` : ''),
+      map ? h('div', { class: 'viz-wrap' }, canvas) : null,
       map ? caption : null, legend,
       lit.length ? h('section', { class: 'litbox' }, h('h2', null, 'What is lit'),
         h('ul', { class: 'plain parts' }, lit.map((id) => h('li', null, h('a', { href: `#/u/${id}` }, h('span', { class: 'n ne', lang: 'ne' }, label(id)), ne(ix.meta[id].title),
           h('span', { class: 'small' }, map.amd.includes(id) ? h('span', { class: 'chip amd' }, 'amended') : null, fUnits.includes(id) ? [h('span', { class: 'chip' }, `open ${idsOf(id)}`), h('span', { class: 'chip' }, 'agent-read')] : null)))))) : null,
-      cited.length ? h('section', null, h('h2', null, 'Most named'), h('p', { class: 'muted small' }, 'Units that other units name most often.'),
-        h('ul', { class: 'plain parts' }, cited.map(([id, n]) => h('li', null, h('a', { href: `#/u/${id}` }, h('span', { class: 'n ne', lang: 'ne' }, label(id)), ne(ix.meta[id].title), h('span', { class: 'small muted' }, `named ${n} times`)))))) : null,
       h('p', { class: 'muted' }, 'Constitution of Nepal, the Law Commission’s text of भाद्र २०८१ (September 2024), with 2072 base text and two amendments replayed as exact edits.'),
       h('div', { class: 'note' }, h('b', null, 'The Nepali text is the text proved in Lean. '), 'An English reading aid beside it has not been built yet. Every difference we found between printings is shown as an ', h('a', { href: '#/findings' }, 'open finding'), ', never as a proved error.'),
       h('h2', null, 'Read the text'),

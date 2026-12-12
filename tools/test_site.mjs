@@ -102,11 +102,11 @@ ok(n === 318, `all ${n} units render`);
 { const hero = await import(pathToFileURL(path.resolve('site/hero.js')).href), mp = JSON.parse(files['map.json']), M = hero.model(ix, mp);
   ok(M.units.length === 318 && M.units.every((u, i) => u.id === ix.order[i] && u.len === mp.len[i] && u.len > 0), 'the drawing has one record per unit, in document order, with the length of its text');
   ok(JSON.stringify(M.units.filter((u) => u.amd).map((u) => u.id)) === JSON.stringify(mp.amd) && M.units.filter((u) => u.finds.length).length === new Set(ix.findings.map((f) => f.unit)).size && M.units.reduce((a, u) => a + u.finds.length, 0) === ix.findings.length, 'amended units and every open finding are marked on the units they belong to');
-  const R = hero.layoutRing(M.units, 640, 640);
-  ok(R.nodes.length === 318 && R.nodes.every((n) => Math.hypot(n.x - 320, n.y - 320) < 320), 'web: every unit has a place on the ring');
-  ok(M.arcs.length === mp.refs.length && M.arcs.every((a) => a.a.cites.includes(a.b.id) && a.b.citedBy.includes(a.a.id)), 'web: every line joins a unit to a unit it names');
+  const T = hero.layoutMap(M.units, 1000, 600), area = (r) => r.w * r.h, k = 1000 * 600 / M.units.reduce((a, u) => a + u.len, 0);
+  ok(T.length === 318 && T.every((r) => Math.abs(area(r) - r.u.len * k) < 1e-6 * 1000 * 600), 'map: the area of every tile is the length of its text, exactly');
+  ok(T.every((r) => r.x >= -1e-9 && r.y >= -1e-9 && r.x + r.w <= 1000 + 1e-6 && r.y + r.h <= 600 + 1e-6), 'map: every tile is inside the picture');
   await app.route('#/'); const th = main.textContent;
-  ok(th.includes('agent-read, not human-verified') && th.includes('open F01') && th.includes('amended') && th.includes('Most named'), 'home: the open findings still read as open and agent-read; amended units are named');
+  ok(th.includes('agent-read, not human-verified') && th.includes('open F01') && th.includes('amended'), 'home: the open findings still read as open and agent-read; amended units are named');
 }
 
 // ---- 2. static rules ----

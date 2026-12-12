@@ -3,7 +3,7 @@
   _site/index.json                                     small: unit order, titles, parts, open findings, tests, sources (loaded first)
   _site/text.json                                      the 2081 text of every unit (what bills are written against)
   _site/history.json                                   the edits of every unit (base 2072 to 2081)
-  _site/map.json                                       small: what the home page draws (text length per unit, amended units, units that differ between printings, "धारा N" references)
+  _site/map.json                                       small: what the home page draws (text length per unit, amended units, units that differ between printings)
   _site/fonts/                                        Noto Sans Devanagari subset (SIL OFL), woff2
   _site/review/                                        docs/gazette-review and docs/review-2081-vs-ministry.html, with the crops (linked, never preloaded)
 Usage: python tools/build_site.py [--out _site]"""
@@ -65,18 +65,10 @@ def build_data():
 
 def hero_map(index, text, hist):
     """What the home page draws, derived from data already built here: nothing is typed in. Lengths are characters of the 2081 text, in index["order"]."""
-    digits = str.maketrans("०१२३४५६७८९", "0123456789")
-    refs = {}
-    for u in index["order"]:
-        for m in re.finditer(r"धारा\s*([०-९]+)", text[u]):
-            n = int(m.group(1).translate(digits))
-            t = f"art:{n}"
-            if t != u and t in text: refs[(u, t)] = refs.get((u, t), 0) + 1
     srcs = lambda u: {e["src"] for e in hist.get(u, [])}
     return {"len": [len(text[u]) for u in index["order"]],
             "amd": [u for u in index["order"] if any(x.startswith("amd") for x in srcs(u))],
-            "print": [u for u in index["order"] if any(x.startswith("print") for x in srcs(u))],
-            "refs": [[a, b, n] for (a, b), n in refs.items()]}
+            "print": [u for u in index["order"] if any(x.startswith("print") for x in srcs(u))]}
 
 def main():
     out = ROOT / (sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else "_site")
