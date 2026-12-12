@@ -13,7 +13,7 @@ from sources import ROOT
 
 # (unit prefix, old, new) -> (class, reason). A unit prefix of "" matches every unit.
 RULES = [
-    ("art:286", None, None, "words", "Article 286(5) and (6) are worded differently in the two copies: who fixes the areas (आयोगबाट / आयोगले), the basis for dividing them, and the minimum of one constituency per district."),
+    ("art:286", None, None, "words", "Article 286(5) is worded differently in the two copies: who fixes the areas (आयोगबाट / आयोगले), the basis for dividing them, and the minimum of one constituency per district."),
     ("art:42", "राज्यका", "राज्यको", "words", "One ending changes: राज्यका निकायमा / राज्यको निकायमा. The amendment's own page prints राज्यका."),
     ("art:42", "मधेशी,", "मधेसी,", "spelling_letter", "Name of a group written with श in one copy and स in the other."),
     ("art:84", "विशिष्टताका", "विशिष्टता", "words", "The word-ending का is absent from the 2081 text. The amendment's own page prints विशिष्टताका."),

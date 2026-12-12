@@ -68,7 +68,7 @@ def main():
     json.dump({"note": "Open findings: 20 places where the 2081 Law Commission wording differs from the Ministry consolidated copy in a way that could affect meaning. "
                        "None is a proved error and this file does not say which printing is right. ministry / law_commission_2081 are the words of one differing token run "
                        "as classified in data/classification.json; group_lo/group_hi are byte offsets into the unit's 2081 text covering the whole group "
-                       "(Article 286(5)-(6) is one group of 14 findings: later edits re-word earlier ones, so only the group has a clean place). Rebuilt by tools/findings.py.",
+                       "(Article 286(5) is one group of 14 findings: later edits re-word earlier ones, so only the group has a clean place). Rebuilt by tools/findings.py.",
                "status_meaning": "open = looked at against both page images, not settled; no theorem says either printing is right",
                "review_page": "docs/review-2081-vs-ministry.html", "findings": out},
               open(ROOT / "data/findings.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)

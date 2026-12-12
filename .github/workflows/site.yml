@@ -1,5 +1,5 @@
 name: site
-# Builds the static site from committed data and checks it. It deploys to GitHub Pages only when the repository variable DEPLOY_PAGES is "true"
+# Runs the whole build workflow (proofs, audit, checks), then builds the static site from committed data and checks it. It deploys to GitHub Pages only when the repository variable DEPLOY_PAGES is "true"
 # (Pages must be switched on in the repository settings first). Every link in the site is relative, so it works under /nepaleansambidhan/.
 env:
   PYTHONUTF8: "1"
@@ -13,7 +13,10 @@ concurrency:
   group: pages
   cancel-in-progress: true
 jobs:
+  proof:
+    uses: ./.github/workflows/build.yml
   build:
+    needs: proof
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

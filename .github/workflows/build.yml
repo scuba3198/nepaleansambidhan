@@ -2,10 +2,13 @@ name: build
 # Runs on committed data only. It never downloads from a government site, and the source PDFs are not in the repository.
 env:
   PYTHONUTF8: "1"
+# On main, site.yml calls this file and deploys only if it passes, so a push to main does not start it a second time.
 on:
   push:
+    branches-ignore: [main]
   pull_request:
   workflow_dispatch:
+  workflow_call:
 # Pull requests from forks run this file. It gets no secrets and a read-only token; keep it that way, and never add pull_request_target.
 permissions:
   contents: read
@@ -42,6 +45,13 @@ jobs:
           timeout 120 lake build
           echo "lake build took $(( $(date +%s) - start )) s"
       - run: bash tools/audit.sh
+      - name: The audit rejects the three ways once found round it
+        run: python3 tools/test_audit.py
+      - name: Explanations, clause numbers and the deploy gate
+        run: |
+          python3 tools/test_findings.py
+          python3 tools/test_parse.py
+          python3 tools/test_workflows.py
       - name: Bills compile, wrong quotations fail, open findings warn, tests report what a bill breaks
         run: python3 tools/test_bills.py
       - name: A broken edit is rejected by the Lean kernel

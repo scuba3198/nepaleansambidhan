@@ -36,6 +36,8 @@ const EXAMPLES = [
   ['Refused: words that are not there', 'bill BillE "wrong words" at 20820101 where\n  clause "७" in a273 replace "एक महीनाभित्री" with "पन्ध्र दिनभित्र"'],
 ];
 const STAGE = { amd1: 'First amendment (2072-11-16)', amd2: 'Second amendment (2077-03-04)', print1: 'Printing difference (first copy)', print2: 'Printing difference (second copy)', print3: 'Printing difference (2081 text)' };
+// The checker runs on the page's own thread and slows faster than the bill grows: a 2 MB paste froze it for 22 s.
+const MAX_BILL = 100000;
 const bsDay = (d) => `${String(d).slice(0, 4)}-${String(d).slice(4, 6)}-${String(d).slice(6)} BS`;
 
 export function createApp(doc, env) {
@@ -97,7 +99,7 @@ export function createApp(doc, env) {
         h('ul', { class: 'plain parts' }, lit.map((id) => h('li', null, h('a', { href: `#/u/${id}` }, h('span', { class: 'n ne', lang: 'ne' }, label(id)), ne(ix.meta[id].title),
           h('span', { class: 'small' }, map.amd.includes(id) ? h('span', { class: 'chip amd' }, 'amended') : null, fUnits.includes(id) ? [h('span', { class: 'chip' }, `open ${idsOf(id)}`), h('span', { class: 'chip' }, 'agent-read')] : null)))))) : null,
       h('p', { class: 'muted' }, 'Constitution of Nepal, the Law Commission’s text of भाद्र २०८१ (September 2024), with 2072 base text and two amendments replayed as exact edits.'),
-      h('div', { class: 'note' }, h('b', null, 'The Nepali text is the text proved in Lean. '), 'An English reading aid beside it has not been built yet. Every difference we found between printings is shown as an ', h('a', { href: '#/findings' }, 'open finding'), ', never as a proved error.'),
+      h('div', { class: 'note' }, h('b', null, 'This text is unverified. '), 'An AI agent read it from page images, and no person has checked it. Lean proves only that the recorded 2072 text plus the recorded edits gives the recorded 2081 text. An English reading aid beside it has not been built yet. Every difference we found between printings is shown as an ', h('a', { href: '#/findings' }, 'open finding'), ', never as a proved error.'),
       h('h2', null, 'Read the text'),
       h('ul', { class: 'plain parts' },
         h('li', null, h('a', { href: '#/u/preamble' }, h('span', { class: 'n' }, ''), h('span', { class: 'ne', lang: 'ne' }, 'प्रस्तावना'), h('span', { class: 'muted' }, 'Preamble'))),
@@ -222,6 +224,7 @@ export function createApp(doc, env) {
     sel.addEventListener('change', () => { src.value = EXAMPLES[Number(sel.value)]?.[1] ?? ''; run(); });
     const go = h('button', { type: 'button' }, 'Check the bill');
     async function run() {
+      if (src.value.length > MAX_BILL) return out.replaceChildren(h('p', { class: 'err' }, `This bill is too long to check here: ${src.value.length} characters, and the limit is ${MAX_BILL}. Check it with the Lean build instead.`));
       out.replaceChildren(h('p', { class: 'muted' }, 'Loading the text…'));
       try { await loadText(); } catch (e) { return out.replaceChildren(h('p', { class: 'err' }, `Could not load the text: ${e.message}`)); }
       out.replaceChildren(...renderResult(checkBill(S.law, src.value), src.value));

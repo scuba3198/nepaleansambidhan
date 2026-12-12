@@ -26,8 +26,16 @@ def cases():
     enc = {u: t.encode("utf8") for u, t in text.items()}
     ident = lambda u: "preamble" if u == "preamble" else ("a" if u.startswith("art:") else "s") + u.split(":")[1]
     C = []
-    def add(name, *clauses, day=20820101): C.append({"name": name, "day": day, "clauses": list(clauses)})
+    def add(name, *clauses, day=20820101, tail=()): C.append({"name": name, "day": day, "clauses": list(clauses), "tail": list(tail)})
     def cl(n, body): return f'clause "{n}" {body}'
+
+    # 0. #lint and #test written after the bill: Lean refuses a name that is not the bill's. {name} is the bill's own.
+    one = cl("२", 'in a273 replace "एक महीनाभित्र" with "पन्ध्र दिनभित्र"')
+    for label, line in [("lint of an unknown bill", "#lint NoSuchBill"), ("test of an unknown bill", "#test NoSuchBill"),
+                        ("lint of the bill by its full name", "#lint Sambidhan.{name}"), ("test of the bill by a longer name", "#test Other.Sambidhan.{name}"),
+                        ("lint of the bill by a longer name", "#lint Other.Sambidhan.{name}")]:
+        add(label, one, tail=[line])
+    add("lint of an unknown bill after a wrong quotation", cl("२", 'in a273 replace "छैन यस्तो शब्द" with "x"'), tail=["#lint NoSuchBill"])
 
     # 1. the bills of the repository and the cases of tools/test_bills.py
     add("repo A (Bills/Sample)", cl("२", 'in a273 replace "एक महीनाभित्र" with "पन्ध्र दिनभित्र"'))

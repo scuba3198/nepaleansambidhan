@@ -146,5 +146,25 @@ ok(dead.length === 0, `every relative link and every finding's review page exist
 const unmarked = ['index.html', ...readdirSync(path.join(DIR, 'review')).filter((x) => x.endsWith('.html')).map((x) => 'review/' + x)].filter((f) => !read(f).includes('not an official text and not legal advice'));
 ok(unmarked.length === 0, `the page and every review page say this is not official and not legal advice${unmarked.length ? ': missing in ' + unmarked.join(', ') : ''}`);
 
+// ---- 5. what the pages claim ----
+{ await app.route('#/'); const home = main.textContent;
+  ok(home.includes('This text is unverified.') && home.includes('Lean proves only that the recorded 2072 text plus the recorded edits gives the recorded 2081 text'), 'home: says the text is unverified and what Lean proves');
+  ok(![...js.map((x) => x[1]), html].some((s) => /text proved in Lean/i.test(s)), 'no page calls the text itself proved in Lean');
+  const pages = readdirSync(path.join(DIR, 'review')).filter((x) => x.endsWith('.html')).map((x) => read('review/' + x));
+  ok(!pages.some((s) => /\bFIXED\b/.test(s)), 'no review page marks an open finding FIXED');
+  ok(pages.some((s) => s.includes('Crop re-located in round 2.')), 'review pages say the crop was re-located in round 2');
+}
+
+// ---- 6. the bill box has a size limit ----
+{ await app.route('#/bill'); const ta = find(main, 'textarea'), btn = find(main, 'button');
+  const head = 'bill X "t" at 20820101 where\n', clause = '  clause "१" in a273 add "क"\n';
+  ta.value = head + clause.repeat(Math.ceil(2e6 / clause.length));
+  const t0 = Date.now(); await fire(btn, 'click'); const ms = Date.now() - t0;
+  ok(main.textContent.includes('too long to check here') && ms < 1000, `a 2 MB paste is refused at once (${ms} ms)`);
+  ta.value = head + clause.repeat(Math.floor((100000 - head.length) / clause.length));
+  const t1 = Date.now(); await fire(btn, 'click'); const ms1 = Date.now() - t1;
+  ok(!main.textContent.includes('too long to check here') && ms1 < 5000, `a bill just under the limit is still checked (${ms1} ms)`);
+}
+
 console.log(bad ? `\n${bad} checks failed` : '\nall checks passed');
 process.exit(bad ? 1 : 0);

@@ -111,7 +111,7 @@ def fig(label, d, R):
     if not d or not d.get("crop"):
         return f"<figure><figcaption>{html.escape(label)}</figcaption><div class=miss>Passage not found. {html.escape((d or {}).get('note',''))}</div></figure>"
     cap = f"{label}; page {d['page']}; crop sha256 {d['crop_sha256'][:12]}"
-    fx = f"<p class=fixed><b>FIXED in round 2.</b> {html.escape(d['fix'])}</p>" if d.get("fix") else ""
+    fx = f"<p class=fixed><b>Crop re-located in round 2.</b> {html.escape(d['fix'])}</p>" if d.get("fix") else ""
     return fx + f"<figure><figcaption>{html.escape(cap)}</figcaption><img src='{d['crop']}' alt=''></figure>" + reading_table(d["crop"], R)
 
 def build_pages(rec, amd):

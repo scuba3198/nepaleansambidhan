@@ -151,9 +151,10 @@ export function parseBill(src) {
     clauses.push({ sec, step });
   }
   if (clauses.length === 0) fail('a bill needs at least one clause');
-  while (peek() && peek().k === 'cmd' && (peek().v === '#test' || peek().v === '#lint')) { p++; take('id', 'the name of the bill'); }
+  const commands = [];
+  while (peek() && peek().k === 'cmd' && (peek().v === '#test' || peek().v === '#lint')) { const cmd = peek().v; p++; commands.push({ cmd, of: take('id', 'the name of the bill') }); }
   if (peek()) fail(`unexpected “${peek().v}”`);
-  return { name, title, day, clauses };
+  return { name, title, day, clauses, commands };
 }
 
 // ---- Open findings, followed through the clauses (Fz in Bill.lean) ----
@@ -333,9 +334,18 @@ export function formatLint(r) {
   return `${r.title}\n${r.steps.length} clauses fit the text. ${r.lint.length} findings` + (r.lint.length === 0 ? '' : '\n' + r.lint.map((f) => '  ' + lintLine(f)).join('\n'));
 }
 
+// Which names `#lint` and `#test` accept, as Lang/Lint.lean and Lang/Test.lean have it: the bill is Sambidhan.<name>,
+// #lint takes any ending of that, and #test also takes a longer name that ends in it.
+function names(command, bill) {
+  const full = `.Sambidhan.${bill}`, of = `.${command.of}`;
+  return full.endsWith(of) || (command.cmd === '#test' && of.endsWith(full));
+}
+
 /** Read and run a bill from its text. */
 export function checkBill(law, src) {
   let bill;
   try { bill = parseBill(src); } catch (e) { if (e instanceof Syntax) return { ok: false, syntax: true, error: { msg: e.message }, warnings: [] }; throw e; }
-  return runBill(law, bill);
+  const r = runBill(law, bill);
+  const wrong = r.ok && bill.commands.find((c) => !names(c, bill.name));
+  return wrong ? { ok: false, error: { msg: `no bill called ${wrong.of}` }, warnings: r.warnings } : r;
 }

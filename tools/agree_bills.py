@@ -14,7 +14,8 @@ def arg(name, default):
     return int(sys.argv[sys.argv.index(name) + 1]) if name in sys.argv else default
 
 def bill_src(i, c):
-    return f'bill B{i} "T{i}" at {c["day"]} where\n' + "\n".join("  " + x for x in c["clauses"])
+    lines = ["  " + x for x in c["clauses"]] + [x.replace("{name}", f"B{i}") for x in c.get("tail", [])]
+    return f'bill B{i} "T{i}" at {c["day"]} where\n' + "\n".join(lines)
 
 def lean_file(items):
     out = ["import Nepaleansambidhan", "import Nepaleansambidhan.Tests.Rights", "import Nepaleansambidhan.Lang.Lint", "namespace Sambidhan", ""]
@@ -50,9 +51,10 @@ def parse(chunk_out, items):
         idx = [j for j, l in enumerate(plain) if l == title]
         warnings = [t for s, t in diags if s == "warning"]
         errors = [t for s, t in diags if s == "error"]
-        if len(idx) >= 2:
-            lint = "\n".join(plain[idx[0]:idx[1]]).rstrip("\n")
-            test = "\n".join(plain[idx[1]:]).rstrip("\n")
+        # a bill with its own #lint or #test lines is refused by their errors, though the harness's two still print
+        if len(idx) >= 2 and not (c.get("tail") and errors):
+            lint = "\n".join(plain[idx[-2]:idx[-1]]).rstrip("\n")   # the harness's two come last
+            test = "\n".join(plain[idx[-1]:]).rstrip("\n")
             res[i] = {"ok": True, "warnings": warnings, "lint": lint, "test": test, "changed": changed}
         else:
             res[i] = {"ok": False, "error": errors[0] if errors else None, "warnings": warnings}

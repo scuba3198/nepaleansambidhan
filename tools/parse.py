@@ -27,6 +27,7 @@ def parse(readings="glyph", key="ne-2081"):
     art_re = re.compile(rf"^[{MARK}\s]*([०-९]+)\s*\.?\s*(.*)$")
     foot_re = re.compile(rf"^[{MARK}]\s*(पहिलो|दोस्रो)\s+संशोधन")
     clause_re = re.compile(rf"^[{MARK}\s]*\(([०-९]+)\)")
+    wrap_re = re.compile(r"(उपधारा|उपधारा\s*\([०-९]+\)\s*(र|वा|,))$")   # a line ending like this runs on: a "(n)" after it is a reference
     sub_re = re.compile(rf"^[{MARK}\s]*\(([क-ज्ञ]+)\)")
     out = {"front": [], "preamble": [], "parts": [], "schedules": []}
     cur = None; open_head = False; nxt_art = 1; nxt_sch = 1; mode = "front"; part = None; sch = None; expect_title = None
@@ -70,8 +71,10 @@ def parse(readings="glyph", key="ne-2081"):
         cur["lines"].append({"page": pn, "text": s})
     for p in out["parts"]:
         for a in p["articles"]:
+            prev = ""
             for ln in a["lines"]:
-                c = clause_re.match(ln["text"]); b = sub_re.match(ln["text"])
+                c = None if wrap_re.search(prev) else clause_re.match(ln["text"]); prev = ln["text"]
+                b = sub_re.match(ln["text"])
                 ln["clause"] = num(c.group(1)) if c else None; ln["sub"] = b.group(1) if b else None
     return out, nxt_art - 1, nxt_sch - 1
 if __name__ == "__main__":
