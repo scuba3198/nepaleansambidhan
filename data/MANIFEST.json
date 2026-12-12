@@ -90,6 +90,1868 @@
    "fetch": "curl, certificate verification ON, default settings, 2026-12-11 (HTTP 200). File name read from the page's download dialog in the built-in browser.",
    "role": "second consolidated copy; the replay is checked against it and then against the 2081 text",
    "label": "Ministry of Law copy from moljpa.gov.np. Not a Gazette scan. Not the Nepal Gazette (rajpatra.dop.gov.np was unreachable)."
+  },
+  {
+   "id": "wayback-gazette-22517",
+   "label": "Wayback Machine copy of the Department of Printing Gazette site (rajpatra.dop.gov.np), not the original and not a Gazette file from the Department. Page images of a scan.",
+   "title": "Constitution of Nepal as published, Gazette Part 1, Khanda 65, Asoj 3 2072 (Extraordinary 15)",
+   "gazette_date_bs_as_printed": "2072-06-03",
+   "original_book_page": "http://www.rajpatra.dop.gov.np/welcome/book/?ref=22517",
+   "fetch": "Python urllib, certificate verification ON, 2026-12-12, https://web.archive.org/web/2id_/<original address>; each file is the _marked.jpg page image (the site watermark is in the image); the unmarked page images are not in Wayback (404)",
+   "pages": [
+    {
+     "page": 1,
+     "file": "sources/wayback/22517/p001.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-20-cU51r_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215710id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-20-cU51r_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:57:10 GMT",
+     "bytes": 1679998,
+     "sha256": "609e6210dc5f32199ca494228b6fc8b497d4f8e687ce797c600f77bbf9b4037e"
+    },
+    {
+     "page": 2,
+     "file": "sources/wayback/22517/p002.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-21-lRlSa_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215706id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-21-lRlSa_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:57:06 GMT",
+     "bytes": 1784747,
+     "sha256": "472196f3415e78f3ba60b62f2caf2ae663266fb21585441dbe5087d3576355ba"
+    },
+    {
+     "page": 3,
+     "file": "sources/wayback/22517/p003.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-21-W4jSc_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220404id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-21-W4jSc_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:04:04 GMT",
+     "bytes": 1740297,
+     "sha256": "0e2ca7ebd01aea1334086580353f8c19bf12e14ef2874b4f7c75e7d68465e5f8"
+    },
+    {
+     "page": 4,
+     "file": "sources/wayback/22517/p004.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-22-S3GKH_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220230id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-22-S3GKH_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:02:30 GMT",
+     "bytes": 1542832,
+     "sha256": "380ed5975fc490a17e55dcbc8cd6be0f09e8fb1a5e196240e6289bb2c6f91b5b"
+    },
+    {
+     "page": 5,
+     "file": "sources/wayback/22517/p005.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-22-GnSyS_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215900id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-22-GnSyS_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:59:00 GMT",
+     "bytes": 1496311,
+     "sha256": "9cd08f9df4814d48d1bf9c20397de56d3e407aea377bf011ee7b5316f3795564"
+    },
+    {
+     "page": 6,
+     "file": "sources/wayback/22517/p006.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-22-E2Si4_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215445id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-22-E2Si4_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:45 GMT",
+     "bytes": 1636886,
+     "sha256": "044abc3d08bd5a9490958be8310fe56e42555dee48d52a36e4a5e776033ea082"
+    },
+    {
+     "page": 7,
+     "file": "sources/wayback/22517/p007.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-23-X2KsL_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260424151553id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-23-X2KsL_marked.jpg",
+     "capture": "Fri, 24 Apr 2026 15:15:53 GMT",
+     "bytes": 1371857,
+     "sha256": "cba4c75796dec24f5b512498167d4d620fc83051e40c93e891fd815b7886feb1"
+    },
+    {
+     "page": 8,
+     "file": "sources/wayback/22517/p008.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-23-3ZcV5_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220101id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-23-3ZcV5_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:01:01 GMT",
+     "bytes": 1542878,
+     "sha256": "b68dcd98cace6a8b105f140c423c83aeb5bc85bd1427e73a27ec2e67bdfad581"
+    },
+    {
+     "page": 9,
+     "file": "sources/wayback/22517/p009.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-24-bKGK1_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260424143152id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-24-bKGK1_marked.jpg",
+     "capture": "Fri, 24 Apr 2026 14:31:52 GMT",
+     "bytes": 2039639,
+     "sha256": "67b15ada6ffff1811275b6fb704f7db97bf44a81591f74ae3042c7336b4f5f72"
+    },
+    {
+     "page": 10,
+     "file": "sources/wayback/22517/p010.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-24-5z1MC_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215427id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-24-5z1MC_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:27 GMT",
+     "bytes": 1815405,
+     "sha256": "dab892f4c795683691ceb6a4b9bf3ebf4151c09d4906ce5d110b7463b999f8f4"
+    },
+    {
+     "page": 11,
+     "file": "sources/wayback/22517/p011.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-25-84frC_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215532id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-25-84frC_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:32 GMT",
+     "bytes": 2140881,
+     "sha256": "eba451f662125daf99393cee67203376a8572a6a3b59b89fa5f08cd25416fb43"
+    },
+    {
+     "page": 12,
+     "file": "sources/wayback/22517/p012.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-25-BTLEa_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220342id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-25-BTLEa_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:03:42 GMT",
+     "bytes": 2511505,
+     "sha256": "943de1015558e91a7adb71b29d6343d76186d3dd63a79ffa6b90883121c34fee"
+    },
+    {
+     "page": 13,
+     "file": "sources/wayback/22517/p013.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-26-UJQfD_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215506id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-26-UJQfD_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:06 GMT",
+     "bytes": 2460832,
+     "sha256": "96e31f3928dab851bb060cd981399d6332701a82ebb3e2cd9defca4d674c4f94"
+    },
+    {
+     "page": 14,
+     "file": "sources/wayback/22517/p014.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-26-5rnXf_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215532id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-26-5rnXf_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:32 GMT",
+     "bytes": 2293904,
+     "sha256": "dd5223357d1db6a49a009838d96b3b5e74afd0a5cfbd0cb1aac4dded945100a2"
+    },
+    {
+     "page": 15,
+     "file": "sources/wayback/22517/p015.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-27-6pv8S_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215413id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-31-27-6pv8S_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:13 GMT",
+     "bytes": 1885852,
+     "sha256": "1489fee4b5b7cd78ff9a4d613bdcae91340bf777a05a8b4f054929c63ceedf71"
+    },
+    {
+     "page": 16,
+     "file": "sources/wayback/22517/p016.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-01-vjCTH_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220236id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-01-vjCTH_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:02:36 GMT",
+     "bytes": 2028148,
+     "sha256": "f613b34f2b07d862fde917a17e8fec206e7153c1b2609d0e1c4413b52509f0c0"
+    },
+    {
+     "page": 17,
+     "file": "sources/wayback/22517/p017.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-01-YFnNy_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220804id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-01-YFnNy_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:08:04 GMT",
+     "bytes": 2484676,
+     "sha256": "9315257eae859da005d982ee7fe897126b5f3ee68528799d2d024afbcee034c2"
+    },
+    {
+     "page": 18,
+     "file": "sources/wayback/22517/p018.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-02-3b8HW_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215558id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-02-3b8HW_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:58 GMT",
+     "bytes": 2154948,
+     "sha256": "8e7e3d982e198d26cfabfd3ca360ccbc200a1fba76c1d61d8b838e772ff22474"
+    },
+    {
+     "page": 19,
+     "file": "sources/wayback/22517/p019.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-02-zlqSe_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215949id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-02-zlqSe_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:59:49 GMT",
+     "bytes": 1952386,
+     "sha256": "d5b1abeffbc9c3c644b2cca55a6832d31e81dbc6a02bccef89f618fa305dd72a"
+    },
+    {
+     "page": 20,
+     "file": "sources/wayback/22517/p020.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-03-nqsK6_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215509id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-03-nqsK6_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:09 GMT",
+     "bytes": 2036799,
+     "sha256": "6f167f8ec8df647df8a20230233617405894aaffb77e82aba08861feb327e005"
+    },
+    {
+     "page": 21,
+     "file": "sources/wayback/22517/p021.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-03-vxkj6_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220526id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-03-vxkj6_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:05:26 GMT",
+     "bytes": 1834374,
+     "sha256": "bf3c0c6a8bfb1c5be07ff5f7a7cb9ee5067c64a7bcf1910503b66e476a5ce8b1"
+    },
+    {
+     "page": 22,
+     "file": "sources/wayback/22517/p022.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-04-XiSUM_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215505id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-04-XiSUM_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:05 GMT",
+     "bytes": 2449630,
+     "sha256": "ce266a8224faff694019420577fe5e5bf295d51fa88ebf2acbe3d67f006626a7"
+    },
+    {
+     "page": 23,
+     "file": "sources/wayback/22517/p023.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-04-APLNG_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260424003128id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-04-APLNG_marked.jpg",
+     "capture": "Fri, 24 Apr 2026 00:31:28 GMT",
+     "bytes": 2248765,
+     "sha256": "d2d2603d174bdbd2c079ffa39c54ed7b77000bee77fe25fde6b0fe5ad62ef638"
+    },
+    {
+     "page": 24,
+     "file": "sources/wayback/22517/p024.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-05-hThUW_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215352id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-05-hThUW_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:53:52 GMT",
+     "bytes": 2306038,
+     "sha256": "886a0c731dab8c40e65a98dba1fe6cd8697414299295936ae35c024f38fb8340"
+    },
+    {
+     "page": 25,
+     "file": "sources/wayback/22517/p025.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-05-Mq7WU_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215601id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-05-Mq7WU_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:56:01 GMT",
+     "bytes": 1839654,
+     "sha256": "fe0da559a800bd47bbe8d63e7c4c8eddaa23e1139c84826158514520972b89f7"
+    },
+    {
+     "page": 26,
+     "file": "sources/wayback/22517/p026.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-06-fnSYs_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215438id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-06-fnSYs_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:38 GMT",
+     "bytes": 2056123,
+     "sha256": "8601b530fc4115da263363e87d458b0958522ad2e20c1bc8710c67762edd3d40"
+    },
+    {
+     "page": 27,
+     "file": "sources/wayback/22517/p027.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-06-kXm4e_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215421id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-06-kXm4e_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:21 GMT",
+     "bytes": 2195470,
+     "sha256": "efac01d7fd694594332262a71d5595dcfc003b0acb5cf553d8699b9b7792409d"
+    },
+    {
+     "page": 28,
+     "file": "sources/wayback/22517/p028.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-07-SKUkS_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215356id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-07-SKUkS_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:53:56 GMT",
+     "bytes": 2073303,
+     "sha256": "658a501a48ed0e438d0ee00849d8036f89c37a7c71311f86783e127ca2b532d0"
+    },
+    {
+     "page": 29,
+     "file": "sources/wayback/22517/p029.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-07-a5MC5_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215941id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-07-a5MC5_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:59:41 GMT",
+     "bytes": 2321603,
+     "sha256": "93cb5caf2df1ef04c6feae6a217780b207d35e7c998531b7ec386abe34e81531"
+    },
+    {
+     "page": 30,
+     "file": "sources/wayback/22517/p030.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-08-QaalX_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215932id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-08-QaalX_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:59:32 GMT",
+     "bytes": 2191765,
+     "sha256": "3a5588340d322e2e1369f73dc69b468457ec2122f554c47d8a30a6c8641e12cf"
+    },
+    {
+     "page": 31,
+     "file": "sources/wayback/22517/p031.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-37-wWL9a_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423221714id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-37-wWL9a_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:17:14 GMT",
+     "bytes": 2304598,
+     "sha256": "63fe3dc06ee322749d2d4d5b19f744a55b336784d955fb5938762fd891fe13a9"
+    },
+    {
+     "page": 32,
+     "file": "sources/wayback/22517/p032.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-38-TseDQ_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215527id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-38-TseDQ_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:27 GMT",
+     "bytes": 2444219,
+     "sha256": "f1d15f6c84e7c13243c678cb772992457be9343b4db873c1448d12ab9bd442a3"
+    },
+    {
+     "page": 33,
+     "file": "sources/wayback/22517/p033.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-39-bWzsg_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220442id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-39-bWzsg_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:04:42 GMT",
+     "bytes": 2156898,
+     "sha256": "937026971a7795d2d87dbd3da42d73ed9289e047a49078165b637624f7a27e54"
+    },
+    {
+     "page": 34,
+     "file": "sources/wayback/22517/p034.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-39-T9Dyj_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215803id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-39-T9Dyj_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:58:03 GMT",
+     "bytes": 1653502,
+     "sha256": "06f96c19807f76304b451fa966e5412faaf2ab8f20dfcfd62808cc68814d1678"
+    },
+    {
+     "page": 35,
+     "file": "sources/wayback/22517/p035.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-40-y3yP9_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215356id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-40-y3yP9_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:53:56 GMT",
+     "bytes": 1885287,
+     "sha256": "e51ce10372d01d3c571aa76a185e7c2561afe479a1eca3544cc7612bd96f4772"
+    },
+    {
+     "page": 36,
+     "file": "sources/wayback/22517/p036.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-40-Pu6Xj_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215424id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-40-Pu6Xj_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:24 GMT",
+     "bytes": 2647705,
+     "sha256": "ea02183147d553bda8d457d31ff72e6b9bf61c84552efe30a98555526bd8dfb6"
+    },
+    {
+     "page": 37,
+     "file": "sources/wayback/22517/p037.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-41-FA89e_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215645id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-41-FA89e_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:56:45 GMT",
+     "bytes": 2188305,
+     "sha256": "26f1011a8ee3cf6dd98804df9001c4f2e991be34f04b10f76d607ffb20be12f9"
+    },
+    {
+     "page": 38,
+     "file": "sources/wayback/22517/p038.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-41-JHtRf_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215622id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-41-JHtRf_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:56:22 GMT",
+     "bytes": 1597132,
+     "sha256": "6d980ebfd176d30fd0b45410b9b08199a1fe63d22cbb89a4ea5214a553a0dc4a"
+    },
+    {
+     "page": 39,
+     "file": "sources/wayback/22517/p039.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-41-Mnezi_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215544id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-41-Mnezi_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:44 GMT",
+     "bytes": 2310298,
+     "sha256": "287e6530316923ff2da8f4687d28a6cbf9e3d4c8bfd0e5d1c020a67c1e6eb8ca"
+    },
+    {
+     "page": 40,
+     "file": "sources/wayback/22517/p040.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-42-glauX_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220411id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-42-glauX_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:04:11 GMT",
+     "bytes": 2112540,
+     "sha256": "0975deea16ff49512d4b9797ac49fa5a9592fcf693f453e9cf270e407a87cb67"
+    },
+    {
+     "page": 41,
+     "file": "sources/wayback/22517/p041.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-43-Kf6iv_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423221843id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-43-Kf6iv_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:18:43 GMT",
+     "bytes": 2405516,
+     "sha256": "2377737f053b388d71fa860320fdfc645d041e4870d7a1b736c7577f84b25ab9"
+    },
+    {
+     "page": 42,
+     "file": "sources/wayback/22517/p042.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-43-u2vGE_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260424214210id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-43-u2vGE_marked.jpg",
+     "capture": "Fri, 24 Apr 2026 21:42:10 GMT",
+     "bytes": 1672853,
+     "sha256": "40ee00c92b28ca01bd63f2c53f4434489d8bbc03d9ab817bdd3865e81c535579"
+    },
+    {
+     "page": 43,
+     "file": "sources/wayback/22517/p043.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-44-a7BnN_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423221443id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-44-a7BnN_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:14:43 GMT",
+     "bytes": 1884365,
+     "sha256": "ced126f304841a5d8e7d6d1eddd9e2bbb2acdf8b8dbabdefc1151eaefdee6923"
+    },
+    {
+     "page": 44,
+     "file": "sources/wayback/22517/p044.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-44-4KQK6_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260425195403id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-44-4KQK6_marked.jpg",
+     "capture": "Sat, 25 Apr 2026 19:54:03 GMT",
+     "bytes": 2304455,
+     "sha256": "ceb3ea063d04b0328e7284d97e1518ddf5e4ae451055fa19b5005f6cfd0d25d3"
+    },
+    {
+     "page": 45,
+     "file": "sources/wayback/22517/p045.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-44-ihMff_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215616id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-32-44-ihMff_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:56:16 GMT",
+     "bytes": 2253648,
+     "sha256": "58520b83a5e575bd8a9bb39938a844799aea7515e011657afccf428032fe12bb"
+    },
+    {
+     "page": 46,
+     "file": "sources/wayback/22517/p046.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-05-5AyXv_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215418id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-05-5AyXv_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:18 GMT",
+     "bytes": 1769519,
+     "sha256": "fa4e9f3ac992c150bf0a4a024abc0377a82c35466834bcf68212f96f618af7be"
+    },
+    {
+     "page": 47,
+     "file": "sources/wayback/22517/p047.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-06-4cxeL_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220029id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-06-4cxeL_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:00:29 GMT",
+     "bytes": 2194558,
+     "sha256": "20e5611f6b77a06272554d46b6958f8c0caea5df00392831480982bd648170a4"
+    },
+    {
+     "page": 48,
+     "file": "sources/wayback/22517/p048.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-06-Znzc2_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215503id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-06-Znzc2_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:03 GMT",
+     "bytes": 2076989,
+     "sha256": "f111cb04af5de132890d6194d100c21a22d23704302a5da768e1d485463df251"
+    },
+    {
+     "page": 49,
+     "file": "sources/wayback/22517/p049.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-07-tQMsw_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215739id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-07-tQMsw_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:57:39 GMT",
+     "bytes": 2036149,
+     "sha256": "53a9bbbb7a7de03dea8d37067765ae00a2c45ce3b6545d43b1810b407dafa375"
+    },
+    {
+     "page": 50,
+     "file": "sources/wayback/22517/p050.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-07-PDnhT_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215551id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-07-PDnhT_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:51 GMT",
+     "bytes": 1768496,
+     "sha256": "7448f92ddc7c4fd543cf7a9bd77136e0a0bdeebfeaa18c882555260c9ae6d691"
+    },
+    {
+     "page": 51,
+     "file": "sources/wayback/22517/p051.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-08-bnlxd_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260425073015id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-08-bnlxd_marked.jpg",
+     "capture": "Sat, 25 Apr 2026 07:30:15 GMT",
+     "bytes": 2165497,
+     "sha256": "5d82321440afb6e31ebb449ee3c8db368d05e14b80665f3027c7e9b4ce797e51"
+    },
+    {
+     "page": 52,
+     "file": "sources/wayback/22517/p052.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-08-jvu4s_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215426id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-08-jvu4s_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:26 GMT",
+     "bytes": 1943905,
+     "sha256": "cf5479f304d92d31ee786e44d24444140b38ba156d443f5fd421d1805fb664d1"
+    },
+    {
+     "page": 53,
+     "file": "sources/wayback/22517/p053.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-08-EQzAV_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215857id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-08-EQzAV_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:58:57 GMT",
+     "bytes": 1947064,
+     "sha256": "1298d95f77b9bbe153c8fe70ce0d3494a9cc1c8759ffdcae5b9de43df00b1c8f"
+    },
+    {
+     "page": 54,
+     "file": "sources/wayback/22517/p054.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-09-YznWk_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220322id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-09-YznWk_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:03:22 GMT",
+     "bytes": 2441518,
+     "sha256": "020cc65494981bbdbebd42026b8bc4b0cf05267126db79d4341a030354221d86"
+    },
+    {
+     "page": 55,
+     "file": "sources/wayback/22517/p055.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-09-klvtW_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215607id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-09-klvtW_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:56:07 GMT",
+     "bytes": 2081137,
+     "sha256": "c69cf9066e189d45c1794e300ff628a5bd51c66c18f4b8fa4ef61f18b4ba1548"
+    },
+    {
+     "page": 56,
+     "file": "sources/wayback/22517/p056.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-10-tAi1U_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215504id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-10-tAi1U_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:04 GMT",
+     "bytes": 1943478,
+     "sha256": "97ad49260525ddaab6ca6550e3509546bab37ddcdc46a5a20e9daed3830ca0b2"
+    },
+    {
+     "page": 57,
+     "file": "sources/wayback/22517/p057.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-10-s8APM_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215741id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-10-s8APM_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:57:41 GMT",
+     "bytes": 1949504,
+     "sha256": "2c9503d3b465851da43120d039290444c9c2ff8fa4e6d03bc48ed5f3dcb281ef"
+    },
+    {
+     "page": 58,
+     "file": "sources/wayback/22517/p058.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-11-n6tFW_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215433id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-11-n6tFW_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:33 GMT",
+     "bytes": 2411242,
+     "sha256": "64004c94b67d71017bcdfc786e95709f0f20ba1665bb249ff08face053bac23a"
+    },
+    {
+     "page": 59,
+     "file": "sources/wayback/22517/p059.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-11-nNJVq_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220010id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-11-nNJVq_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:00:10 GMT",
+     "bytes": 1996698,
+     "sha256": "d3059abd531c7d6251d34b9208afc926ee27a51d98bbf9513f632c86c6daa6cc"
+    },
+    {
+     "page": 60,
+     "file": "sources/wayback/22517/p060.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-12-sGrxC_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260424024844id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-33-12-sGrxC_marked.jpg",
+     "capture": "Fri, 24 Apr 2026 02:48:44 GMT",
+     "bytes": 1871730,
+     "sha256": "0a01f403ef83503a3a733210b1a86606403a7874d17c73d217540662e0a34a48"
+    },
+    {
+     "page": 61,
+     "file": "sources/wayback/22517/p061.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-05-K4zYP_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215502id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-05-K4zYP_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:02 GMT",
+     "bytes": 2145295,
+     "sha256": "6442d5170a9a6fd3ba02dd9a3a0c456664694b04cae6f4ef78bb1a358dec64fc"
+    },
+    {
+     "page": 62,
+     "file": "sources/wayback/22517/p062.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-05-B2yUl_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215401id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-05-B2yUl_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:01 GMT",
+     "bytes": 2083891,
+     "sha256": "1e79b36d28dd1aed82f3b98ce91460b209032c61b11afb16ce332c73ced098d5"
+    },
+    {
+     "page": 63,
+     "file": "sources/wayback/22517/p063.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-06-5vvFL_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215411id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-06-5vvFL_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:11 GMT",
+     "bytes": 2192204,
+     "sha256": "ce8dff466756d4c2fcbb8acbdad7b9d787cc966f60be1c39f361153e6f6785d2"
+    },
+    {
+     "page": 64,
+     "file": "sources/wayback/22517/p064.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-06-auqV6_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215745id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-06-auqV6_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:57:45 GMT",
+     "bytes": 1990681,
+     "sha256": "64d2a75267b333280a1fa46df6869e60f6c48e46f72af48d69c3e01e57f9488e"
+    },
+    {
+     "page": 65,
+     "file": "sources/wayback/22517/p065.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-07-1SRUG_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215417id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-07-1SRUG_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:17 GMT",
+     "bytes": 2170004,
+     "sha256": "f3ebf8f05e300e525648ef1562556eced37051a7164dfa95d1fce801dbf5c07b"
+    },
+    {
+     "page": 66,
+     "file": "sources/wayback/22517/p066.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-07-2qmES_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215859id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-07-2qmES_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:58:59 GMT",
+     "bytes": 2030294,
+     "sha256": "19d6c22215a1d13e0abd1ee868ee77f43543105506bb8104e5486c870bf3d60c"
+    },
+    {
+     "page": 67,
+     "file": "sources/wayback/22517/p067.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-08-5MNZk_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220508id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-08-5MNZk_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:05:08 GMT",
+     "bytes": 1638892,
+     "sha256": "b536375307e85ac59b70cc30f04c2ffd9809a0bbd8ba26766077adeb1056b172"
+    },
+    {
+     "page": 68,
+     "file": "sources/wayback/22517/p068.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-08-bqtB7_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215858id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-08-bqtB7_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:58:58 GMT",
+     "bytes": 1931202,
+     "sha256": "95637ef149c0e339e9ba4814e7f48c26ad728dc8c5049c8a9fba115211868fb7"
+    },
+    {
+     "page": 69,
+     "file": "sources/wayback/22517/p069.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-09-p5LbJ_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220044id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-09-p5LbJ_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:00:44 GMT",
+     "bytes": 1820758,
+     "sha256": "0f6b0dc0d7372b69b121573e22233a56eed7c50a5105fa6fbf7e4f23a1c51900"
+    },
+    {
+     "page": 70,
+     "file": "sources/wayback/22517/p070.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-09-DANKd_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215803id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-09-DANKd_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:58:03 GMT",
+     "bytes": 1931397,
+     "sha256": "ca8a472b44933093a29cc78b773b74c973e4eec627b6736a167171e5bfad163e"
+    },
+    {
+     "page": 71,
+     "file": "sources/wayback/22517/p071.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-10-Z7yXr_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215351id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-10-Z7yXr_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:53:51 GMT",
+     "bytes": 2025263,
+     "sha256": "db4476f0cfe0c497c33cec597a520e6b292f82d56c7ea62476d3a0de75a7a628"
+    },
+    {
+     "page": 72,
+     "file": "sources/wayback/22517/p072.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-10-nLWjF_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220805id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-10-nLWjF_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:08:05 GMT",
+     "bytes": 3291190,
+     "sha256": "f5aa08c1811d6ea604ef3484f1644de127b3f88d12c15f8d4d1a6db8d225bd7c"
+    },
+    {
+     "page": 73,
+     "file": "sources/wayback/22517/p073.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-11-jcy7F_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215435id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-11-jcy7F_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:35 GMT",
+     "bytes": 2288135,
+     "sha256": "8aa141efb060c8b9d9a456660a0d81cb0e4bb0686ba8bc99b654bf4b09585b20"
+    },
+    {
+     "page": 74,
+     "file": "sources/wayback/22517/p074.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-11-cDYWk_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215354id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-11-cDYWk_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:53:54 GMT",
+     "bytes": 2182499,
+     "sha256": "8337ff34a797a345965533d419d954febe7256d5197c6c9513c5a8497e8485ef"
+    },
+    {
+     "page": 75,
+     "file": "sources/wayback/22517/p075.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-12-gfBRC_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220212id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-12-gfBRC_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:02:12 GMT",
+     "bytes": 1789775,
+     "sha256": "0be0865a8a87310fabaf9bf4502dc9d42ad74d437f22e8d8887de03b4fcf51e4"
+    },
+    {
+     "page": 76,
+     "file": "sources/wayback/22517/p076.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-32-cKWEI_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215356id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-32-cKWEI_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:53:56 GMT",
+     "bytes": 2404052,
+     "sha256": "ffc8262ce316018e3d0bf4274950000e37765033a37746962631a1ddf90f384c"
+    },
+    {
+     "page": 77,
+     "file": "sources/wayback/22517/p077.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-32-f7VFV_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215547id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-32-f7VFV_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:47 GMT",
+     "bytes": 2370614,
+     "sha256": "3a86a7aa362a7cd694cc459f6c5f352dcea3be0eda5f487af52ebc192aa9211e"
+    },
+    {
+     "page": 78,
+     "file": "sources/wayback/22517/p078.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-33-6EuR1_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215429id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-33-6EuR1_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:29 GMT",
+     "bytes": 1955809,
+     "sha256": "133d767b63c2f974d45022f2660475ac530896b1865bd46f0db2e53e7c204d6d"
+    },
+    {
+     "page": 79,
+     "file": "sources/wayback/22517/p079.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-33-B6fue_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215738id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-33-B6fue_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:57:38 GMT",
+     "bytes": 1980986,
+     "sha256": "883dce6578c8b42b6502eaad19e86ab2be24e785b1b79bbf4e06c074aa90794f"
+    },
+    {
+     "page": 80,
+     "file": "sources/wayback/22517/p080.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-34-sxUYj_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215503id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-34-sxUYj_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:03 GMT",
+     "bytes": 2240719,
+     "sha256": "d1c5a40f22bf60f8354328506ec2d438384f059be7042fa35a6a05aeebd1a818"
+    },
+    {
+     "page": 81,
+     "file": "sources/wayback/22517/p081.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-34-S3KPn_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260426065518id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-34-S3KPn_marked.jpg",
+     "capture": "Sun, 26 Apr 2026 06:55:18 GMT",
+     "bytes": 1760415,
+     "sha256": "6350d532018bb2b94ffbc9742562bcd30066cee911205f2580b8dab39fdd6ad1"
+    },
+    {
+     "page": 82,
+     "file": "sources/wayback/22517/p082.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-34-PPHEy_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220239id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-34-PPHEy_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:02:39 GMT",
+     "bytes": 2020927,
+     "sha256": "4647930319d97a487d106f57042907da3cfe3f0a8f78c528c7b43b2ed3dd80d2"
+    },
+    {
+     "page": 83,
+     "file": "sources/wayback/22517/p083.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-35-ZG24j_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215351id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-35-ZG24j_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:53:51 GMT",
+     "bytes": 2094074,
+     "sha256": "683c57b821188d2374407cdb23251c56e95d6e60b73fe5b8a29e920029f3e664"
+    },
+    {
+     "page": 84,
+     "file": "sources/wayback/22517/p084.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-35-7UWdK_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220156id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-35-7UWdK_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:01:56 GMT",
+     "bytes": 2387081,
+     "sha256": "de31db1b68bf5760044f9c5685b9ec84b63611268074efc2c404ce8965674ff8"
+    },
+    {
+     "page": 85,
+     "file": "sources/wayback/22517/p085.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-36-UtGMZ_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215457id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-36-UtGMZ_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:57 GMT",
+     "bytes": 2334175,
+     "sha256": "42cc288044f78e5a016df50a2b7a5f9c679a0fc634c47bcbce6b919aef44ee4d"
+    },
+    {
+     "page": 86,
+     "file": "sources/wayback/22517/p086.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-37-Ugbcb_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220023id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-37-Ugbcb_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:00:23 GMT",
+     "bytes": 2149288,
+     "sha256": "464e688aea5b03eb29755f3ff0230422b344e3065ebe592ca57d901ee4a04c5c"
+    },
+    {
+     "page": 87,
+     "file": "sources/wayback/22517/p087.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-37-aHm6D_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260424011238id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-37-aHm6D_marked.jpg",
+     "capture": "Fri, 24 Apr 2026 01:12:38 GMT",
+     "bytes": 1868084,
+     "sha256": "79d09971c75023981a35c3aa6aaa6a037dc0aa5300762779cf6441cfb364d145"
+    },
+    {
+     "page": 88,
+     "file": "sources/wayback/22517/p088.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-37-pgMjF_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215531id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-37-pgMjF_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:31 GMT",
+     "bytes": 2417407,
+     "sha256": "bbbe3fb8f10dde6bad886282f1f3f9e73170ace4015ba66dee6edc305f935c75"
+    },
+    {
+     "page": 89,
+     "file": "sources/wayback/22517/p089.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-38-EcXLg_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423221109id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-38-EcXLg_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:11:09 GMT",
+     "bytes": 2126281,
+     "sha256": "f7136bbb7c6b6087df5f2e8c1c4bdeecc25297b23b4a9b57a71accaa3a29e9ab"
+    },
+    {
+     "page": 90,
+     "file": "sources/wayback/22517/p090.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-38-QRQMn_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215424id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-36-38-QRQMn_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:24 GMT",
+     "bytes": 2160563,
+     "sha256": "d3e4c7bd3fac4939bcb9532e034034e0457968835c43a83d86d87df0df496f7e"
+    },
+    {
+     "page": 91,
+     "file": "sources/wayback/22517/p091.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-04-AGrdf_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215425id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-04-AGrdf_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:25 GMT",
+     "bytes": 2199345,
+     "sha256": "b2d7587a0df76093df30c79ee20ca3deeed12cda4c53ac72f25115159faa65ce"
+    },
+    {
+     "page": 92,
+     "file": "sources/wayback/22517/p092.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-05-Vfkpr_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215420id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-05-Vfkpr_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:20 GMT",
+     "bytes": 1826534,
+     "sha256": "87870e3d381230dc12ac8f23a3442060f0b8e7b5895c90ba9f3ffd21ff40dbab"
+    },
+    {
+     "page": 93,
+     "file": "sources/wayback/22517/p093.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-05-MHzpC_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220651id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-05-MHzpC_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:06:51 GMT",
+     "bytes": 2068154,
+     "sha256": "b31d78339f8a6112b0bc0f07aed51dca7028d938b7b36d0f046eb901c8a064af"
+    },
+    {
+     "page": 94,
+     "file": "sources/wayback/22517/p094.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-06-jvBhr_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220124id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-06-jvBhr_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:01:24 GMT",
+     "bytes": 2134181,
+     "sha256": "8bd9c2c19ec9ff00594936135811d601f1136233e3452b66b0652d31b987e34e"
+    },
+    {
+     "page": 95,
+     "file": "sources/wayback/22517/p095.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-06-MnNEY_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215944id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-06-MnNEY_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:59:44 GMT",
+     "bytes": 2009134,
+     "sha256": "7a3537232f1c03461e975b54113aafc5828531dc8d307c178a60a92502f19fa1"
+    },
+    {
+     "page": 96,
+     "file": "sources/wayback/22517/p096.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-07-TFgyG_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423221156id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-07-TFgyG_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:11:56 GMT",
+     "bytes": 2400809,
+     "sha256": "53dd9d247bf5bad7ae8d2e198fb79180faf30f80652daed2f34299c1baa0843f"
+    },
+    {
+     "page": 97,
+     "file": "sources/wayback/22517/p097.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-07-F2JyV_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215532id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-07-F2JyV_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:32 GMT",
+     "bytes": 2185857,
+     "sha256": "a9217fc31fdb61dcb7dc24ca339e3f187aeea9cab8c8ceb2f38667651ee1246d"
+    },
+    {
+     "page": 98,
+     "file": "sources/wayback/22517/p098.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-08-R2XDn_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215708id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-08-R2XDn_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:57:08 GMT",
+     "bytes": 1868400,
+     "sha256": "fdfc996f1cee83cea6c89f8c4aed5a34314ad51ce56ccd29f227b0eef1f1c3b6"
+    },
+    {
+     "page": 99,
+     "file": "sources/wayback/22517/p099.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-08-YMUfb_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215852id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-08-YMUfb_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:58:52 GMT",
+     "bytes": 1580076,
+     "sha256": "c9fe2c033ce82888330ec32a52e4a5bb59e8711f79c4b2d0b378e278e40480ba"
+    },
+    {
+     "page": 100,
+     "file": "sources/wayback/22517/p100.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-09-pWCIl_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220559id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-09-pWCIl_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:05:59 GMT",
+     "bytes": 2448765,
+     "sha256": "ceeb6c30ddfd5996df7697bf98eb700241aab818eac038f1a319612fdc2d6d71"
+    },
+    {
+     "page": 101,
+     "file": "sources/wayback/22517/p101.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-09-n4GPv_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215542id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-09-n4GPv_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:42 GMT",
+     "bytes": 1800102,
+     "sha256": "fb4b985aebfb2c7730c18420b25f3359865805b37cf0336a41ac3322bda9a108"
+    },
+    {
+     "page": 102,
+     "file": "sources/wayback/22517/p102.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-10-fGrQ3_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215712id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-10-fGrQ3_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:57:12 GMT",
+     "bytes": 1354405,
+     "sha256": "de8815e19b732c00b2ff7fb5c088dbbf2d1df6aab8004734eb0cc74ec59a6a0f"
+    },
+    {
+     "page": 103,
+     "file": "sources/wayback/22517/p103.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-10-fArAn_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215422id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-10-fArAn_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:22 GMT",
+     "bytes": 2111951,
+     "sha256": "435b1311d5f67227d021eb7b53629e8dee5e816deb1babd36f1a7943c5d2f91a"
+    },
+    {
+     "page": 104,
+     "file": "sources/wayback/22517/p104.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-11-eYbex_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215432id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-11-eYbex_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:32 GMT",
+     "bytes": 2179199,
+     "sha256": "3eac1397f090cdfb778a04ad9df4b1d99a4abdecb5840f111ea515266b73b6f8"
+    },
+    {
+     "page": 105,
+     "file": "sources/wayback/22517/p105.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-11-QGcnE_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215851id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-11-QGcnE_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:58:51 GMT",
+     "bytes": 1746237,
+     "sha256": "90835e4d055a14d2b66d27d6e509aaadae3400915a6db6621c0df5575d0ab567"
+    },
+    {
+     "page": 106,
+     "file": "sources/wayback/22517/p106.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-38-RyVIq_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215420id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-38-RyVIq_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:20 GMT",
+     "bytes": 1745917,
+     "sha256": "b71a2d8f9bbee91a407632500bf483f64246bbfef7bcbb2597acb28a974252fd"
+    },
+    {
+     "page": 107,
+     "file": "sources/wayback/22517/p107.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-38-yRP8i_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215548id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-38-yRP8i_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:48 GMT",
+     "bytes": 1603565,
+     "sha256": "1d17144b8229f98a67d5af01f7765198fded88578e9424b5f0701dff85868a7e"
+    },
+    {
+     "page": 108,
+     "file": "sources/wayback/22517/p108.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-39-QhIKS_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215430id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-39-QhIKS_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:30 GMT",
+     "bytes": 1756892,
+     "sha256": "dec25d0fc5f2c245f3884f2795e865afc5613ef655538838f4915e78cfc73ce7"
+    },
+    {
+     "page": 109,
+     "file": "sources/wayback/22517/p109.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-39-qt9bq_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215438id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-39-qt9bq_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:38 GMT",
+     "bytes": 2200773,
+     "sha256": "7a0db2b66a687480607658cebbeae0871f2016e2a8744acb9419d1fe6249148d"
+    },
+    {
+     "page": 110,
+     "file": "sources/wayback/22517/p110.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-40-HLA2j_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215440id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-40-HLA2j_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:40 GMT",
+     "bytes": 1749734,
+     "sha256": "59e54b54698fdc468dbf66a17f8e4717e518fb653f35461cd2247f8f040d620f"
+    },
+    {
+     "page": 111,
+     "file": "sources/wayback/22517/p111.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-40-L3q7b_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215351id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-40-L3q7b_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:53:51 GMT",
+     "bytes": 1964391,
+     "sha256": "7c816cf036882a013b2f7030912bf0249a89cd079243afec3e4e8d3f2cb9b84e"
+    },
+    {
+     "page": 112,
+     "file": "sources/wayback/22517/p112.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-40-ZWkgn_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215951id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-40-ZWkgn_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:59:51 GMT",
+     "bytes": 2015237,
+     "sha256": "fa2670985ef87043916e8f59a3f3bd10ebab2652a28805e4a507ff37bceabe1e"
+    },
+    {
+     "page": 113,
+     "file": "sources/wayback/22517/p113.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-41-hFvXw_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215624id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-41-hFvXw_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:56:24 GMT",
+     "bytes": 1778354,
+     "sha256": "9f9507d061f15750d7290ab4dc085102a44f4b0747a8f13a405adf860836ac30"
+    },
+    {
+     "page": 114,
+     "file": "sources/wayback/22517/p114.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-41-dLrig_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260424050843id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-41-dLrig_marked.jpg",
+     "capture": "Fri, 24 Apr 2026 05:08:43 GMT",
+     "bytes": 1606475,
+     "sha256": "036fc52d4a479a3ecd04e66098c4b35a3f4a96f2edd0557c634ed45aa8aca610"
+    },
+    {
+     "page": 115,
+     "file": "sources/wayback/22517/p115.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-42-INGCt_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215500id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-42-INGCt_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:00 GMT",
+     "bytes": 1544077,
+     "sha256": "eec4581fcec3d38bb102e59058dff59b64647d6f3ab47e914c84dc29f26ec8ff"
+    },
+    {
+     "page": 116,
+     "file": "sources/wayback/22517/p116.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-42-Jj4JB_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215450id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-42-Jj4JB_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:50 GMT",
+     "bytes": 2089123,
+     "sha256": "e04615150a47f1939a53f90c9e44d2c3dca54ef3222dd87009eed9e86afbf8e5"
+    },
+    {
+     "page": 117,
+     "file": "sources/wayback/22517/p117.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-43-DREhm_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215616id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-43-DREhm_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:56:16 GMT",
+     "bytes": 1835033,
+     "sha256": "f632ea2df8bb643687a56ad9760565108cc1ca3d0ff540c9ff464a8de29de88d"
+    },
+    {
+     "page": 118,
+     "file": "sources/wayback/22517/p118.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-43-Q5Kjp_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215448id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-43-Q5Kjp_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:48 GMT",
+     "bytes": 1845392,
+     "sha256": "639986d4e17e3cee42247f772ff9ee80866ecdadcee6b176adcf419ff0518135"
+    },
+    {
+     "page": 119,
+     "file": "sources/wayback/22517/p119.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-44-hyXwF_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215539id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-44-hyXwF_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:39 GMT",
+     "bytes": 1613226,
+     "sha256": "5cf5826bb6cf6011a818d4e9969c237810736700149bd244ea95619ee995a2fa"
+    },
+    {
+     "page": 120,
+     "file": "sources/wayback/22517/p120.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-44-TgXP9_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215501id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-37-44-TgXP9_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:01 GMT",
+     "bytes": 1773950,
+     "sha256": "65906238f1bf7e6e06bbf1a0ca720dfedced610cf050ed183343d37d5081981d"
+    },
+    {
+     "page": 121,
+     "file": "sources/wayback/22517/p121.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-21-VT37p_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423221000id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-21-VT37p_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:10:00 GMT",
+     "bytes": 2051563,
+     "sha256": "6025dabccb43abf1387644dab01e16689a5bec806a97ae2b5bc22307d20008a9"
+    },
+    {
+     "page": 122,
+     "file": "sources/wayback/22517/p122.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-22-CHgWJ_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215817id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-22-CHgWJ_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:58:17 GMT",
+     "bytes": 2196959,
+     "sha256": "406550d10467112208e6708ea6557161ddf1bf8b10e23da2330f219d7b5a658d"
+    },
+    {
+     "page": 123,
+     "file": "sources/wayback/22517/p123.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-22-U8Bmy_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423221625id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-22-U8Bmy_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:16:25 GMT",
+     "bytes": 1338132,
+     "sha256": "a0de70427c9738651556bf8456e3301e5e686264d64e92c818f2cce42282bc1e"
+    },
+    {
+     "page": 124,
+     "file": "sources/wayback/22517/p124.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-22-jd4gI_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215608id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-22-jd4gI_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:56:08 GMT",
+     "bytes": 2028045,
+     "sha256": "e7f970e764c563f1169e10b607efb291115cdbd8fddbb701c184713d395cf99b"
+    },
+    {
+     "page": 125,
+     "file": "sources/wayback/22517/p125.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-23-3KDkK_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215427id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-23-3KDkK_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:27 GMT",
+     "bytes": 1772183,
+     "sha256": "782bfed3537b6980a63b8f128159478890ba1174aab8cd67997c58f297a98560"
+    },
+    {
+     "page": 126,
+     "file": "sources/wayback/22517/p126.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-23-Bl6gB_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215431id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-23-Bl6gB_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:31 GMT",
+     "bytes": 2386060,
+     "sha256": "eb1eafafb86af18506b2088773d6ca60b52f613a07c8c7b73f928dbe84576d6b"
+    },
+    {
+     "page": 127,
+     "file": "sources/wayback/22517/p127.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-24-eeWD1_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215436id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-24-eeWD1_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:36 GMT",
+     "bytes": 2061802,
+     "sha256": "4123e5f3af969d384bc155ed0ec0679470d4dfbf09ab19dc159029ca3eb70f65"
+    },
+    {
+     "page": 128,
+     "file": "sources/wayback/22517/p128.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-24-eP8Tx_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220311id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-24-eP8Tx_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:03:11 GMT",
+     "bytes": 1822116,
+     "sha256": "a2b243278c24d127abc7c23c1a797410ef4b5b90b9fdc96c83a7ae58364c02fd"
+    },
+    {
+     "page": 129,
+     "file": "sources/wayback/22517/p129.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-25-RaJh8_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215403id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-25-RaJh8_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:03 GMT",
+     "bytes": 1860132,
+     "sha256": "3be12ce121668d798dcf79b1f2fd391ecb2a092f29705e3c3d203546ed98e012"
+    },
+    {
+     "page": 130,
+     "file": "sources/wayback/22517/p130.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-25-TpknF_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260424093008id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-25-TpknF_marked.jpg",
+     "capture": "Fri, 24 Apr 2026 09:30:08 GMT",
+     "bytes": 1561937,
+     "sha256": "31690f8012e8524efadf57f8fca5cf41ac8f26fb1baf1d65c410ce6c4f70d0b6"
+    },
+    {
+     "page": 131,
+     "file": "sources/wayback/22517/p131.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-26-i2GmT_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220126id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-26-i2GmT_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:01:26 GMT",
+     "bytes": 1819403,
+     "sha256": "cc3db167267c1b7879bf7fe6c7a0535d5299129b89cd9da897960986d73317e0"
+    },
+    {
+     "page": 132,
+     "file": "sources/wayback/22517/p132.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-26-uWBIa_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215445id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-26-uWBIa_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:45 GMT",
+     "bytes": 2260707,
+     "sha256": "1ada740a89c1b887fa149e7c4c54d188016ddf85489c265eefcff2a7bfeb137a"
+    },
+    {
+     "page": 133,
+     "file": "sources/wayback/22517/p133.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-27-dTucS_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260425115050id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-27-dTucS_marked.jpg",
+     "capture": "Sat, 25 Apr 2026 11:50:50 GMT",
+     "bytes": 1761249,
+     "sha256": "f5ecdce1ae03bf60a318aaa7c208bcc033e1256674b2049698257f6c32c8ee43"
+    },
+    {
+     "page": 134,
+     "file": "sources/wayback/22517/p134.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-27-4p6bT_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215536id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-27-4p6bT_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:36 GMT",
+     "bytes": 1884065,
+     "sha256": "b5aaca07fbfe5d7485dba9aca1918845d78fb4d85151c0e86cf8bce83a616fb4"
+    },
+    {
+     "page": 135,
+     "file": "sources/wayback/22517/p135.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-28-QVJxV_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215827id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-28-QVJxV_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:58:27 GMT",
+     "bytes": 1850097,
+     "sha256": "254f4bdb34996fba10fc8fe9602aed5153ad1cada3951015b19a1792724bc5b8"
+    },
+    {
+     "page": 136,
+     "file": "sources/wayback/22517/p136.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-49-UcWQX_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260424041312id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-49-UcWQX_marked.jpg",
+     "capture": "Fri, 24 Apr 2026 04:13:12 GMT",
+     "bytes": 2159469,
+     "sha256": "80b80e5f0bf7a09c0ba68b35a4bd3b9e4d6fd9d7f7ccae5d2e92dd0475beee11"
+    },
+    {
+     "page": 137,
+     "file": "sources/wayback/22517/p137.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-50-jBln2_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215443id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-50-jBln2_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:43 GMT",
+     "bytes": 1807969,
+     "sha256": "d561d5be0040517fc2dd47ae6ef8771c29c0e897d2427585ecda6e2523a7f4d2"
+    },
+    {
+     "page": 138,
+     "file": "sources/wayback/22517/p138.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-50-1VFs9_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215528id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-50-1VFs9_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:28 GMT",
+     "bytes": 2181719,
+     "sha256": "50c3a88d2c851d2156fbb99d67db7c4d7b3d5e4c8bbcdbbce1d5dcf01f9c9093"
+    },
+    {
+     "page": 139,
+     "file": "sources/wayback/22517/p139.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-50-U3KbM_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215445id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-50-U3KbM_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:45 GMT",
+     "bytes": 2019570,
+     "sha256": "d00dd3e49cbeb768bfc4ecf2e383b70887595bbd91cd981fc468babe02edc6be"
+    },
+    {
+     "page": 140,
+     "file": "sources/wayback/22517/p140.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-51-94lNM_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215945id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-51-94lNM_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:59:45 GMT",
+     "bytes": 1861706,
+     "sha256": "62b63f8fe6521c76b72e548d0c46bc6072c4d0f4be2d1b0d94c78d24453d46ca"
+    },
+    {
+     "page": 141,
+     "file": "sources/wayback/22517/p141.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-51-gjCSQ_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260424185159id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-51-gjCSQ_marked.jpg",
+     "capture": "Fri, 24 Apr 2026 18:51:59 GMT",
+     "bytes": 2159578,
+     "sha256": "c3f9970151522ce07aa55dc8420d9913a016688ef4107f872b5b25053356f056"
+    },
+    {
+     "page": 142,
+     "file": "sources/wayback/22517/p142.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-52-WuQWv_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423221233id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-52-WuQWv_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:12:33 GMT",
+     "bytes": 1823144,
+     "sha256": "84794c258fe92972604ed7ca18b2c33813fe78c1260ee22050227d108eb8f9ae"
+    },
+    {
+     "page": 143,
+     "file": "sources/wayback/22517/p143.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-52-F1YKL_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215432id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-52-F1YKL_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:32 GMT",
+     "bytes": 2478122,
+     "sha256": "423ca0931c0ebf90a98ed140f4bfe352e4fe9ef4bb14d3a13e706fa496bee89d"
+    },
+    {
+     "page": 144,
+     "file": "sources/wayback/22517/p144.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-53-hGGKP_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260425020624id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-53-hGGKP_marked.jpg",
+     "capture": "Sat, 25 Apr 2026 02:06:24 GMT",
+     "bytes": 2397970,
+     "sha256": "e52869bc3728788a002e6b566c2bfa0a9904ee8e61b72695899905df91beafd4"
+    },
+    {
+     "page": 145,
+     "file": "sources/wayback/22517/p145.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-53-Uudep_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215448id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-53-Uudep_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:48 GMT",
+     "bytes": 1799032,
+     "sha256": "4f387cbf51dd915ac776ed6853f7d8c020cd983db64fe10db4e87c31aeea3d3d"
+    },
+    {
+     "page": 146,
+     "file": "sources/wayback/22517/p146.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-54-uxt9S_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423221334id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-54-uxt9S_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:13:34 GMT",
+     "bytes": 2227255,
+     "sha256": "13d5cb4fde7588186b4454a0f1ba490701e55a65d1c41649980452eef6036ac3"
+    },
+    {
+     "page": 147,
+     "file": "sources/wayback/22517/p147.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-54-LzDMQ_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215458id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-54-LzDMQ_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:58 GMT",
+     "bytes": 1717415,
+     "sha256": "04d85816d02f647f2c7862ed8c3dcd665cefd88e49d2860299661840aa9d5468"
+    },
+    {
+     "page": 148,
+     "file": "sources/wayback/22517/p148.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-55-dKjE6_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215440id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-55-dKjE6_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:40 GMT",
+     "bytes": 1901364,
+     "sha256": "b18e69e3c22d5fe443a61818a7ff7607a1d00631acd5f08ce4d79c55023c1faf"
+    },
+    {
+     "page": 149,
+     "file": "sources/wayback/22517/p149.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-55-M4Wkq_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215832id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-55-M4Wkq_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:58:32 GMT",
+     "bytes": 1852842,
+     "sha256": "d0743cc9c716f8f683ba767dce6283262ce21424032bb1a3295c78bfdcfe000c"
+    },
+    {
+     "page": 150,
+     "file": "sources/wayback/22517/p150.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-56-XRzFM_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215425id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-38-56-XRzFM_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:25 GMT",
+     "bytes": 2013486,
+     "sha256": "f2afba3b58f4725103bd26674e489a742fce2f08ec6a11e13dc95d68e29de397"
+    },
+    {
+     "page": 151,
+     "file": "sources/wayback/22517/p151.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-19-bfM1m_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215639id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-19-bfM1m_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:56:39 GMT",
+     "bytes": 2164243,
+     "sha256": "98d572001285544ed29be051e369de08476e170ff43cc055284544f720591a2d"
+    },
+    {
+     "page": 152,
+     "file": "sources/wayback/22517/p152.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-20-hn59G_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260424155136id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-20-hn59G_marked.jpg",
+     "capture": "Fri, 24 Apr 2026 15:51:36 GMT",
+     "bytes": 2258577,
+     "sha256": "b7ce3de2891f764bf49fbeb5132b236dd222d4be3c4bc2a5b0dd95c70500786c"
+    },
+    {
+     "page": 153,
+     "file": "sources/wayback/22517/p153.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-20-iDTEy_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215358id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-20-iDTEy_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:53:58 GMT",
+     "bytes": 2045574,
+     "sha256": "ed1cdb6e8ef7b3ee56eddcb2f794b65c277ce3b6a18b0be52cc783aaaae33b8a"
+    },
+    {
+     "page": 154,
+     "file": "sources/wayback/22517/p154.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-21-DMg1R_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215352id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-21-DMg1R_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:53:52 GMT",
+     "bytes": 2352504,
+     "sha256": "7b705348cf44a8d977be3ad9f320499a637850cedfe4ab70ca8759a5cb1f08bc"
+    },
+    {
+     "page": 155,
+     "file": "sources/wayback/22517/p155.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-21-8kghn_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215437id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-21-8kghn_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:37 GMT",
+     "bytes": 1825626,
+     "sha256": "f89a8737e07ab4de1369ecf9e4dda04f8d9d4c44118361efe2097a6ba68b0a56"
+    },
+    {
+     "page": 156,
+     "file": "sources/wayback/22517/p156.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-21-IMsU7_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215511id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-21-IMsU7_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:11 GMT",
+     "bytes": 1871078,
+     "sha256": "cc57db78d86666f3f142213eacd8c4dd718bf4abe9dfce99862aa3373652a2c4"
+    },
+    {
+     "page": 157,
+     "file": "sources/wayback/22517/p157.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-22-bsizJ_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220701id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-22-bsizJ_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:07:01 GMT",
+     "bytes": 2298571,
+     "sha256": "f4ef08258b26b0536f28674e196d58c36d347b202b4eeef6bf7965b0c5083da9"
+    },
+    {
+     "page": 158,
+     "file": "sources/wayback/22517/p158.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-22-ACNKh_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215531id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-22-ACNKh_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:31 GMT",
+     "bytes": 2353110,
+     "sha256": "574c176d626be7bd638fffc751699905cbb1ac342f3330397985c0d046134dcb"
+    },
+    {
+     "page": 159,
+     "file": "sources/wayback/22517/p159.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-23-h5GR9_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215502id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-23-h5GR9_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:02 GMT",
+     "bytes": 1883086,
+     "sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d"
+    },
+    {
+     "page": 160,
+     "file": "sources/wayback/22517/p160.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-23-TAjdn_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215930id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-23-TAjdn_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:59:30 GMT",
+     "bytes": 2097881,
+     "sha256": "6d1ed19fd4a91199aa825edacdd8d15c201ee2e6acb5e6284b3f125b6360b49f"
+    },
+    {
+     "page": 161,
+     "file": "sources/wayback/22517/p161.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-24-FFMQL_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215458id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-24-FFMQL_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:58 GMT",
+     "bytes": 2145873,
+     "sha256": "4f66d2930ba2e641c885719ef98d9dd69616e086e763ef4e95e0e4e57a8926ee"
+    },
+    {
+     "page": 162,
+     "file": "sources/wayback/22517/p162.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-24-hn3CR_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215610id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-24-hn3CR_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:56:10 GMT",
+     "bytes": 2314324,
+     "sha256": "7d4e064ccb52a3cb6f174bd85ae1bdd55c80b15a3cf38314e62d2169708fb2e0"
+    },
+    {
+     "page": 163,
+     "file": "sources/wayback/22517/p163.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-25-dIgLe_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220252id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-25-dIgLe_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:02:52 GMT",
+     "bytes": 1760240,
+     "sha256": "6c11e7219d5f7884d33a342d3382c0334e94442713d1dbf91a18c44e71348b23"
+    },
+    {
+     "page": 164,
+     "file": "sources/wayback/22517/p164.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-25-C7znW_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220948id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-25-C7znW_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:09:48 GMT",
+     "bytes": 1980162,
+     "sha256": "9d4f6dbb948e9ee70d004ccb1142914a31956429e746bcfe3fddb1438a0ab849"
+    },
+    {
+     "page": 165,
+     "file": "sources/wayback/22517/p165.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-26-Dtv1L_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423221050id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-26-Dtv1L_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:10:50 GMT",
+     "bytes": 1838899,
+     "sha256": "4c7241f1e1052c19513377a558f91d15c5855e59aa024d8a6f7cee0bd27aaf4b"
+    },
+    {
+     "page": 166,
+     "file": "sources/wayback/22517/p166.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-51-RErW5_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215947id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-51-RErW5_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:59:47 GMT",
+     "bytes": 2301240,
+     "sha256": "709cc661e2784904b2a516b26d29a470b40c8edaa88cae0bde1bc356119f8bbb"
+    },
+    {
+     "page": 167,
+     "file": "sources/wayback/22517/p167.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-51-ilxkd_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215943id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-51-ilxkd_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:59:43 GMT",
+     "bytes": 1968466,
+     "sha256": "89558b32560b3fd0e15c725bea5dd6a0e9dad54db390e3c81822888774754ecb"
+    },
+    {
+     "page": 168,
+     "file": "sources/wayback/22517/p168.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-52-ljcvV_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215434id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-52-ljcvV_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:34 GMT",
+     "bytes": 2048000,
+     "sha256": "d18087954465b4ccbf2a8ccae75f3704597681f1d947dd0779bcbcea6a2e3681"
+    },
+    {
+     "page": 169,
+     "file": "sources/wayback/22517/p169.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-52-t4dPJ_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220347id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-52-t4dPJ_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:03:47 GMT",
+     "bytes": 2136688,
+     "sha256": "c58587194776f257d9dce614d2fab944fd01a4f48acffa78872146688b597f25"
+    },
+    {
+     "page": 170,
+     "file": "sources/wayback/22517/p170.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-52-S7pUc_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220510id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-52-S7pUc_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:05:10 GMT",
+     "bytes": 2435761,
+     "sha256": "2daf43336fa10ea2ec0f94999359fd5b1f0359f363301216cfafc3d5d5011ae9"
+    },
+    {
+     "page": 171,
+     "file": "sources/wayback/22517/p171.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-53-SDXQx_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215542id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-53-SDXQx_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:42 GMT",
+     "bytes": 2244003,
+     "sha256": "7ac695b041a3e9ff1e2edfae3b0133e3c3a635043ac4dc727bb245d4904eb2f9"
+    },
+    {
+     "page": 172,
+     "file": "sources/wayback/22517/p172.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-53-KamVX_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215452id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-53-KamVX_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:52 GMT",
+     "bytes": 1878730,
+     "sha256": "ce48a437d6532573d88836a27b4ffe0f8dd5603863302f22436d69981dcafefa"
+    },
+    {
+     "page": 173,
+     "file": "sources/wayback/22517/p173.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-54-hBVaS_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215614id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-54-hBVaS_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:56:14 GMT",
+     "bytes": 2028029,
+     "sha256": "085ff78b805c76fc1f1716b88ad9e2de2ede3f78de6b267ae0496b2ecc5fc369"
+    },
+    {
+     "page": 174,
+     "file": "sources/wayback/22517/p174.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-54-l4hGa_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215357id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-54-l4hGa_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:53:57 GMT",
+     "bytes": 1915791,
+     "sha256": "2f33875ba4c6ce0b59eb8638b8d67954c15ac80d8ab7c73a2e086c577a107b48"
+    },
+    {
+     "page": 175,
+     "file": "sources/wayback/22517/p175.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-55-fcPMG_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260424023843id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-55-fcPMG_marked.jpg",
+     "capture": "Fri, 24 Apr 2026 02:38:43 GMT",
+     "bytes": 1763613,
+     "sha256": "4a09d17eb9ff10ba09f7836b323b2fc1e8e6db16722cf72be1806522865fb4d4"
+    },
+    {
+     "page": 176,
+     "file": "sources/wayback/22517/p176.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-55-gZ1CX_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215446id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-55-gZ1CX_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:46 GMT",
+     "bytes": 1925460,
+     "sha256": "3e37637fefa501804b9e30d89b47b124585756081faa5796b560bd6422c90c87"
+    },
+    {
+     "page": 177,
+     "file": "sources/wayback/22517/p177.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-56-SEM9z_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260425014031id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-56-SEM9z_marked.jpg",
+     "capture": "Sat, 25 Apr 2026 01:40:31 GMT",
+     "bytes": 1853881,
+     "sha256": "2e92cc6203deb6324214b71dbed6e707b5f4eb36f87be2db8c26e370e80c55a6"
+    },
+    {
+     "page": 178,
+     "file": "sources/wayback/22517/p178.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-56-91zXs_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215614id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-56-91zXs_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:56:14 GMT",
+     "bytes": 1870788,
+     "sha256": "ded91d07fa0cf83fb97eb064f1554b63bcd2ad3f7c0c759b9b1bc20a47b9fd82"
+    },
+    {
+     "page": 179,
+     "file": "sources/wayback/22517/p179.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-57-2YHrt_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215452id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-57-2YHrt_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:52 GMT",
+     "bytes": 1857445,
+     "sha256": "58e7ecbca8f9a234a981a3769f576a51da93f4a68be09859169da22b51274f53"
+    },
+    {
+     "page": 180,
+     "file": "sources/wayback/22517/p180.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-57-mC52K_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215443id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-39-57-mC52K_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:43 GMT",
+     "bytes": 1489044,
+     "sha256": "fbeef16a525433df12a83d9247c3e758d2b0334892786a9645f760d8f6ab09af"
+    },
+    {
+     "page": 181,
+     "file": "sources/wayback/22517/p181.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-18-e7EVB_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215943id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-18-e7EVB_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:59:43 GMT",
+     "bytes": 1528833,
+     "sha256": "faadbbb9940d1f971d0af925f6023ac1f865d9a04ba58adf8e6e9117451aea29"
+    },
+    {
+     "page": 182,
+     "file": "sources/wayback/22517/p182.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-19-Sn39T_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215430id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-19-Sn39T_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:30 GMT",
+     "bytes": 1318789,
+     "sha256": "736b0ee369022feaa2b2ba13ca5825fb8eeca25bf7ad73a8f8b8713a4c8bf6bf"
+    },
+    {
+     "page": 183,
+     "file": "sources/wayback/22517/p183.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-19-Yf5bG_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215426id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-19-Yf5bG_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:26 GMT",
+     "bytes": 1453290,
+     "sha256": "c11368e7bfc21af50536d4d838db9be7a2a5baffbf3604852367aaaf65483ed9"
+    },
+    {
+     "page": 184,
+     "file": "sources/wayback/22517/p184.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-20-MbPeh_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220325id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-20-MbPeh_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:03:25 GMT",
+     "bytes": 1436552,
+     "sha256": "a6f96d4bfb7ca1e4e394cf545e0741e7995d141a8399dac63273bbf7f87f60ac"
+    },
+    {
+     "page": 185,
+     "file": "sources/wayback/22517/p185.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-20-rxvTV_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215427id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-20-rxvTV_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:27 GMT",
+     "bytes": 1689212,
+     "sha256": "7408562256a04795c7196616c50a5a5f8397af8479d02dd632c64aa52c2bfd0d"
+    },
+    {
+     "page": 186,
+     "file": "sources/wayback/22517/p186.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-21-BG5sc_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215451id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-21-BG5sc_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:51 GMT",
+     "bytes": 1849747,
+     "sha256": "4947fe682baa9b38be463da9a2bd5c50b26f4689603a7641c4c37f7426a5fb9f"
+    },
+    {
+     "page": 187,
+     "file": "sources/wayback/22517/p187.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-21-ybhFM_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215538id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-21-ybhFM_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:38 GMT",
+     "bytes": 1629880,
+     "sha256": "c4e2139986d5491f35c58a7cec6b7e4e00833a6019cdd40e9adea3624093d0fb"
+    },
+    {
+     "page": 188,
+     "file": "sources/wayback/22517/p188.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-22-Pmtbz_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423220603id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-22-Pmtbz_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 22:06:03 GMT",
+     "bytes": 1486258,
+     "sha256": "411426a721a6e886f1999a726b4fe53fec5b0757f4cf07baa206ad90068316a5"
+    },
+    {
+     "page": 189,
+     "file": "sources/wayback/22517/p189.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-22-iDCjy_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215510id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-22-iDCjy_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:10 GMT",
+     "bytes": 1694506,
+     "sha256": "31c4f6142cc49c66600c9a2756a4d4e5d12677d904c989e95398de45e181f603"
+    },
+    {
+     "page": 190,
+     "file": "sources/wayback/22517/p190.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-23-iFGXF_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215439id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-23-iFGXF_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:39 GMT",
+     "bytes": 1557501,
+     "sha256": "ea60c2f3572f2828e11d34689a1549396e25f93822a276b7da898b1ac09cf6b5"
+    },
+    {
+     "page": 191,
+     "file": "sources/wayback/22517/p191.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-23-5xRcV_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215519id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-23-5xRcV_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:55:19 GMT",
+     "bytes": 1469983,
+     "sha256": "4a465ba0e1c6f935f838b1e75119080165f4fbf9de324d81820878bd776cf5ee"
+    },
+    {
+     "page": 192,
+     "file": "sources/wayback/22517/p192.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-23-mpix1_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260424020227id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-23-mpix1_marked.jpg",
+     "capture": "Fri, 24 Apr 2026 02:02:27 GMT",
+     "bytes": 1429320,
+     "sha256": "6a748888e43e334e977924b106d327410fc6ad34b2877d9c4c0b51da8f57f3fb"
+    },
+    {
+     "page": 193,
+     "file": "sources/wayback/22517/p193.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-24-swDzJ_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215443id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-24-swDzJ_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:54:43 GMT",
+     "bytes": 1708557,
+     "sha256": "88474b02b83cb75bc7f3d728930ad3614e20f4d6d3813bb91cce8abd392b2985"
+    },
+    {
+     "page": 194,
+     "file": "sources/wayback/22517/p194.jpg",
+     "original_address": "http://www.rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-24-E1rUl_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260423215742id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-10-06-40-24-E1rUl_marked.jpg",
+     "capture": "Thu, 23 Apr 2026 21:57:42 GMT",
+     "bytes": 1237499,
+     "sha256": "1926f0d436e848399095544f401eed29d404d00ef133bd6102d1498c9d0c7cea"
+    }
+   ],
+   "role": "candidate original-issue source for replay; not yet read or compared (Phase 2 follow-up)"
+  },
+  {
+   "id": "wayback-gazette-22577",
+   "label": "Wayback Machine copy of the Department of Printing Gazette site (rajpatra.dop.gov.np), not the original and not a Gazette file from the Department. Page images of a scan.",
+   "title": "Constitution first amendment, Gazette Part 1, Khanda 65, Falgun 16 2072 (Extraordinary 24)",
+   "gazette_date_bs_as_printed": "2072-11-16",
+   "original_book_page": "http://rajpatra.dop.gov.np/welcome/book/?ref=22577",
+   "fetch": "Python urllib, certificate verification ON, 2026-12-12, https://web.archive.org/web/2id_/<original address>; each file is the _marked.jpg page image (the site watermark is in the image); the unmarked page images are not in Wayback (404)",
+   "pages": [
+    {
+     "page": 1,
+     "file": "sources/wayback/22577/p001.jpg",
+     "original_address": "http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-20-03-21-29-6ect2_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260426100055id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-20-03-21-29-6ect2_marked.jpg",
+     "capture": "Sun, 26 Apr 2026 10:00:55 GMT",
+     "bytes": 2058122,
+     "sha256": "fa016acb8a23a8245d367b9a6bf2006734c8d91ed745771f9061a62d818d2642"
+    },
+    {
+     "page": 2,
+     "file": "sources/wayback/22577/p002.jpg",
+     "original_address": "http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-20-03-22-16-UW7uZ_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20260426100028id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2016-12-20-03-22-16-UW7uZ_marked.jpg",
+     "capture": "Sun, 26 Apr 2026 10:00:28 GMT",
+     "bytes": 2633919,
+     "sha256": "97fefc01e9a60008fef9e37a94d5b03aede01cdbf9741033c7cb6cf5e780549c"
+    }
+   ],
+   "role": "candidate original-issue source for replay; not yet read or compared (Phase 2 follow-up)"
+  },
+  {
+   "id": "wayback-gazette-24111",
+   "label": "Wayback Machine copy of the Department of Printing Gazette site (rajpatra.dop.gov.np), not the original and not a Gazette file from the Department. Page images of a scan.",
+   "title": "Constitution second amendment, Gazette Part 1, Khanda 70, Asar 4 2077 (Extraordinary 11)",
+   "gazette_date_bs_as_printed": "2077-03-04",
+   "original_book_page": "http://rajpatra.dop.gov.np/welcome/book/?ref=24111",
+   "fetch": "Python urllib, certificate verification ON, 2026-12-12, https://web.archive.org/web/2id_/<original address>; each file is the _marked.jpg page image (the site watermark is in the image); the unmarked page images are not in Wayback (404)",
+   "pages": [
+    {
+     "page": 1,
+     "file": "sources/wayback/24111/p001.jpg",
+     "original_address": "http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2020-06-18-04-00-10-dQLwX_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20251224200700id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2020-06-18-04-00-10-dQLwX_marked.jpg",
+     "capture": "Wed, 24 Dec 2025 20:07:00 GMT",
+     "bytes": 348673,
+     "sha256": "00278ab2b60565bc6cdd6d2c54a4c9f8918180ac2efaec887fe91deb71534c9f"
+    },
+    {
+     "page": 2,
+     "file": "sources/wayback/24111/p002.jpg",
+     "original_address": "http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2020-06-18-04-00-10-ARGcd_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20251224200501id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2020-06-18-04-00-10-ARGcd_marked.jpg",
+     "capture": "Wed, 24 Dec 2025 20:05:01 GMT",
+     "bytes": 144892,
+     "sha256": "372c0afe84c15f8eb3b29afd4e1a4ea873becd8de38757e69662b059bc3d245f"
+    },
+    {
+     "page": 3,
+     "file": "sources/wayback/24111/p003.jpg",
+     "original_address": "http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2020-06-18-04-00-11-sJi3X_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20251224200320id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2020-06-18-04-00-11-sJi3X_marked.jpg",
+     "capture": "Wed, 24 Dec 2025 20:03:20 GMT",
+     "bytes": 316570,
+     "sha256": "4e56b8769c820e22a4acd3f9cb63949854e82cf7fa781e2edff361442881db91"
+    }
+   ],
+   "role": "candidate original-issue source for replay; not yet read or compared (Phase 2 follow-up)"
+  },
+  {
+   "id": "wayback-gazette-24095",
+   "label": "Wayback Machine copy of the Department of Printing Gazette site (rajpatra.dop.gov.np), not the original and not a Gazette file from the Department. Page images of a scan.",
+   "title": "Notice of the second-amendment bill, Gazette Part 4, Khanda 70, Jestha 18 2077 (Extraordinary 9); not the Act",
+   "gazette_date_bs_as_printed": "2077-02-18 (as printed: Jestha 18)",
+   "original_book_page": "http://rajpatra.dop.gov.np/welcome/book/?ref=24095",
+   "fetch": "Python urllib, certificate verification ON, 2026-12-12, https://web.archive.org/web/2id_/<original address>; each file is the _marked.jpg page image (the site watermark is in the image); the unmarked page images are not in Wayback (404)",
+   "pages": [
+    {
+     "page": 1,
+     "file": "sources/wayback/24095/p001.jpg",
+     "original_address": "http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2020-05-31-10-49-10-liw55_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20250912225611id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2020-05-31-10-49-10-liw55_marked.jpg",
+     "capture": "Fri, 12 Sep 2025 22:56:11 GMT",
+     "bytes": 393686,
+     "sha256": "882d90067e3bb585d5887a360c1f97de594fe784723e5faa7fe69315600b6eb9"
+    },
+    {
+     "page": 2,
+     "file": "sources/wayback/24095/p002.jpg",
+     "original_address": "http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2020-05-31-10-49-11-Gm5lJ_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20250913002852id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2020-05-31-10-49-11-Gm5lJ_marked.jpg",
+     "capture": "Sat, 13 Sep 2025 00:28:52 GMT",
+     "bytes": 139283,
+     "sha256": "bc103e2fe31ed3f2f5a43107eecfd10f78886322dbf6aacc679eba9febd0d27b"
+    },
+    {
+     "page": 3,
+     "file": "sources/wayback/24095/p003.jpg",
+     "original_address": "http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2020-05-31-10-49-11-hWYdE_marked.jpg",
+     "wayback_address": "https://web.archive.org/web/20250912225752id_/http://rajpatra.dop.gov.np/dop_admin/uploads/documents/ari/2020-05-31-10-49-11-hWYdE_marked.jpg",
+     "capture": "Fri, 12 Sep 2025 22:57:52 GMT",
+     "bytes": 314926,
+     "sha256": "21d6702e8b62dadbf194f2fe07b50aa93c0aa118d850838f3d97b6753e0c7fff"
+    }
+   ],
+   "role": "candidate original-issue source for replay; not yet read or compared (Phase 2 follow-up)"
   }
  ],
  "models": [
