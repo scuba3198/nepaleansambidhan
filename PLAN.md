@@ -140,6 +140,13 @@ Gate: `lake build` green, `Audit.lean` shows no `sorry`, no `native_decide`, no 
 - CI (`.github/workflows/build.yml`) runs only on committed data. It runs on GitHub in the private repository https://github.com/scuba3198/nepaleansambidhan: the first run (commit d705af4) passed all steps in 1 m 11 s, including `lake build` under the two-minute limit.
 
 
+**Gazette dates for the second amendment (2026-12-12).** Four Gazette issues are now in `data/MANIFEST.json` as Wayback Machine copies of page scans from `rajpatra.dop.gov.np` (`sources/wayback/`, not committed; not the Department's own files): base text (ref 22517, Khanda 65, Asoj 3 2072, 194 pp), first amendment (22577, Falgun 16 2072 = 2072-11-16, 2 pp), second amendment (24111, Khanda 70, Asar 4 2077 = **2077-03-04**, 3 pp), and a notice of the second-amendment bill (24095, Part 4, Jestha 18 2077 = 2077-02-18, 3 pp).
+- The Gazette prints **2077-03-04** for the second amendment. This agrees with the two consolidated printings and with the date the Lean edit carries.
+- **No 2077-03-18 issue exists** (stated by the user; this project holds only the four issues above and did not search further).
+- The Ministry's `२०७७।०३।१८` on its copy of the amendment is **unexplained**. A possible cause only, not established: the Jestha 18 notice (2077-02-18) is a different date, month and part, so it may have been confused with it. Nothing here shows that it was.
+- The Gazette scans are page images and are not yet read. Tesseract is used only to point at which Gazette page holds a passage. It is never evidence. A human reads the crops.
+
+
 ### Phase 3: bill language and tests
 Work: adapt `Lang/Bill`, `Test`, `Lint`. Keep the keywords as the reference has them, with Nepali quoted text; decide in this phase whether Nepali keywords are worth the parser cost. Write 5 to 10 example bills and 10 or so tests (for example, rights that article 273 emergency powers cannot suspend). Mutation tests from `Tests/Mutation.lean` ported.
 
