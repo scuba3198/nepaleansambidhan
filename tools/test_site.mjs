@@ -16,7 +16,7 @@ const ok = (c, m) => { if (!c) { bad++; console.log('FAIL  ' + m); } else consol
 const read = (f) => readFileSync(path.join(DIR, f), 'utf8');
 
 // ---- 1. a stand-in DOM ----
-const TAGS = new Set(['a', 'b', 'button', 'canvas', 'code', 'del', 'details', 'div', 'h1', 'h2', 'h3', 'h', 'header', 'ins', 'input', 'label', 'li', 'main', 'mark', 'nav', 'option', 'p', 'pre', 'section', 'select', 'span', 'summary', 'table', 'tbody', 'td', 'textarea', 'th', 'thead', 'tr', 'ul']);
+const TAGS = new Set(['a', 'b', 'button', 'canvas', 'code', 'del', 'details', 'div', 'h1', 'h2', 'h3', 'h', 'figcaption', 'figure', 'h4', 'header', 'i', 'ins', 'input', 'label', 'li', 'main', 'mark', 'nav', 'option', 'p', 'pre', 'section', 'time', 'ol', 'select', 'span', 'summary', 'table', 'tbody', 'td', 'textarea', 'th', 'thead', 'tr', 'ul']);
 class Txt { constructor(d) { this.nodeType = 3; this.data = d; } }
 class El {
   constructor(tag) { this.nodeType = 1; this.tagName = tag; this.attrs = {}; this.childNodes = []; this.listeners = {}; this.value = ''; }
@@ -99,12 +99,17 @@ for (const r of ['#/', '#/?d=' + encodeURIComponent(XSS[0]), '#/findings', '#/so
 ok(n === 318, `all ${n} units render`);
 
 // ---- the home page drawings: what they draw is the data ----
-{ const hero = await import(pathToFileURL(path.resolve('site/hero.js')).href), mp = JSON.parse(files['map.json']), M = hero.model(ix, mp);
-  ok(M.units.length === 318 && M.units.every((u, i) => u.id === ix.order[i] && u.len === mp.len[i] && u.len > 0), 'the drawing has one record per unit, in document order, with the length of its text');
+{ const hero = await import(pathToFileURL(path.resolve('site/hero.js')).href), mp = JSON.parse(files['map.json']), M = hero.model(ix, mp), TXT = JSON.parse(files['text.json']);
+  ok(M.units.length === 318 && M.units.every((u, i) => u.id === ix.order[i] && u.len === [...TXT[u.id]].length && u.len > 0), 'the drawing has one record per unit, in document order, with the length of its text');
   ok(JSON.stringify(M.units.filter((u) => u.amd).map((u) => u.id)) === JSON.stringify(mp.amd) && M.units.filter((u) => u.finds.length).length === new Set(ix.findings.map((f) => f.unit)).size && M.units.reduce((a, u) => a + u.finds.length, 0) === ix.findings.length, 'amended units and every open finding are marked on the units they belong to');
-  const T = hero.layoutMap(M.units, 1000, 600), area = (r) => r.w * r.h, k = 1000 * 600 / M.units.reduce((a, u) => a + u.len, 0);
-  ok(T.length === 318 && T.every((r) => Math.abs(area(r) - r.u.len * k) < 1e-6 * 1000 * 600), 'map: the area of every tile is the length of its text, exactly');
-  ok(T.every((r) => r.x >= -1e-9 && r.y >= -1e-9 && r.x + r.w <= 1000 + 1e-6 && r.y + r.h <= 600 + 1e-6), 'map: every tile is inside the picture');
+  const last = mp.days.length - 1, adopted = M.units.reduce((a, u) => a + u.runs.filter((r) => r.born === 0).reduce((b, r) => b + r.n, 0), 0);
+  const C = hero.weave(M.units, 1200, 500, last), C0 = hero.weave(M.units, 1200, 500, 0);
+  ok(new Set(C.map((r) => r.u.id)).size === 318, 'cloth: every unit has threads on the last day');
+  ok(C.every((r) => r.x >= 0 && r.y >= 0 && r.x + r.w <= 1200.5 && r.y + r.h <= 500), 'cloth: every thread is inside the picture');
+  ok(C0.every((r) => r.run.born === 0) && adopted > 0 && hero.colourOf(C0[0].run, 0, last) === 'k', 'cloth: the first day shows only the adopted text');
+  ok(M.units.every((u) => u.amd === u.runs.some((r) => r.src === 1 || r.src === 2)), 'cloth: amendment threads are on the amended units and no others');
+  ok(M.units.every((u) => !!u.finds.length === u.runs.some((r) => r.open)) && !C0.some((r) => hero.colourOf(r.run, 0, last) === 'e4'), 'cloth: open findings are marked on their units, and only on the last day');
+  ok(hero.stopAt(mp.days, 0) === 0 && hero.stopAt(mp.days, 1) === last && mp.days.every((d, i) => hero.stopAt(mp.days, hero.along(d)) >= i), 'strip: each day is reached at its place');
   await app.route('#/'); const th = main.textContent;
   ok(th.includes('agent-read, not human-verified') && th.includes('open F01') && th.includes('amended'), 'home: the open findings still read as open and agent-read; amended units are named');
 }
@@ -125,10 +130,10 @@ ok(urls.length === 0, `no outside address except the credits${urls.length ? ': '
 
 // ---- 3. weight ----
 const gz = (f) => gzipSync(readFileSync(path.join(DIR, f)), { level: 9 }).length;
-const home = ['index.html', 'style.css', 'app.js', 'engine.js', 'hero.js', 'index.json', 'map.json', 'fonts/NotoSansDevanagari-Regular.subset.woff2', 'fonts/NotoSansDevanagari-Bold.subset.woff2'];
+const home = ['index.html', 'style.css', 'app.js', 'engine.js', 'hero.js', 'index.json', 'map.json', 'fonts/NotoSansDevanagari-Regular.subset.woff2', 'fonts/NotoSansDevanagari-Bold.subset.woff2', 'fonts/anek-latin.woff2', 'fonts/tiro-latin.woff2'];
 const first = home.map(gz).reduce((a, b) => a + b, 0), firstRaw = home.map((f) => statSync(path.join(DIR, f)).size).reduce((a, b) => a + b, 0);
-console.log(`      first load of the home page (html, css, js, index.json, map.json, both fonts): ${first} bytes gzip, ${firstRaw} bytes raw; text.json ${gz('text.json')}; history.json ${gz('history.json')}`);
-ok(first < 150 * 1024, `first load is under 150 KiB gzipped (${(first / 1024).toFixed(1)} KiB; ${(firstRaw / 1024).toFixed(1)} KiB raw, fonts are already compressed)`);
+console.log(`      first load of the home page (html, css, js, index.json, map.json, the fonts): ${first} bytes gzip, ${firstRaw} bytes raw; text.json ${gz('text.json')}; history.json ${gz('history.json')}`);
+ok(first < 250 * 1024, `first load is under 250 KiB gzipped (${(first / 1024).toFixed(1)} KiB; ${(firstRaw / 1024).toFixed(1)} KiB raw, fonts are already compressed)`);
 ok(gz('text.json') < 320 * 1024, `the whole text is under 320 KiB gzipped (${(gz('text.json') / 1024).toFixed(1)} KiB)`);
 
 // ---- 4. links ----

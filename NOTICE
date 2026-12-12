@@ -124,3 +124,12 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Site design (site/style.css, site/hero.js and the page layout in site/app.js):
+adapted from the website of Leanvidhan by Kuber Mehta, Apache 2.0,
+https://github.com/Kuberwastaken/leanvidhan (site/style.css, site/weave.js,
+site/strip.js, site/home.html), changed for the Constitution of Nepal.
+
+Fonts bundled with the site (site/fonts/), also SIL Open Font Licence 1.1:
+Tiro Devanagari Hindi Latin subsets (Tiro Typeworks), Anek Latin (Ek Type),
+Fira Code (The Fira Code Project Authors).

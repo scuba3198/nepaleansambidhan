@@ -1,137 +1,209 @@
-// The drawing on the home page, made from the built data (index.json + map.json). Canvas only: nothing here builds markup, and nothing is fetched.
-// Every unit is a tile whose AREA is the length of its 2081 text (squarified treemap, grouped by part).
-// Amended units are lit gold, open findings carry a pulsing red ring, units that differ between printings are tinted. The colours come from style.css.
+// The drawings on the home page, made from the built data (index.json + map.json). Canvas only: nothing here builds markup, and nothing is fetched.
+// The design (the text as cloth, the strip of changes under it, the turning web of cross-references) is adapted from Leanvidhan by Kuber Mehta (Apache 2.0).
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
-const ease = (x) => 1 - (1 - x) ** 3;
-
-/** Squarified treemap (Bruls et al.): rectangles whose areas are in the ratio of `vals`, filling X,Y,W,H. Returns [{i, x, y, w, h}] for the index i of each value. */
-export function squarify(vals, X, Y, W, H) {
-  const k = (W * H) / vals.reduce((a, b) => a + b, 0), items = vals.map((v, i) => ({ i, a: v * k })).sort((p, q) => q.a - p.a), out = [];
-  let x = X, y = Y, w = W, h = H, row = [], rowA = 0;
-  const worst = (areas, sum, side) => Math.max((side * side * Math.max(...areas)) / (sum * sum), (sum * sum) / (side * side * Math.min(...areas)));
-  const lay = () => {
-    const th = rowA / Math.min(w, h);
-    let off = 0;
-    for (const it of row) {
-      const len = it.a / th;
-      out.push(w >= h ? { i: it.i, x, y: y + off, w: th, h: len } : { i: it.i, x: x + off, y, w: len, h: th });
-      off += len;
-    }
-    if (w >= h) { x += th; w -= th; } else { y += th; h -= th; }
-    row = []; rowA = 0;
-  };
-  for (const it of items) {
-    const side = Math.min(w, h), areas = row.map((r) => r.a);
-    if (row.length && worst([...areas, it.a], rowA + it.a, side) > worst(areas, rowA, side)) lay();
-    row.push(it); rowA += it.a;
-  }
-  if (row.length) lay();
-  return out;
-}
 
 /** One record per unit, in document order, with what the built data says about it. */
 export function model(ix, map) {
   const amd = new Set(map.amd), diff = new Set(map.print), finds = new Map();
   for (const f of ix.findings) (finds.get(f.unit) ?? finds.set(f.unit, []).get(f.unit)).push(f.id);
-  const units = ix.order.map((id, i) => ({
-    id, i, len: map.len[i], amd: amd.has(id), diff: diff.has(id), finds: finds.get(id) ?? [],
-    group: id === 'preamble' ? 'p' : id.startsWith('sch:') ? 's' : String(ix.meta[id].part),
-  }));
-  return { units };
+  const never = map.days.length;
+  const units = ix.order.map((id, i) => {
+    const runs = map.runs[i].map(([n, src, born, died, open]) => ({ n, src, born, died, open }));
+    return { id, i, runs, len: runs.reduce((a, r) => a + (r.died === never ? r.n : 0), 0), amd: amd.has(id), diff: diff.has(id), finds: finds.get(id) ?? [] };
+  });
+  return { units, days: map.days };
 }
 
-/** Treemap of all units: area of a tile = length of its text, exactly. Groups (parts) are laid out first, then the units inside each. */
-export function layoutMap(units, W, H) {
-  const groups = new Map();
-  for (const u of units) (groups.get(u.group) ?? groups.set(u.group, []).get(u.group)).push(u);
-  const gs = [...groups.values()], out = [];
-  squarify(gs.map((g) => g.reduce((a, u) => a + u.len, 0)), 0, 0, W, H).forEach((r) => {
-    const g = gs[r.i];
-    squarify(g.map((u) => u.len), r.x, r.y, r.w, r.h).forEach((t) => out.push({ u: g[t.i], x: t.x, y: t.y, w: t.w, h: t.h, gi: r.i, group: r }));
-  });
+// ---- dates (BS, written as digits: 20721116) ----
+export const year = (d) => Math.floor(d / 10000) + (Math.floor(d / 100) % 100 - 1) / 12 + ((d % 100) - 1) / 365;
+const FROM = 2072, TO = 2081.6;
+/** Where a day sits along the strip, 0 to 1. */
+export const along = (d) => clamp((year(d) - FROM) / (TO - FROM));
+/** How many of `days` have happened at position p of the strip. The first (adoption) always has. */
+export const stopAt = (days, p) => days.reduce((n, d, i) => (i === 0 || along(d) <= p + 1e-9 ? i : n), 0);
+
+/** The text as cloth: every unit keeps its own slot on a wrapped line, for ever, so what moves is the law and not the page.
+ *  A run is there at stop s if it was born by then and has not died. Returns [{u, run, x, y, w, h}]. */
+export function weave(units, W, H, s) {
+  const rows = Math.max(22, Math.round(H / (W < 700 ? 7 : 10))), rh = H / rows, th = rh * 0.66, gap = W < 700 ? 1.6 : 3;
+  const size = (u) => u.runs.reduce((a, r) => a + r.n, 0);
+  const total = units.reduce((a, u) => a + size(u), 0), per = total / Math.max(1, W * rows - units.length * (gap + 0.6));
+  const out = [];
+  let at = 0;
+  for (const u of units) {
+    let x = at;
+    for (const run of u.runs) {
+      if (run.born > s || run.died <= s) continue;
+      // an edit is often a few letters: it is drawn at least 3 px wide, or it could not be seen
+      let left = run.src || run.open ? Math.max(3, run.n / per) : run.n / per;
+      let from = x;
+      while (left > 0.01) {
+        const row = Math.floor(from / W), cx = from - row * W, w = Math.min(W - cx, left);
+        if (row < rows) out.push({ u, run, x: cx, y: row * rh + (rh - th) / 2, w: w + 0.25, h: th });
+        from += Math.max(w, 0.01); left -= w;
+      }
+      x += run.n / per;
+    }
+    at += size(u) / per + gap;
+  }
   return out;
 }
 
-const short = (id) => (id === 'preamble' ? 'P' : id.startsWith('art:') ? id.slice(4) : 'S' + id.slice(4));
+/** Which colour a run has at stop s. Open findings are findings about the 2081 wording, so they only show on the last day. */
+export const colourOf = (run, s, last) => (run.open && s === last ? 'e4' : run.src === 1 ? 'e1' : run.src === 2 ? 'e2' : run.src === 3 ? 'e3' : 'k');
 
-/** Draw the map on `canvas`. onPick(unit | null) says which unit is under the pointer or was tapped; onOpen(id) asks to go to it. Returns a function that stops it. */
-export function mount({ canvas, ix, map, onPick, onOpen }) {
-  const ctx = canvas.getContext && canvas.getContext('2d');
-  if (!ctx) return () => {};
-  const M = model(ix, map), mq = globalThis.matchMedia ? matchMedia('(prefers-reduced-motion: reduce)') : { matches: false, addEventListener() {}, removeEventListener() {} };
-  let W = 0, H = 0, L = null, col = null, hov = null, sel = null, raf = 0, t0 = 0, visible = true, dead = false;
+const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+/** The page's colours as the browser resolves them for the current theme (a canvas cannot read light-dark()). */
+let inked = null;
+function inks() {
+  const theme = `${document.documentElement.dataset.theme}${matchMedia('(prefers-color-scheme: dark)').matches}`;
+  if (inked?.theme === theme) return inked.o; // the web redraws every frame
+  const probe = document.body.appendChild(document.createElement('span')), o = {};
+  for (const k of ['k', 'e1', 'e2', 'e3', 'e4', 'e5', 'bg', 'ink', 'mute', 'faint', 'hair']) { probe.style.color = `var(--${k})`; o[k] = getComputedStyle(probe).color; }
+  probe.remove();
+  inked = { theme, o };
+  return o;
+}
+/** A canvas sized to its box in device pixels. */
+function fit(canvas) {
+  const w = canvas.clientWidth, h = canvas.clientHeight, d = Math.min(2, self.devicePixelRatio || 1), ctx = canvas.getContext('2d');
+  if (canvas.width !== Math.round(w * d) || canvas.height !== Math.round(h * d)) { canvas.width = Math.round(w * d); canvas.height = Math.round(h * d); }
+  ctx.setTransform(d, 0, 0, d, 0, 0);
+  ctx.clearRect(0, 0, w, h);
+  return { ctx, w, h };
+}
+/** Redraw when the box changes size or the theme flips. */
+function watch(canvas, draw) {
+  const ro = new ResizeObserver(draw), mq = matchMedia('(prefers-color-scheme: dark)'), mo = new MutationObserver(draw);
+  ro.observe(canvas);
+  mq.addEventListener('change', draw);
+  mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  return () => { ro.disconnect(); mo.disconnect(); mq.removeEventListener('change', draw); };
+}
 
-  function size() {
-    const r = canvas.getBoundingClientRect(), dpr = Math.min(globalThis.devicePixelRatio || 1, 2);
-    if (!r.width || !r.height) return;
-    W = Math.round(r.width); H = Math.round(r.height);
-    canvas.width = W * dpr; canvas.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const s = getComputedStyle(canvas), v = (n) => s.getPropertyValue(n).trim();
-    col = { plain: v('--c-plain'), plain2: v('--c-plain2'), diff: v('--c-diff'), amd: v('--c-amd'), open: v('--c-open'), edge: v('--c-edge'), ink: v('--fg'), label: v('--c-label'), bg: v('--c-bg') };
-    L = layoutMap(M.units, W, H);
-    draw();
-  }
-  const active = () => hov || sel;
+/** The cloth and the strip under it. onPick(unit | null) says which unit is under the pointer or was tapped; onOpen(id) asks to go to it;
+ *  onStop(stop, position) says which day is shown. Returns { stop(), play(), seek(p) }. */
+export function mountCloth({ canvas, strip, ix, map, onPick, onOpen, onStop, onPlaying }) {
+  if (!canvas.getContext || !canvas.getContext('2d')) return { stop: () => {}, play: () => {}, seek: () => {} };
+  const M = model(ix, map), last = M.days.length - 1;
+  let p = 1, s = last, rects = [], hover = null, raf = 0, reveal = calm() ? 1 : 0, playing = false;
 
-  function drawMap(t) {
-    const phone = W < 520, gap = phone ? 0.5 : 0.9, still = !Number.isFinite(t);
-    for (const lift of [false, true]) {
-      for (const T of L) {
-        const u = T.u;
-        if (lift !== (u.amd || u.finds.length > 0)) continue;
-        const p = still ? 1 : ease(clamp((t - 0.2 - u.i * 0.0032) / 0.55));
-        if (p <= 0) continue;
-        const w = (T.w - 2 * gap) * (0.6 + 0.4 * p), h = (T.h - 2 * gap) * (0.6 + 0.4 * p), x = T.x + (T.w - w) / 2, y = T.y + (T.h - h) / 2;
-        ctx.globalAlpha = p;
-        ctx.fillStyle = u.amd ? col.amd : u.diff ? col.diff : T.gi % 2 ? col.plain2 : col.plain;
-        if (u.amd) { ctx.shadowColor = col.amd; ctx.shadowBlur = 16; }
-        ctx.fillRect(x, y, Math.max(w, 0), Math.max(h, 0));
-        ctx.shadowBlur = 0;
-        if (u.finds.length) {
-          const ph = still ? 0.5 : (t * 0.7) % 1;
-          ctx.strokeStyle = col.open; ctx.lineWidth = 2.2; ctx.strokeRect(x - 1, y - 1, w + 2, h + 2);
-          if (!still) { ctx.globalAlpha = (1 - ph) * 0.9 * p; ctx.lineWidth = 1.5; const d = 2 + ph * 12; ctx.strokeRect(x - d, y - d, w + 2 * d, h + 2 * d); }
-        }
-        ctx.globalAlpha = 1;
-        if (!phone && T.w > 30 && T.h > 17 && p > 0.9) { ctx.fillStyle = u.amd ? col.bg : col.label; ctx.font = `${u.amd || u.finds.length ? 700 : 400} 10px system-ui,sans-serif`; ctx.fillText(short(u.id), x + 4, y + 12); }
-      }
+  function drawCloth() {
+    const { ctx, w, h } = fit(canvas), C = inks();
+    rects = weave(M.units, w, h, s);
+    for (const r of rects) {
+      // on arrival the threads are laid in from the left, row by row
+      const t = reveal >= 1 ? 1 : clamp(reveal * 2.2 - r.y / h - r.x / w * 0.2);
+      if (t <= 0) continue;
+      ctx.globalAlpha = hover && r.u !== hover ? 0.32 : 1;
+      ctx.fillStyle = C[colourOf(r.run, s, last)];
+      ctx.fillRect(r.x, r.y, r.w * t, r.h);
     }
-    // thin lines between the parts
-    ctx.strokeStyle = col.bg; ctx.lineWidth = phone ? 1.5 : 2.5;
-    for (const g of new Set(L.map((T) => T.group))) ctx.strokeRect(g.x, g.y, g.w, g.h);
-    const a = active() && L.find((T) => T.u === active());
-    if (a) { ctx.strokeStyle = col.ink; ctx.lineWidth = 2; ctx.strokeRect(a.x + 1, a.y + 1, a.w - 2, a.h - 2); }
+  }
+  function drawStrip() {
+    const { ctx, w, h } = fit(strip), C = inks(), base = h - 20;
+    ctx.fillStyle = C.hair; ctx.fillRect(0, base, w, 1);
+    ctx.font = `13px ${getComputedStyle(strip).fontFamily}`; ctx.textBaseline = 'alphabetic'; ctx.fillStyle = C.mute;
+    for (let y = FROM; y <= 2081; y += w < 560 ? 3 : 1) {
+      const x = (y - FROM) / (TO - FROM) * w;
+      ctx.textAlign = y === FROM ? 'left' : 'center';
+      ctx.fillText(String(y), x, h - 4);
+    }
+    // one bar for each unit changed on each day, as tall as the text that changed
+    const byDay = M.days.map(() => []);
+    for (const u of M.units) {
+      const n = new Map();
+      for (const r of u.runs) if (r.born) n.set(r.born, [(n.get(r.born)?.[0] ?? 0) + r.n, r.src]);
+      for (const [d, v] of n) byDay[d].push(v);
+    }
+    const max = Math.sqrt(Math.max(...byDay.flat().map((v) => v[0]), 1));
+    byDay.forEach((bars, d) => {
+      const step = 3.4, span = Math.min(bars.length * step, w * 0.16), dx = span / Math.max(1, bars.length);
+      const x0 = clamp(along(M.days[d]) * w - span / 2, 0, w - span);
+      bars.forEach(([n, src], i) => {
+        const k = Math.sqrt(n) / max * (base - 6);
+        ctx.fillStyle = C[src === 1 ? 'e1' : src === 2 ? 'e2' : src === 3 ? 'e3' : 'k'];
+        ctx.globalAlpha = d <= s ? 1 : 0.25;
+        ctx.fillRect(x0 + i * dx, base - Math.max(2, k), Math.min(2.5, Math.max(1, dx - 0.6)), Math.max(2, k));
+      });
+      ctx.globalAlpha = 1;
+    });
+  }
+  const draw = () => { drawCloth(); drawStrip(); };
+  function seek(next) {
+    p = clamp(next); const n = stopAt(M.days, p);
+    if (n !== s) { s = n; drawCloth(); drawStrip(); }
+    onStop(s, p);
+  }
+  const stop = () => { cancelAnimationFrame(raf); playing = false; onPlaying(false); };
+  function play() {
+    stop(); playing = true; onPlaying(true);
+    const from = p >= 1 ? 0 : p, start = performance.now(), time = 11000 * (1 - from);
+    const tick = (now) => { const k = clamp((now - start) / time); seek(from + (1 - from) * k); if (k < 1) raf = requestAnimationFrame(tick); else stop(); };
+    raf = requestAnimationFrame(tick);
   }
 
+  const at = (e) => {
+    const b = canvas.getBoundingClientRect(), x = e.clientX - b.left, y = e.clientY - b.top;
+    let best = null, d = 7;
+    for (const r of rects) { const dist = Math.max(r.x - x, 0, x - r.x - r.w, r.y - y, y - r.y - r.h); if (dist < d) { d = dist; best = r.u; if (!d) break; } }
+    return best;
+  };
+  const pick = (u) => { if (u === hover) return; hover = u; canvas.classList.toggle('on', !!u); drawCloth(); onPick(u); };
+  canvas.addEventListener('pointermove', (e) => { if (e.pointerType === 'mouse') pick(at(e)); });
+  canvas.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') pick(null); });
+  canvas.addEventListener('click', (e) => { const u = at(e); if (!u) return pick(null); if (e.pointerType === 'mouse' || hover === u) return onOpen(u.id); pick(u); });
+  const unwatch = [watch(canvas, draw), watch(strip, drawStrip)];
+  onStop(s, p);
+  draw();
+  if (reveal < 1) {
+    const start = performance.now();
+    const tick = (now) => { reveal = clamp((now - start) / 1400); drawCloth(); if (reveal < 1) raf = requestAnimationFrame(tick); };
+    raf = requestAnimationFrame(tick);
+  }
+  return { play: () => (playing ? stop() : play()), seek: (v) => { stop(); reveal = 1; seek(v); }, stop: () => { stop(); unwatch.forEach((f) => f()); } };
+}
+
+/** Every unit as a point on a turning ball, joined to the units it mentions. onPick(id | null). Returns a function that stops it. */
+export function mountNet({ canvas, ix, map, onPick, onOpen }) {
+  if (!canvas.getContext || !canvas.getContext('2d')) return () => {};
+  const M = model(ix, map), n = M.units.length, deg = new Array(n).fill(0);
+  for (const [a, b] of map.refs) { deg[a]++; deg[b]++; }
+  // points spread evenly on a sphere (golden angle); the most mentioned sit a little inside it
+  const P = M.units.map((u, i) => { const y = 1 - (i + 0.5) / n * 2, r = Math.sqrt(1 - y * y), a = i * 2.399963, k = 1 - Math.min(0.35, deg[i] * 0.02); return [Math.cos(a) * r * k, y * k, Math.sin(a) * r * k]; });
+  const tint = M.units.map((u) => (u.finds.length ? 'e4' : u.amd ? 'e1' : ['k', 'e3', 'e1', 'e5', 'e2'][Math.floor(u.i / 64) % 5]));
+  let turn = 0, screen = [], hover = -1, raf = 0, seen = false, prev = 0;
   function draw() {
-    if (!col) return;
-    ctx.clearRect(0, 0, W, H);
-    const t = mq.matches ? Infinity : (performance.now() - t0) / 1000;
-    drawMap(t);
+    const { ctx, w, h } = fit(canvas), C = inks(), R = Math.min(w, h) * 0.47, c = Math.cos(turn), s = Math.sin(turn);
+    screen = P.map(([x, y, z]) => { const X = x * c - z * s, Z = x * s + z * c, k = 1 / (1.6 - Z * 0.6); return [w / 2 + X * R * k * 1.5, h / 2 + y * R * k * 1.5, Z]; });
+    for (const [a, b] of map.refs) {
+      const on = a === hover || b === hover;
+      ctx.strokeStyle = C[on ? 'ink' : tint[b]]; ctx.lineWidth = on ? 1.4 : 0.7;
+      ctx.globalAlpha = on ? 0.95 : hover >= 0 ? 0.06 : 0.22 + (screen[a][2] + screen[b][2] + 2) * 0.09;
+      ctx.beginPath(); ctx.moveTo(screen[a][0], screen[a][1]); ctx.lineTo(screen[b][0], screen[b][1]); ctx.stroke();
+    }
+    screen.forEach(([x, y, z], i) => {
+      ctx.globalAlpha = 0.45 + (z + 1) * 0.275; ctx.fillStyle = C[i === hover ? 'ink' : tint[i]];
+      ctx.beginPath(); ctx.arc(x, y, (2 + Math.sqrt(deg[i])) * (0.8 + (z + 1) * 0.2), 0, 7); ctx.fill();
+    });
+    ctx.globalAlpha = 1;
   }
-  function frame() { raf = 0; if (dead) return; draw(); if (!mq.matches && visible && !document.hidden) raf = requestAnimationFrame(frame); }
-  const kick = () => { if (!raf && !dead) raf = requestAnimationFrame(frame); };
-  const redraw = () => { if (!mq.matches) kick(); else draw(); };
-
-  function hit(px, py) {
-    return (L.find((T) => px >= T.x && px < T.x + T.w && py >= T.y && py < T.y + T.h) || {}).u || null;
+  function tick(now) {
+    if (hover < 0) turn += Math.min(50, now - (prev || now)) * 0.00012;
+    prev = now; draw(); raf = seen && !calm() ? requestAnimationFrame(tick) : 0;
   }
-  const at = (e) => { const r = canvas.getBoundingClientRect(); return [((e.clientX - r.left) * W) / r.width, ((e.clientY - r.top) * H) / r.height]; };
-  const pick = (u) => { if (u !== hov) { hov = u; onPick(active()); redraw(); } };
-  canvas.addEventListener('pointermove', (e) => { if (e.pointerType !== 'touch') pick(hit(...at(e))); });
-  canvas.addEventListener('pointerleave', () => pick(null));
-  canvas.addEventListener('click', (e) => {
-    const u = hit(...at(e));
-    if (!u) return;
-    if (e.pointerType === 'touch' && sel !== u) { sel = u; hov = null; onPick(u); redraw(); } else onOpen(u.id);
-  });
-  const ro = globalThis.ResizeObserver ? new ResizeObserver(() => size()) : null;
-  if (ro) ro.observe(canvas);
-  const io = globalThis.IntersectionObserver ? new IntersectionObserver((es) => { visible = es[es.length - 1].isIntersecting; if (visible) redraw(); }) : null;
-  if (io) io.observe(canvas);
-  mq.addEventListener('change', redraw);
-  t0 = performance.now();
-  size();
-  kick();
-  return () => { dead = true; cancelAnimationFrame(raf); ro && ro.disconnect(); io && io.disconnect(); mq.removeEventListener('change', redraw); };
+  const near = (e) => {
+    const b = canvas.getBoundingClientRect(), x = e.clientX - b.left, y = e.clientY - b.top;
+    let best = -1, d = 12;
+    screen.forEach(([px, py], i) => { const dist = Math.hypot(px - x, py - y); if (dist < d) { d = dist; best = i; } });
+    return best;
+  };
+  const pick = (i) => { if (i === hover) return; hover = i; canvas.classList.toggle('on', i >= 0); onPick(i < 0 ? null : M.units[i].id); if (!raf) draw(); };
+  canvas.addEventListener('pointermove', (e) => { if (e.pointerType === 'mouse') pick(near(e)); });
+  canvas.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') pick(-1); });
+  canvas.addEventListener('click', (e) => { const i = near(e); if (i < 0) return pick(-1); if (e.pointerType === 'mouse' || hover === i) return onOpen(M.units[i].id); pick(i); });
+  const io = new IntersectionObserver((es) => { seen = es[es.length - 1].isIntersecting; if (seen && !raf) { prev = 0; raf = requestAnimationFrame(tick); } });
+  io.observe(canvas);
+  const unwatch = watch(canvas, draw);
+  return () => { seen = false; cancelAnimationFrame(raf); io.disconnect(); unwatch(); };
 }
