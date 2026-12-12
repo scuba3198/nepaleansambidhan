@@ -1,0 +1,833 @@
+{
+ "note": "Crops for the review pages. Gazette copy = Wayback Machine copy of a page scan. Tesseract only pointed at the page and line. No finding's status is changed here.",
+ "findings": {
+  "F01": {
+   "finding": "F01",
+   "group": "G1",
+   "unit": "art:42",
+   "status": "open",
+   "ministry_words": "राज्यका",
+   "law_commission_2081_words": "राज्यको",
+   "gazette": [
+    {
+     "issue": "22517",
+     "page": 20,
+     "bbox": [
+      0,
+      690,
+      1599,
+      910
+     ],
+     "how": "line",
+     "note": "Article 42(1), the line with the words 'राज्यको निकायमा सहभागिताको हक'",
+     "source_sha256": "6f167f8ec8df647df8a20230233617405894aaffb77e82aba08861feb327e005",
+     "crop": "crops/cfd65a759edcb3e5.png",
+     "crop_sha256": "cfd65a759edcb3e551917d1bea1faea9306f970fc39496b66903e0168669598f"
+    }
+   ],
+   "ministry": {
+    "source": "consol2",
+    "page": 21,
+    "crop": "crops/f8b574c131be91f4.png",
+    "crop_sha256": "f8b574c131be91f4696efb8628b42af97046946755b82a81e092790b22f77e15"
+   },
+   "lc2081": {
+    "source": "ne-2081",
+    "page": 18,
+    "crop": "crops/df647cf5136da2fa.png",
+    "crop_sha256": "df647cf5136da2fa3452d6ba1bf0bacdb9aa1327f92f9cd6ef921e7d7c8a34b5"
+   }
+  },
+  "F02": {
+   "finding": "F02",
+   "group": "G2",
+   "unit": "art:84",
+   "status": "open",
+   "ministry_words": "विशिष्टताका",
+   "law_commission_2081_words": "विशिष्टता",
+   "gazette": [
+    {
+     "issue": "22517",
+     "page": 47,
+     "bbox": [
+      0,
+      540,
+      1635,
+      940
+     ],
+     "how": "line",
+     "note": "Article 84(1)(a) of the base text. The words around the 2081 and Ministry place stand differently here (the base text predates the first amendment)",
+     "source_sha256": "20e5611f6b77a06272554d46b6958f8c0caea5df00392831480982bd648170a4",
+     "crop": "crops/6758772e39178382.png",
+     "crop_sha256": "6758772e39178382929dec918de5b53ebd044e931376d3a8de02f115e7e7935b"
+    }
+   ],
+   "ministry": {
+    "source": "consol2",
+    "page": 50,
+    "crop": "crops/f2d2ac6677a55d53.png",
+    "crop_sha256": "f2d2ac6677a55d53144941b3508f20471c10d97fa2c6a810a49ef3904eabd5d2"
+   },
+   "lc2081": {
+    "source": "ne-2081",
+    "page": 42,
+    "crop": "crops/93c44fac7ed6395d.png",
+    "crop_sha256": "93c44fac7ed6395d95a9119bcb4b57f326caedf8e47f8f60e2b174ff01924be0"
+   }
+  },
+  "F03": {
+   "finding": "F03",
+   "group": "G3",
+   "unit": "art:242",
+   "status": "open",
+   "ministry_words": "तर",
+   "law_commission_2081_words": "र",
+   "gazette": [
+    {
+     "issue": "22517",
+     "page": 125,
+     "bbox": [
+      0,
+      890,
+      1448,
+      1100
+     ],
+     "how": "line",
+     "note": "Article 242 proviso beginning 'तर चरम आर्थिक विश्रृंखला'",
+     "source_sha256": "782bfed3537b6980a63b8f128159478890ba1174aab8cd67997c58f297a98560",
+     "crop": "crops/922a708549e87bac.png",
+     "crop_sha256": "922a708549e87bac0dfdc0ed00447f3169c6831576765628fd381c27c29f8515"
+    }
+   ],
+   "ministry": {
+    "source": "consol2",
+    "page": 141,
+    "crop": "crops/ac176cde75de8672.png",
+    "crop_sha256": "ac176cde75de8672ebf3819540ed7af0107098104fe9ef68eb7df66ed6398ca9"
+   },
+   "lc2081": {
+    "source": "ne-2081",
+    "page": 119,
+    "crop": "crops/79b6185d72806211.png",
+    "crop_sha256": "79b6185d72806211ab55bc36a648a06401a9ff22e9e1e3e39fd1da182d887458"
+   }
+  },
+  "F04": {
+   "finding": "F04",
+   "group": "G4",
+   "unit": "art:286",
+   "status": "open",
+   "ministry_words": "आयोगबाट",
+   "law_commission_2081_words": "आयोगले",
+   "gazette": [
+    {
+     "issue": "22517",
+     "page": 159,
+     "bbox": [
+      0,
+      1280,
+      1595,
+      1840
+     ],
+     "how": "line",
+     "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
+     "crop": "crops/02ec73478dd53acb.png",
+     "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
+    }
+   ],
+   "ministry": {
+    "source": "consol2",
+    "page": 182,
+    "crop": "crops/6ede9f793adb60b0.png",
+    "crop_sha256": "6ede9f793adb60b032af8860af35b7b6186b0c99611ffeab6cfcfd81ab98797e"
+   },
+   "lc2081": {
+    "source": "ne-2081",
+    "page": 153,
+    "crop": "crops/87eb8ce36238622d.png",
+    "crop_sha256": "87eb8ce36238622d193b508a60b38b410e6a4549cc4913ff0ad7dcee0e916963"
+   }
+  },
+  "F05": {
+   "finding": "F05",
+   "group": "G4",
+   "unit": "art:286",
+   "status": "open",
+   "ministry_words": "धारा",
+   "law_commission_2081_words": "जनसंख्या",
+   "gazette": [
+    {
+     "issue": "22517",
+     "page": 159,
+     "bbox": [
+      0,
+      1280,
+      1595,
+      1840
+     ],
+     "how": "line",
+     "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
+     "crop": "crops/02ec73478dd53acb.png",
+     "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
+    }
+   ],
+   "ministry": {
+    "source": "consol2",
+    "page": 182,
+    "crop": "crops/5c1fdb08f76c8200.png",
+    "crop_sha256": "5c1fdb08f76c820097f0b5be6d65bd80390a03866f22e64e65284ca538589c43"
+   },
+   "lc2081": {
+    "source": "ne-2081",
+    "page": 153,
+    "crop": "crops/4a142a42b77ce80d.png",
+    "crop_sha256": "4a142a42b77ce80d0e4ac2f9c4ee8d5c3aba233fb2bf9ccec8397aa471ac01d1"
+   }
+  },
+  "F06": {
+   "finding": "F06",
+   "group": "G4",
+   "unit": "art:286",
+   "status": "open",
+   "ministry_words": "८४",
+   "law_commission_2081_words": "र",
+   "gazette": [
+    {
+     "issue": "22517",
+     "page": 159,
+     "bbox": [
+      0,
+      1280,
+      1595,
+      1840
+     ],
+     "how": "line",
+     "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
+     "crop": "crops/02ec73478dd53acb.png",
+     "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
+    }
+   ],
+   "ministry": {
+    "source": "consol2",
+    "page": 182,
+    "crop": "crops/5c1fdb08f76c8200.png",
+    "crop_sha256": "5c1fdb08f76c820097f0b5be6d65bd80390a03866f22e64e65284ca538589c43"
+   },
+   "lc2081": {
+    "source": "ne-2081",
+    "page": 153,
+    "crop": "crops/4a142a42b77ce80d.png",
+    "crop_sha256": "4a142a42b77ce80d0e4ac2f9c4ee8d5c3aba233fb2bf9ccec8397aa471ac01d1"
+   }
+  },
+  "F07": {
+   "finding": "F07",
+   "group": "G4",
+   "unit": "art:286",
+   "status": "open",
+   "ministry_words": "को",
+   "law_commission_2081_words": "भूगोललाई",
+   "gazette": [
+    {
+     "issue": "22517",
+     "page": 159,
+     "bbox": [
+      0,
+      1280,
+      1595,
+      1840
+     ],
+     "how": "line",
+     "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
+     "crop": "crops/02ec73478dd53acb.png",
+     "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
+    }
+   ],
+   "ministry": {
+    "source": "consol2",
+    "page": 182,
+    "crop": "crops/5c1fdb08f76c8200.png",
+    "crop_sha256": "5c1fdb08f76c820097f0b5be6d65bd80390a03866f22e64e65284ca538589c43"
+   },
+   "lc2081": {
+    "source": "ne-2081",
+    "page": 153,
+    "crop": "crops/31a9bfe9902cb48f.png",
+    "crop_sha256": "31a9bfe9902cb48f93f4dee8eb930c3ade30a6c6d854d9f97976d559b3b04942"
+   }
+  },
+  "F08": {
+   "finding": "F08",
+   "group": "G4",
+   "unit": "art:286",
+   "status": "open",
+   "ministry_words": "उपधारा",
+   "law_commission_2081_words": "प्रतिनिधित्वको",
+   "gazette": [
+    {
+     "issue": "22517",
+     "page": 159,
+     "bbox": [
+      0,
+      1280,
+      1595,
+      1840
+     ],
+     "how": "line",
+     "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
+     "crop": "crops/02ec73478dd53acb.png",
+     "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
+    }
+   ],
+   "ministry": {
+    "source": "consol2",
+    "page": 182,
+    "crop": "crops/5c1fdb08f76c8200.png",
+    "crop_sha256": "5c1fdb08f76c820097f0b5be6d65bd80390a03866f22e64e65284ca538589c43"
+   },
+   "lc2081": {
+    "source": "ne-2081",
+    "page": 153,
+    "crop": "crops/31a9bfe9902cb48f.png",
+    "crop_sha256": "31a9bfe9902cb48f93f4dee8eb930c3ade30a6c6d854d9f97976d559b3b04942"
+   }
+  },
+  "F09": {
+   "finding": "F09",
+   "group": "G4",
+   "unit": "art:286",
+   "status": "open",
+   "ministry_words": "(१)",
+   "law_commission_2081_words": "आधार",
+   "gazette": [
+    {
+     "issue": "22517",
+     "page": 159,
+     "bbox": [
+      0,
+      1280,
+      1595,
+      1840
+     ],
+     "how": "line",
+     "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
+     "crop": "crops/02ec73478dd53acb.png",
+     "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
+    }
+   ],
+   "ministry": {
+    "source": "consol2",
+    "page": 182,
+    "crop": "crops/5c1fdb08f76c8200.png",
+    "crop_sha256": "5c1fdb08f76c820097f0b5be6d65bd80390a03866f22e64e65284ca538589c43"
+   },
+   "lc2081": {
+    "source": "ne-2081",
+    "page": 153,
+    "crop": "crops/31a9bfe9902cb48f.png",
+    "crop_sha256": "31a9bfe9902cb48f93f4dee8eb930c3ade30a6c6d854d9f97976d559b3b04942"
+   }
+  },
+  "F10": {
+   "finding": "F10",
+   "group": "G4",
+   "unit": "art:286",
+   "status": "open",
+   "ministry_words": "को",
+   "law_commission_2081_words": "मानी देहाय बमोजिम गर्नेछः– (क) मुख्य रुपमा जनसंख्यालाई आधार मानी जनसंख्या र सदस्य संख्याको अनुपात यथासम्भव सम्मान हुने गरी, (ख)",
+   "gazette": [
+    {
+     "issue": "22517",
+     "page": 159,
+     "bbox": [
+      0,
+      1280,
+      1595,
+      1840
+     ],
+     "how": "line",
+     "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
+     "crop": "crops/02ec73478dd53acb.png",
+     "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
+    }
+   ],
+   "ministry": {
+    "source": "consol2",
+    "page": 182,
+    "crop": "crops/5c1fdb08f76c8200.png",
+    "crop_sha256": "5c1fdb08f76c820097f0b5be6d65bd80390a03866f22e64e65284ca538589c43"
+   },
+   "lc2081": {
+    "source": "ne-2081",
+    "page": null,
+    "note": "passage not found by the locator; no crop"
+   }
+  },
+  "F11": {
+   "finding": "F11",
+   "group": "G4",
+   "unit": "art:286",
+   "status": "open",
+   "ministry_words": "को अधीनमा रही प्रतिनिधित्वको लागि जनसंख्यालाई मुख्य र भूगोललाई दोस्रो आधार मानी संघीय कानून ",
+   "law_commission_2081_words": "",
+   "gazette": [
+    {
+     "issue": "22517",
+     "page": 159,
+     "bbox": [
+      0,
+      1280,
+      1595,
+      1840
+     ],
+     "how": "line",
+     "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
+     "crop": "crops/02ec73478dd53acb.png",
+     "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
+    }
+   ],
+   "ministry": {
+    "source": "consol2",
+    "page": 182,
+    "crop": "crops/2a2b3e5bd7689706.png",
+    "crop_sha256": "2a2b3e5bd7689706cea99cb3a5edab0801f49822f3d31f661ee2c1fcdb5774b9"
+   },
+   "lc2081": {
+    "source": "ne-2081",
+    "page": 154,
+    "crop": "crops/3a639c8dc7e0dff6.png",
+    "crop_sha256": "3a639c8dc7e0dff6f4dd37c1d8a22683ab61dc9d11b4856099ea84fa90e3afcb"
+   }
+  },
+  "F12": {
+   "finding": "F12",
+   "group": "G4",
+   "unit": "art:286",
+   "status": "open",
+   "ministry_words": " प्रदेशमा",
+   "law_commission_2081_words": "",
+   "gazette": [
+    {
+     "issue": "22517",
+     "page": 159,
+     "bbox": [
+      0,
+      1280,
+      1595,
+      1840
+     ],
+     "how": "line",
+     "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
+     "crop": "crops/02ec73478dd53acb.png",
+     "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
+    }
+   ],
+   "ministry": {
+    "source": "consol2",
+    "page": 182,
+    "crop": "crops/862384de6773ad70.png",
+    "crop_sha256": "862384de6773ad7040f12bd4258347c2695d26e1c353d38e52f7ca3b676d9edb"
+   },
+   "lc2081": {
+    "source": "ne-2081",
+    "page": 153,
+    "crop": "crops/c4074b2cbe83b9d4.png",
+    "crop_sha256": "c4074b2cbe83b9d41e36bd09fba47c73b0d2fc56fb3eb04a1c9b3d9303279206"
+   }
+  },
+  "F13": {
+   "finding": "F13",
+   "group": "G4",
+   "unit": "art:286",
+   "status": "open",
+   "ministry_words": "गरिनेछ",
+   "law_commission_2081_words": "गर्दा",
+   "gazette": [
+    {
+     "issue": "22517",
+     "page": 159,
+     "bbox": [
+      0,
+      1280,
+      1595,
+      1840
+     ],
+     "how": "line",
+     "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
+     "crop": "crops/02ec73478dd53acb.png",
+     "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
+    }
+   ],
+   "ministry": {
+    "source": "consol2",
+    "page": 182,
+    "crop": "crops/a29c4269fa7e7648.png",
+    "crop_sha256": "a29c4269fa7e7648cd7b83b2abca6c929b6caae94d746949100dfa298f9c11be"
+   },
+   "lc2081": {
+    "source": "ne-2081",
+    "page": 153,
+    "crop": "crops/4a142a42b77ce80d.png",
+    "crop_sha256": "4a142a42b77ce80d0e4ac2f9c4ee8d5c3aba233fb2bf9ccec8397aa471ac01d1"
+   }
+  },
+  "F14": {
+   "finding": "F14",
+   "group": "G4",
+   "unit": "art:286",
+   "status": "open",
+   "ministry_words": "र",
+   "law_commission_2081_words": "यो",
+   "gazette": [
+    {
+     "issue": "22517",
+     "page": 159,
+     "bbox": [
+      0,
+      1280,
+      1595,
+      1840
+     ],
+     "how": "line",
+     "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
+     "crop": "crops/02ec73478dd53acb.png",
+     "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
+    }
+   ],
+   "ministry": {
+    "source": "consol2",
+    "page": 182,
+    "crop": "crops/a29c4269fa7e7648.png",
+    "crop_sha256": "a29c4269fa7e7648cd7b83b2abca6c929b6caae94d746949100dfa298f9c11be"
+   },
+   "lc2081": {
+    "source": "ne-2081",
+    "page": 154,
+    "crop": "crops/3a639c8dc7e0dff6.png",
+    "crop_sha256": "3a639c8dc7e0dff6f4dd37c1d8a22683ab61dc9d11b4856099ea84fa90e3afcb"
+   }
+  },
+  "F15": {
+   "finding": "F15",
+   "group": "G4",
+   "unit": "art:286",
+   "status": "open",
+   "ministry_words": "प्रदेशभित्र",
+   "law_commission_2081_words": "संविधान प्रारम्भ हुँदाका बखत कायम",
+   "gazette": [
+    {
+     "issue": "22517",
+     "page": 159,
+     "bbox": [
+      0,
+      1280,
+      1595,
+      1840
+     ],
+     "how": "line",
+     "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
+     "crop": "crops/02ec73478dd53acb.png",
+     "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
+    }
+   ],
+   "ministry": {
+    "source": "consol2",
+    "page": 182,
+    "crop": "crops/0dd79fa614c743e1.png",
+    "crop_sha256": "0dd79fa614c743e1fc645884485ce324700a9515dd18984ae5949b35f7868dab"
+   },
+   "lc2081": {
+    "source": "ne-2081",
+    "page": 154,
+    "crop": "crops/a2effb0435bed00e.png",
+    "crop_sha256": "a2effb0435bed00ebe1986d9e5fbacd66f1f84da351e7201e29e2af343dfea4a"
+   }
+  },
+  "F16": {
+   "finding": "F16",
+   "group": "G4",
+   "unit": "art:286",
+   "status": "open",
+   "ministry_words": " प्रत्येक",
+   "law_commission_2081_words": "",
+   "gazette": [
+    {
+     "issue": "22517",
+     "page": 159,
+     "bbox": [
+      0,
+      1280,
+      1595,
+      1840
+     ],
+     "how": "line",
+     "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
+     "crop": "crops/02ec73478dd53acb.png",
+     "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
+    }
+   ],
+   "ministry": {
+    "source": "consol2",
+    "page": 182,
+    "crop": "crops/0dd79fa614c743e1.png",
+    "crop_sha256": "0dd79fa614c743e1fc645884485ce324700a9515dd18984ae5949b35f7868dab"
+   },
+   "lc2081": {
+    "source": "ne-2081",
+    "page": 154,
+    "crop": "crops/6c8a0a1454d41c95.png",
+    "crop_sha256": "6c8a0a1454d41c958f50ad253684ed4f8cd3048be7a31481b4a3e579e7ed3677"
+   }
+  },
+  "F17": {
+   "finding": "F17",
+   "group": "G4",
+   "unit": "art:286",
+   "status": "open",
+   "ministry_words": " छन् ",
+   "law_commission_2081_words": " गरी ",
+   "gazette": [
+    {
+     "issue": "22517",
+     "page": 159,
+     "bbox": [
+      0,
+      1280,
+      1595,
+      1840
+     ],
+     "how": "line",
+     "note": "Article 286(5) and (6) of the base text. The base text of this article predates the first amendment; its words stand differently",
+     "source_sha256": "463bc2db80e5b5a4707b69d46a7b1cc3655e7ed923dd4de7c32b837adb7d042d",
+     "crop": "crops/02ec73478dd53acb.png",
+     "crop_sha256": "02ec73478dd53acbe99bec3dad35f5173e2b3b7763607e56531a7ea099af402b"
+    }
+   ],
+   "ministry": {
+    "source": "consol2",
+    "page": 182,
+    "crop": "crops/8fd89c271f817e4a.png",
+    "crop_sha256": "8fd89c271f817e4a873e74546eaf8d370b5a7933baea9fa45eac484a998134b2"
+   },
+   "lc2081": {
+    "source": "ne-2081",
+    "page": 154,
+    "crop": "crops/2cb39e1d27e09fcf.png",
+    "crop_sha256": "2cb39e1d27e09fcf4a6b6236d9d62a52c88920d6202b7419462aa0fa78ce17b9"
+   }
+  },
+  "F18": {
+   "finding": "F18",
+   "group": "G5",
+   "unit": "art:297",
+   "status": "open",
+   "ministry_words": "अर्को",
+   "law_commission_2081_words": "अर्का",
+   "gazette": [
+    {
+     "issue": "22517",
+     "page": 166,
+     "bbox": [
+      0,
+      180,
+      1565,
+      380
+     ],
+     "how": "line",
+     "note": "Article 297, clause with 'निर्वाचक मण्डलबाट अर्को राष्ट्रपति वा उपराष्ट्रपति' (first of two such lines)",
+     "source_sha256": "709cc661e2784904b2a516b26d29a470b40c8edaa88cae0bde1bc356119f8bbb",
+     "crop": "crops/e4126afd90782742.png",
+     "crop_sha256": "e4126afd90782742ea5155158be5e38c8e737bc445cdf4f483ac793d2de382b4"
+    },
+    {
+     "issue": "22517",
+     "page": 166,
+     "bbox": [
+      0,
+      770,
+      1565,
+      900
+     ],
+     "how": "line",
+     "note": "Article 297, a second line with the same words; the pointer cannot say which one the finding means",
+     "source_sha256": "709cc661e2784904b2a516b26d29a470b40c8edaa88cae0bde1bc356119f8bbb",
+     "crop": "crops/f66977f2f24cd3eb.png",
+     "crop_sha256": "f66977f2f24cd3eb3811c647136fbbf5f7eced1142b99153ca83773ea4ced2a3"
+    }
+   ],
+   "ministry": {
+    "source": "consol2",
+    "page": 190,
+    "crop": "crops/97ec4da26e536559.png",
+    "crop_sha256": "97ec4da26e536559171beaf357b9609d4217a6a813e8cc7b7e89ceb94611c499"
+   },
+   "lc2081": {
+    "source": "ne-2081",
+    "page": 159,
+    "crop": "crops/bcf9fcc59fc8a627.png",
+    "crop_sha256": "bcf9fcc59fc8a627dca8a5a47b7917f8a03f14c693617dae33f7aeba12f7d007"
+   }
+  },
+  "F19": {
+   "finding": "F19",
+   "group": "G6",
+   "unit": "sch:6",
+   "status": "open",
+   "ministry_words": "प्रदेश",
+   "law_commission_2081_words": "प्रदेशको",
+   "gazette": [
+    {
+     "issue": "22517",
+     "page": 187,
+     "bbox": [
+      0,
+      520,
+      1544,
+      1000
+     ],
+     "how": "neighbour",
+     "note": "Schedule 6, top of the table (row 1). Rows not read by Tesseract; chosen from the heading and the first rows' position",
+     "source_sha256": "c4e2139986d5491f35c58a7cec6b7e4e00833a6019cdd40e9adea3624093d0fb",
+     "crop": "crops/7cc7afc63566cfa1.png",
+     "crop_sha256": "7cc7afc63566cfa15a6e63de9d063ba6829c6c214ddcb42d5dcaf92ea80e364c"
+    }
+   ],
+   "ministry": {
+    "source": "consol2",
+    "page": 212,
+    "crop": "crops/1ac062e969ad45f3.png",
+    "crop_sha256": "1ac062e969ad45f380518ecaa27d24e47cdcd1858e36cf624d659bd6ca47cee9"
+   },
+   "lc2081": {
+    "source": "ne-2081",
+    "page": 179,
+    "crop": "crops/76c3eccce8b457dd.png",
+    "crop_sha256": "76c3eccce8b457dd0995ef468dc89c775f003137c219a3398548473b89353d9e"
+   }
+  },
+  "F20": {
+   "finding": "F20",
+   "group": "G7",
+   "unit": "sch:6",
+   "status": "open",
+   "ministry_words": "यातायात,",
+   "law_commission_2081_words": "यातायात",
+   "gazette": [
+    {
+     "issue": "22517",
+     "page": 188,
+     "bbox": [
+      0,
+      900,
+      1537,
+      1400
+     ],
+     "how": "neighbour",
+     "note": "Schedule 6, rows around 20 and 21. Rows not read by Tesseract; chosen from the neighbouring line 'कृषि तथा पशु विकास ... व्यापार व्यवसाय, यातायात,'",
+     "source_sha256": "411426a721a6e886f1999a726b4fe53fec5b0757f4cf07baa206ad90068316a5",
+     "crop": "crops/a09aacedb98e813e.png",
+     "crop_sha256": "a09aacedb98e813ef348643a1de2d91f9ca33e9aaa1aa42d174c20d5a9c02282"
+    }
+   ],
+   "ministry": {
+    "source": "consol2",
+    "page": 213,
+    "crop": "crops/52c20879f722f7c5.png",
+    "crop_sha256": "52c20879f722f7c5676eba1db25c0e63767e47d361a72f1b547dd663b25d1797"
+   },
+   "lc2081": {
+    "source": "ne-2081",
+    "page": 179,
+    "crop": "crops/16ea498e2639075c.png",
+    "crop_sha256": "16ea498e2639075ce7d391c55dcb253ce7061826662491565c89dee6d453bc13"
+   }
+  }
+ },
+ "amendments": {
+  "amd1": {
+   "title": "First amendment",
+   "gazette_label": "Gazette Falgun 16 2072 (Extraordinary 24)",
+   "gazette": [
+    {
+     "issue": "22577",
+     "page": 1,
+     "source_sha256": "fa016acb8a23a8245d367b9a6bf2006734c8d91ed745771f9061a62d818d2642",
+     "crop": "crops/c7f68883efb8eef0.png",
+     "crop_sha256": "c7f68883efb8eef0ec8297b39ec134fda96cd9f523368b8082201a2c654c8007"
+    },
+    {
+     "issue": "22577",
+     "page": 2,
+     "source_sha256": "97fefc01e9a60008fef9e37a94d5b03aede01cdbf9741033c7cb6cf5e780549c",
+     "crop": "crops/07ec8d5d84ccd1a1.png",
+     "crop_sha256": "07ec8d5d84ccd1a1b50aa622dcd4a6712c901af2e42a3f01c6f4c2b014c22855"
+    }
+   ],
+   "ministry": [
+    {
+     "source": "amd1",
+     "page": 1,
+     "crop": "crops/64601b979d03354a.png",
+     "crop_sha256": "64601b979d03354aca04ad2208207520b87246676dffda93c6cd97a10d891a93",
+     "ministry_reading_glyph": "\n\n           नेपालको संविधान (पहिलो संशोधन), २०७२\nराजपत्रमा प्रकाशित मिति\n            २०७२।११।१६\nप्रस्तावनाः नेपालको संविधानलाई संशोधन गर्न वाञ्छनीय भएकोले,\nनेपालको संविधानको धारा २९६ को उपधारा (१) बमोजिमको व्यवस्थापिका–संसदले यो\nसंशोधन जारी गरेको छ ।\n१. संक्षिप्त नाम र प्रारम्भः (१) यस संशोधनको नाम “नेपालको संविधान (पहिलो संशोधन),\n२०७२” रहेको छ ।\n(२) यो संशोधन तुरुन्त प्रारम्भ हुनेछ ।\n२. नेपालको संविधानको धारा ४२ मा संशोधनः नेपालको संविधान (यस पछि “संविधान”\nभनिएको) को धारा ४२ को उपधारा (१) को सट्टा देहायको उपधारा (१) राखिएको छः–\n “(१) आर्थिक, सामाजिक वा शैक्षिक दृष्टिले पछाडि परेका महिला, दलित, आदिवासी\nजनजाती, मधेशी, थारु, मुस्लिम, पिछडावर्ग, अल्पसंख्यक, सीमान्तीकृत, अपाङ्गता भएका व्यक्ति,\nलैंङ्गिक तथा यौनिक अल्पसंख्यक, किसान, श्रमिक, उत्पीडित वा पिछडिएको क्षेत्रका नागरिक\nतथा आर्थिक रुपले विपन्न खस आर्यलाई समानुपातिक समावेशी सिद्धान्तका आधारमा\nराज्यका निकायमा सहभागिताको हक हुनेछ ।”\n३. संविधानको धारा ८४ मा संशोधनः संविधानको धारा ८४ को उपधारा (१) को खण्ड (क)\nमा रहेका “भूगोल र जनसंख्याको आधारमा” भन्ने शब्दहरुको सट्टा “जनसंख्या र भौगोलिक\nअनुकुलता तथा विशिष्टताका आधारमा” भन्ने शब्दहरु राखिएका छन् ।\n४. संविधानको धारा २८६ मा संशोधनः संविधानको धारा २८६ को,–\n (१)  उपधारा (५) को सट्टा देहायको उपधारा (५) राखिएको छः–\n “(५) निर्वाचन क्षेत्र निर्धारण आयोगबाट यस धारा बमोजिम निर्वाचन क्षेत्र\nनिर्धारण गर्दा धारा ८४ को उपधारा (१) को खण्ड (क) को अधीनमा रही\nप्रतिनिधित्वको लागि जनसंख्यालाई मुख्य र भूगोललाई दोस्रो आधार मानी संघीय\nकानून बमोजिम प्रदेशमा निर्वाचन क्षेत्र निर्धारण गरिनेछ र प्रदेशभित्र रहेका प्रत्येक\nजिल्लामा कम्तीमा एक निर्वाचन क्षेत्र रहनेछन् ।”\n(२)  उपधारा (६) मा रहेका “निर्वाचन क्षेत्र निर्धारण गर्दा” भन्ने शब्दहरु पछि “जनसंख्या र\nभौगोलिक अनुकुलता,” भन्ने शब्दहरु थपिएका छन् ।\n"
+    }
+   ]
+  },
+  "amd2": {
+   "title": "Second amendment",
+   "gazette_label": "Gazette Asar 4 2077 (Extraordinary 11)",
+   "gazette": [
+    {
+     "issue": "24111",
+     "page": 1,
+     "source_sha256": "00278ab2b60565bc6cdd6d2c54a4c9f8918180ac2efaec887fe91deb71534c9f",
+     "crop": "crops/ffbf4a0045e2f0a3.png",
+     "crop_sha256": "ffbf4a0045e2f0a311ad59ebbb3cdc1b14c55e8f67f399e5a1f2db0543ce83c8"
+    },
+    {
+     "issue": "24111",
+     "page": 2,
+     "source_sha256": "372c0afe84c15f8eb3b29afd4e1a4ea873becd8de38757e69662b059bc3d245f",
+     "crop": "crops/d40c9079a303623f.png",
+     "crop_sha256": "d40c9079a303623f77b301d6511d69cfa98274ebb8fff03caedc7e3bf74658ab"
+    },
+    {
+     "issue": "24111",
+     "page": 3,
+     "source_sha256": "4e56b8769c820e22a4acd3f9cb63949854e82cf7fa781e2edff361442881db91",
+     "crop": "crops/83c34e405367cf88.png",
+     "crop_sha256": "83c34e405367cf88bb71c664a0d0ee3209651108f6ccab1fa44f3f435e8b1d11"
+    }
+   ],
+   "ministry": [
+    {
+     "source": "amd2",
+     "page": 1,
+     "crop": "crops/418281e527af4bdc.png",
+     "crop_sha256": "418281e527af4bdca279be887c531bf1f884702d6961ccdb34cdd1b838eb35c9",
+     "ministry_reading_glyph": "\n\nनेपालको संविधान (दोस्रो संशोधन), २०७७\n         राजपत्रमा प्रकाशित मिति\n                   २०७७।०३।१८\nप्रस्तावनाः नेपालको संविधानलाई संशोधन गर्न वाञ्छनीय भएकोले,\n     संघीय संसदले यो संशोधन जारी गरेकोछ ।\n१. संक्षिप्त नाम र प्रारम्भः (१) यस संशोधनको नाम “नेपालको संविधान (दोस्रो संशोधन),\n२०७७” रहेको छ ।\n  (२) यो संशोधन तुरुन्त प्रारम्भ हुनेछ ।\n२. नेपालको संविधानको अनुसूची-३ मा संशोधनः नेपालको संविधानको धारा ९ को\nउपधारा (२) सँग सम्बन्धित अनुसूची-३ को सट्टा यसैसाथ संलग्न भए बमोजिमको\nअनुसूची-३ राखिएको छ ।\n"
+    },
+    {
+     "source": "amd2",
+     "page": 2,
+     "crop": "crops/f1170b1477e2c8cb.png",
+     "crop_sha256": "f1170b1477e2c8cb48235fcfed6ab8c455a799e4f41a043b37c1e2f84cd8cb79",
+     "ministry_reading_glyph": "\n\n“अनुसूची-३\n(धारा ९ को उपधारा (२) सँग सम्बन्धित)\nनेपालको निशान छाप\nद्रष्टव्यः यो निशान छाप आवश्यकता अनुसार ठूलो वा सानो आकारको बनाउन\nसकिनेछ । त्यसमा नेपाल सरकारबाट निर्धारित रंगको प्रयोग हुनेछ ।‘\n\n"
+    }
+   ]
+  }
+ }
+}

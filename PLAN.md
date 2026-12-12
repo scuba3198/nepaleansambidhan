@@ -147,6 +147,12 @@ Gate: `lake build` green, `Audit.lean` shows no `sorry`, no `native_decide`, no 
 - The Gazette scans are page images and are not yet read. Tesseract is used only to point at which Gazette page holds a passage. It is never evidence. A human reads the crops.
 
 
+**Gazette comparison pages (2026-12-12).** `docs/gazette-review/` (index.html) puts three printings side by side for each of the 20 open findings: Gazette base text (Wayback page scan, `sources/wayback/22517`), the Ministry consolidated copy, and the 2081 text. It also shows Gazette issues 22577 and 24111 against the Ministry amendment copies. Built by `tools/gazette_review.py`; crop addresses and hashes in `data/gazette_review.json`. Tesseract only pointed at pages (`tools/gazette_find.py`): Art 42 p20, Art 84 p47, Art 242 p125, Art 286 p159, Art 297 p165-166, Schedule 6 p187-188 (table rows chosen by neighbouring lines, flagged `neighbour`).
+- All 43 distinct images were read twice, **agent-read, not human-verified**: by the main agent and by one fresh blind subagent (neutral file names, no labels, no first reading). `data/gazette_readings.json`: 32 agree, 11 left open (unreadable marks, or the two readings differ). No finding status was changed and nothing rules which wording is right.
+- Places not found or wrong: F10 has no 2081 crop (locator found no page). The 2081 crop for F12 shows the Article 286 heading, not the clause. In the base text Articles 84 and 286 stand in other words than in either later printing (they predate the first amendment). F18 has two Gazette lines with the same words and the pointer cannot say which is meant. In the 22577 and 24111 comparison, the two readers disagree on `अर्का`/`अर्को` in the 2081 crop for F18, so that one is open.
+- Agent-read only: the Gazette second amendment pages print `मिति २०७७।०३।०४` in the header and `प्रमाणीकरण मिति: २०७७।३।४`; the first amendment prints `प्रमाणीकरण मिति: २०७२।११।१६`. A person should check these on the images before they are used.
+
+
 ### Phase 3: bill language and tests
 Work: adapt `Lang/Bill`, `Test`, `Lint`. Keep the keywords as the reference has them, with Nepali quoted text; decide in this phase whether Nepali keywords are worth the parser cost. Write 5 to 10 example bills and 10 or so tests (for example, rights that article 273 emergency powers cannot suspend). Mutation tests from `Tests/Mutation.lean` ported.
 
