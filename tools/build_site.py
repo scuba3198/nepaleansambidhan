@@ -3,6 +3,7 @@
   _site/index.json                                     small: unit order, titles, parts, open findings, tests, sources (loaded first)
   _site/text.json                                      the 2081 text of every unit (what bills are written against)
   _site/history.json                                   the edits of every unit (base 2072 to 2081)
+  _site/fonts/                                        Noto Sans Devanagari subset (SIL OFL), woff2
   _site/review/                                        docs/gazette-review and docs/review-2081-vs-ministry.html, with the crops (linked, never preloaded)
 Usage: python tools/build_site.py [--out _site]"""
 import hashlib, json, pathlib, re, shutil, sys
@@ -71,6 +72,7 @@ def main():
     dump = lambda p, o: (out / p).write_text(json.dumps(o, ensure_ascii=False, separators=(",", ":")), encoding="utf8", newline="\n")
     dump("index.json", index); dump("text.json", text); dump("history.json", hist)
     for f in ("index.html", "app.js", "engine.js", "style.css", "favicon.svg"): shutil.copy(ROOT / "site" / f, out / f)
+    shutil.copytree(ROOT / "site/fonts", out / "fonts")
     rv = out / "review"
     shutil.copytree(ROOT / "docs/gazette-review", rv)
     shutil.copy(ROOT / "docs/review-2081-vs-ministry.html", rv / "ministry-vs-2081.html")

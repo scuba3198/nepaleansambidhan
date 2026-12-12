@@ -20,6 +20,9 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - run: |
+          pip install fonttools brotli
+          python3 tools/subset_font.py --check
       - run: python3 tools/build_site.py
       - run: node tools/test_site.mjs
       - uses: actions/upload-pages-artifact@v3

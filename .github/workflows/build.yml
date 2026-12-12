@@ -43,6 +43,10 @@ jobs:
         run: python3 tools/test_lean_reject.py
       - name: The browser's engine, Python and Lean agree
         run: node tools/agree.mjs
+      - name: The bundled font files are the recorded ones and cover every character of the site
+        run: |
+          pip install fonttools brotli
+          python3 tools/subset_font.py --check
       - name: The site builds, escapes what a reader types, stays light, and has no dead link
         run: |
           python3 tools/build_site.py

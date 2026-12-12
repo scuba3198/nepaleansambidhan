@@ -108,15 +108,15 @@ for (const [f, s] of js) {
 const html = read('index.html'), css = read('style.css');
 ok(/Content-Security-Policy/.test(html) && /default-src 'none'/.test(html) && /script-src 'self'/.test(html) && !/unsafe-inline|unsafe-eval/.test(html), 'Content-Security-Policy forbids inline script, eval and any outside address');
 ok(!/<script(?![^>]*\bsrc=)/i.test(html) && !/\son[a-z]+\s*=/i.test(html) && !/\sstyle\s*=/i.test(html), 'index.html has no inline script, handler or style');
-ok(!/url\(|@import/.test(css), 'style.css loads nothing');
+ok(!/@import/.test(css) && [...css.matchAll(/url\(([^)]*)\)/g)].every((m) => /^fonts\/[A-Za-z.\-]+\.woff2$/.test(m[1])), 'style.css loads only the bundled fonts');
 const urls = [...(html + css + js.map((x) => x[1]).join('\n')).matchAll(/https?:\/\/[^\s"'<>)`]+/g)].map((m) => m[0]).filter((u) => !/^https:\/\/github\.com\/Kuberwastaken\/leanvidhan$/.test(u));
 ok(urls.length === 0, `no outside address except the Leanvidhan credit${urls.length ? ': ' + urls.join(' ') : ''}`);
 
 // ---- 3. weight ----
 const gz = (f) => gzipSync(readFileSync(path.join(DIR, f)), { level: 9 }).length;
-const first = ['index.html', 'style.css', 'app.js', 'engine.js', 'index.json'].map(gz).reduce((a, b) => a + b, 0);
-console.log(`      first load (html, css, js, index.json), gzip: ${first} bytes; text.json ${gz('text.json')}; history.json ${gz('history.json')}`);
-ok(first < 40 * 1024, `first load is under 40 KiB gzipped (${(first / 1024).toFixed(1)} KiB)`);
+const first = ['index.html', 'style.css', 'app.js', 'engine.js', 'index.json', 'fonts/NotoSansDevanagari-Regular.subset.woff2'].map(gz).reduce((a, b) => a + b, 0);
+console.log(`      first load (html, css, js, index.json, Regular font), gzip: ${first} bytes; text.json ${gz('text.json')}; history.json ${gz('history.json')}`);
+ok(first < 80 * 1024, `first load is under 80 KiB gzipped (${(first / 1024).toFixed(1)} KiB)`);
 ok(gz('text.json') < 320 * 1024, `the whole text is under 320 KiB gzipped (${(gz('text.json') / 1024).toFixed(1)} KiB)`);
 
 // ---- 4. links ----

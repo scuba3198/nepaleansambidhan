@@ -2082,5 +2082,48 @@
    "glyph_sha256": "11a61d30f25bbe90d2c470e27b9b682af1c7e13693acc199aea89260db042513",
    "tesseract_sha256": "ee835ed2b3dc6b79f480a5d952b3aa392aff45f0bc9f910185d3a7a8a75efd15"
   }
+ },
+ "fonts": {
+  "noto-sans-devanagari": {
+   "title": "Noto Sans Devanagari v2.007, SIL Open Font License 1.1, Copyright 2022 The Noto Project Authors",
+   "project": "https://github.com/notofonts/devanagari",
+   "address": "https://github.com/notofonts/devanagari/releases/download/NotoSansDevanagari-v2.007/NotoSansDevanagari-v2.007.zip",
+   "sha256": "820c7da45b1e63562cb41c0a8cac5d9a4202312043a3a040ed1325857ef469b1",
+   "bytes": 18449254,
+   "fetch": "curl, certificate verification ON (ssl_verify_result 0), HTTP 200, 2026-12-12; the release asset of the official notofonts/devanagari repository. Not committed (tools-cache/).",
+   "files": {
+    "NotoSansDevanagari-Regular.ttf": {
+     "path_in_zip": "NotoSansDevanagari/full/ttf/NotoSansDevanagari-Regular.ttf",
+     "sha256": "573e525d9f4923d34645fe752475419f45f8dec5a8e43f3e83c5c5f43d1f2ff9"
+    },
+    "NotoSansDevanagari-Bold.ttf": {
+     "path_in_zip": "NotoSansDevanagari/full/ttf/NotoSansDevanagari-Bold.ttf",
+     "sha256": "6caddbb6add29ac171bc243181647fe427f4a7ed35c47cad42e3f79b37305373"
+    },
+    "OFL.txt": {
+     "path_in_zip": "OFL.txt",
+     "sha256": "a216f6f8d85c7228093e0ee5e258d9d377e6671f68acb4db1930b29583d0f331"
+    }
+   },
+   "subsets": {
+    "NotoSansDevanagari-Regular.subset.woff2": {
+     "sha256": "a7e144f93828a08f62446ab43d9920f58e254635fe5e0203b72e0245ec5887dc",
+     "bytes": 32344,
+     "characters": 179,
+     "not_in_the_font": [
+      "→"
+     ]
+    },
+    "NotoSansDevanagari-Bold.subset.woff2": {
+     "sha256": "e5b8e2c632b377483ca0fd48503a50a3c487e2910ad5331a57753a1b36f61d21",
+     "bytes": 33660,
+     "characters": 179,
+     "not_in_the_font": [
+      "→"
+     ]
+    }
+   },
+   "how": "python tools/subset_font.py (fonttools, all layout features kept, hinting dropped, woff2); the woff2 files in site/fonts/ are committed and checked in CI by --check"
+  }
  }
 }
