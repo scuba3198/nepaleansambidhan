@@ -16,7 +16,7 @@ const ok = (c, m) => { if (!c) { bad++; console.log('FAIL  ' + m); } else consol
 const read = (f) => readFileSync(path.join(DIR, f), 'utf8');
 
 // ---- 1. a stand-in DOM ----
-const TAGS = new Set(['a', 'b', 'button', 'code', 'del', 'details', 'div', 'h1', 'h2', 'h3', 'h', 'header', 'ins', 'input', 'label', 'li', 'main', 'mark', 'nav', 'option', 'p', 'pre', 'section', 'select', 'span', 'summary', 'table', 'tbody', 'td', 'textarea', 'th', 'thead', 'tr', 'ul']);
+const TAGS = new Set(['a', 'b', 'button', 'canvas', 'code', 'del', 'details', 'div', 'h1', 'h2', 'h3', 'h', 'header', 'ins', 'input', 'label', 'li', 'main', 'mark', 'nav', 'option', 'p', 'pre', 'section', 'select', 'span', 'summary', 'table', 'tbody', 'td', 'textarea', 'th', 'thead', 'tr', 'ul']);
 class Txt { constructor(d) { this.nodeType = 3; this.data = d; } }
 class El {
   constructor(tag) { this.nodeType = 1; this.tagName = tag; this.attrs = {}; this.childNodes = []; this.listeners = {}; this.value = ''; }
@@ -41,7 +41,7 @@ const find = (el, tag) => { let r = null; walk(el, (e) => { if (!r && e.tagName 
 globalThis.__NO_AUTOSTART__ = true;
 const { createApp } = await import(pathToFileURL(path.resolve('site/app.js')).href);
 const main = new El('main');
-const files = { 'index.json': read('index.json'), 'text.json': read('text.json'), 'history.json': read('history.json') };
+const files = { 'index.json': read('index.json'), 'text.json': read('text.json'), 'history.json': read('history.json'), 'map.json': read('map.json') };
 let fetches = [];
 const app = createApp(doc, { main, fetch: async (u) => { fetches.push(u); if (!(u in files)) return { ok: false, status: 404 }; return { ok: true, status: 200, json: async () => JSON.parse(files[u]) }; }, afterShow: () => {} });
 
@@ -95,11 +95,22 @@ ok(fetches.every((u) => /^[a-z]+\.json$/.test(u)), `the page only asks for its o
 let n = 0; const ix = JSON.parse(files['index.json']);
 for (const id of ix.order) { await app.route('#/u/' + id); n++; if (!main.textContent.length) { ok(false, `unit ${id} is empty`); break; } }
 for (const p of ix.parts) await app.route('#/part/' + p.n);
-for (const r of ['#/', '#/findings', '#/sources', '#/part/schedules']) { await app.route(r); audit(r, []); }
+for (const r of ['#/', '#/?d=' + encodeURIComponent(XSS[0]), '#/findings', '#/sources', '#/part/schedules']) { await app.route(r); audit(r, []); }
 ok(n === 318, `all ${n} units render`);
 
+// ---- the home page drawings: what they draw is the data ----
+{ const hero = await import(pathToFileURL(path.resolve('site/hero.js')).href), mp = JSON.parse(files['map.json']), M = hero.model(ix, mp);
+  ok(M.units.length === 318 && M.units.every((u, i) => u.id === ix.order[i] && u.len === mp.len[i] && u.len > 0), 'the drawing has one record per unit, in document order, with the length of its text');
+  ok(JSON.stringify(M.units.filter((u) => u.amd).map((u) => u.id)) === JSON.stringify(mp.amd) && M.units.filter((u) => u.finds.length).length === new Set(ix.findings.map((f) => f.unit)).size && M.units.reduce((a, u) => a + u.finds.length, 0) === ix.findings.length, 'amended units and every open finding are marked on the units they belong to');
+  const T = hero.layoutMap(M.units, 1000, 600), area = (r) => r.w * r.h, k = 1000 * 600 / M.units.reduce((a, u) => a + u.len, 0);
+  ok(T.length === 318 && T.every((r) => Math.abs(area(r) - r.u.len * k) < 1e-6 * 1000 * 600), 'map: the area of every tile is the length of its text, exactly');
+  ok(T.every((r) => r.x >= -1e-9 && r.y >= -1e-9 && r.x + r.w <= 1000 + 1e-6 && r.y + r.h <= 600 + 1e-6), 'map: every tile is inside the picture');
+  await app.route('#/'); const th = main.textContent;
+  ok(th.includes('agent-read, not human-verified') && th.includes('open F01') && th.includes('amended'), 'home: the open findings still read as open and agent-read; amended units are named');
+}
+
 // ---- 2. static rules ----
-const js = ['app.js', 'engine.js'].map((f) => [f, read(f)]);
+const js = ['app.js', 'engine.js', 'hero.js'].map((f) => [f, read(f)]);
 for (const [f, s] of js) {
   for (const bad_ of ['innerHTML', 'outerHTML', 'insertAdjacentHTML', 'document.write', 'eval(', 'new Function', 'importScripts', 'XMLHttpRequest', 'WebSocket', 'sendBeacon', 'localStorage', 'document.cookie'])
     ok(!s.replace(/\/\/.*$/gm, '').includes(bad_), `${f} does not use ${bad_}`);
@@ -114,9 +125,10 @@ ok(urls.length === 0, `no outside address except the Leanvidhan credit${urls.len
 
 // ---- 3. weight ----
 const gz = (f) => gzipSync(readFileSync(path.join(DIR, f)), { level: 9 }).length;
-const first = ['index.html', 'style.css', 'app.js', 'engine.js', 'index.json', 'fonts/NotoSansDevanagari-Regular.subset.woff2'].map(gz).reduce((a, b) => a + b, 0);
-console.log(`      first load (html, css, js, index.json, Regular font), gzip: ${first} bytes; text.json ${gz('text.json')}; history.json ${gz('history.json')}`);
-ok(first < 80 * 1024, `first load is under 80 KiB gzipped (${(first / 1024).toFixed(1)} KiB)`);
+const home = ['index.html', 'style.css', 'app.js', 'engine.js', 'hero.js', 'index.json', 'map.json', 'fonts/NotoSansDevanagari-Regular.subset.woff2', 'fonts/NotoSansDevanagari-Bold.subset.woff2'];
+const first = home.map(gz).reduce((a, b) => a + b, 0), firstRaw = home.map((f) => statSync(path.join(DIR, f)).size).reduce((a, b) => a + b, 0);
+console.log(`      first load of the home page (html, css, js, index.json, map.json, both fonts): ${first} bytes gzip, ${firstRaw} bytes raw; text.json ${gz('text.json')}; history.json ${gz('history.json')}`);
+ok(first < 150 * 1024, `first load is under 150 KiB gzipped (${(first / 1024).toFixed(1)} KiB; ${(firstRaw / 1024).toFixed(1)} KiB raw, fonts are already compressed)`);
 ok(gz('text.json') < 320 * 1024, `the whole text is under 320 KiB gzipped (${(gz('text.json') / 1024).toFixed(1)} KiB)`);
 
 // ---- 4. links ----

@@ -41,10 +41,12 @@ const bsDay = (d) => `${String(d).slice(0, 4)}-${String(d).slice(4, 6)}-${String
 export function createApp(doc, env) {
   const h = makeH(doc);
   const main = env.main;
-  const S = { index: null, indexP: null, text: null, textP: null, hist: null, law: null };
+  const S = { index: null, indexP: null, text: null, textP: null, hist: null, law: null, map: null, mapP: null };
+  let view = 0, stopHero = () => {}; // view: counts the pages drawn, so a late drawing can tell it is stale
   const getJson = async (name) => { const r = await env.fetch(name); if (!r.ok) throw new Error(`${name}: ${r.status}`); return r.json(); };
   const ensureIndex = () => (S.indexP ??= getJson('index.json').then((x) => (S.index = x), (e) => { S.indexP = null; throw e; }));
   const loadText = () => (S.textP ??= ensureIndex().then(() => getJson('text.json')).then((t) => { S.text = t; S.law = newLaw({ text: t, order: S.index.order, groups: S.index.groups, tests: S.index.tests }); return t; }, (e) => { S.textP = null; throw e; }));
+  const ensureMap = () => (S.mapP ??= getJson('map.json').then((x) => (S.map = x), (e) => { S.mapP = null; throw e; }));
   const loadHist = () => (S.hist ? Promise.resolve(S.hist) : getJson('history.json').then((x) => (S.hist = x)));
 
   const label = (id) => (id === 'preamble' ? 'प्रस्तावना' : id.startsWith('art:') ? `धारा ${nd(id.slice(4))}` : `अनुसूची ${nd(id.slice(4))}`);
@@ -52,19 +54,51 @@ export function createApp(doc, env) {
   const link = (id) => h('a', { href: `#/u/${id}` }, labelEn(id));
 
   function show(title, ...kids) {
-    const t = h('h1', { tabindex: '-1' }, title);
+    stopHero(); view++;
+    const t = h('h1', { tabindex: '-1', lang: /^[\u0900-\u097F\s]+$/.test(title) ? 'ne' : null }, title);
     main.replaceChildren(t, ...kids.flat(Infinity).filter((k) => k !== null && k !== undefined && k !== false));
     doc.title = title === 'नेपालको संविधान' ? title : `${title} · नेपालको संविधान`;
+    if (env.setView) env.setView({ home: title === 'नेपालको संविधान' });
     env.afterShow(t);
   }
 
   // ---- reading ----
-  function home() {
+  async function home() {
+    let map = null; try { map = await ensureMap(); } catch { map = null; }
     const ix = S.index, byPart = new Map();
     for (const id of ix.order) if (id.startsWith('art:')) { const p = ix.meta[id].part; (byPart.get(p) ?? byPart.set(p, []).get(p)).push(id); }
+    const nArt = ix.order.filter((id) => id.startsWith('art:')).length, nFind = ix.findings.length, fUnits = [...new Set(ix.findings.map((f) => f.unit))];
+    const idsOf = (id) => ix.findings.filter((f) => f.unit === id).map((f) => f.id).join(', ');
+    const lit = map ? ix.order.filter((id) => map.amd.includes(id) || fUnits.includes(id)) : [];
+    const ne = (t) => h('span', { class: 'ne', lang: 'ne' }, t);
+    const caption = h('p', { class: 'cap' });
+    const describe = (u) => {
+      if (!u) return ['Point at a tile, or tap it, to read what it is. A tile is as large as its text.'];
+      const m = ix.meta[u.id], out = [h('b', null, `${labelEn(u.id)} · `), ne(m.title), ` · ${u.len} characters`];
+      if (u.amd) out.push(' · amended');
+      else if (u.diff) out.push(' · wording differs between printings');
+      if (u.finds.length) out.push(' · ', h('b', null, `open finding ${u.finds.join(', ')}`), ' (agent-read, not human-verified; not a proved error)');
+      out.push(' · ', h('a', { href: `#/u/${u.id}` }, `Open ${labelEn(u.id)}`));
+      return out;
+    };
+    caption.append(...describe(null).map((x) => (typeof x === 'string' ? doc.createTextNode(x) : x)));
+    const canvas = h('canvas', { class: 'viz', role: 'img', 'aria-label': map
+      ? `Map of all ${ix.order.length} units of the Constitution: each tile is as large as its text. ${map.amd.length} units changed by an amendment are gold; ${fUnits.length} units with open findings have a red ring. The same units are listed below the map.` : 'Not drawn' });
+    const legend = map && h('ul', { class: 'plain legend' },
+      h('li', null, h('span', { class: 'sw plain' }), 'Text of the 2081 printing'),
+      h('li', null, h('span', { class: 'sw diff' }), `${map.print.length} units whose wording differs between printings`),
+      h('li', null, h('span', { class: 'sw amd' }), `${map.amd.length} units changed by Amendment 1 or 2`),
+      h('li', null, h('span', { class: 'sw open' }), `${nFind} open findings in ${fUnits.length} units, agent-read, not human-verified`));
     show('नेपालको संविधान',
+      h('p', { class: 'lede' }, 'Every unit of the 2081 text as a tile, as large as its words. ', map ? `${map.amd.length} are lit gold where an amendment changed them. ${fUnits.length} carry a red ring: ${nFind} places that are still open.` : ''),
+      map ? h('div', { class: 'viz-wrap' }, canvas) : null,
+      map ? caption : null, legend,
+      lit.length ? h('section', { class: 'litbox' }, h('h2', null, 'What is lit'),
+        h('ul', { class: 'plain parts' }, lit.map((id) => h('li', null, h('a', { href: `#/u/${id}` }, h('span', { class: 'n ne', lang: 'ne' }, label(id)), ne(ix.meta[id].title),
+          h('span', { class: 'small' }, map.amd.includes(id) ? h('span', { class: 'chip amd' }, 'amended') : null, fUnits.includes(id) ? [h('span', { class: 'chip' }, `open ${idsOf(id)}`), h('span', { class: 'chip' }, 'agent-read')] : null)))))) : null,
       h('p', { class: 'muted' }, 'Constitution of Nepal, the Law Commission’s text of भाद्र २०८१ (September 2024), with 2072 base text and two amendments replayed as exact edits.'),
       h('div', { class: 'note' }, h('b', null, 'The Nepali text is the text proved in Lean. '), 'An English reading aid beside it has not been built yet. Every difference we found between printings is shown as an ', h('a', { href: '#/findings' }, 'open finding'), ', never as a proved error.'),
+      h('h2', null, 'Read the text'),
       h('ul', { class: 'plain parts' },
         h('li', null, h('a', { href: '#/u/preamble' }, h('span', { class: 'n' }, ''), h('span', { class: 'ne', lang: 'ne' }, 'प्रस्तावना'), h('span', { class: 'muted' }, 'Preamble'))),
         ix.parts.map((p) => {
@@ -72,6 +106,14 @@ export function createApp(doc, env) {
           return h('li', null, h('a', { href: `#/part/${p.n}` }, h('span', { class: 'n' }, `भाग ${nd(p.n)}`), h('span', { class: 'ne', lang: 'ne' }, p.title), h('span', { class: 'muted small' }, ids.length ? `${labelEn(ids[0])} to ${ids[ids.length - 1].slice(4)}` : '')));
         }),
         h('li', null, h('a', { href: '#/part/schedules' }, h('span', { class: 'n' }, 'अनुसूची'), h('span', { class: 'ne', lang: 'ne' }, 'अनुसूचीहरू'), h('span', { class: 'muted small' }, 'Schedules 1 to 9')))));
+    if (!map) return;
+    const mine = view;
+    import('./hero.js').then((m) => {
+      if (mine !== view) return;
+      stopHero = m.mount({ canvas, ix, map,
+        onPick: (u) => caption.replaceChildren(...describe(u).map((x) => (typeof x === 'string' ? doc.createTextNode(x) : x))),
+        onOpen: (id) => { if (env.go) env.go(`#/u/${id}`); } });
+    }, () => {});
   }
   function part(n) {
     const ix = S.index, ids = ix.order.filter((id) => (n === 'schedules' ? id.startsWith('sch:') : id.startsWith('art:') && String(ix.meta[id].part) === n));
@@ -243,6 +285,7 @@ export function createApp(doc, env) {
     if (hash === '#main') return; // the skip link: stay on the page
     const first = hash.replace(/^#\/?/, '').split(/[/?]/)[0], cur = '#/' + (first === 'u' || first === 'part' ? '' : first);
     for (const a of doc.querySelectorAll('nav a')) { if (a.getAttribute('href') === cur) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }
+    if (/^#\/?(\?.*)?$/.test(hash)) ensureMap().catch(() => {}); // the home page draws from it; ask for it with the index, not after
     try { await ensureIndex(); } catch (e) { return failed(e); }
     const [path, qs = ''] = hash.replace(/^#\/?/, '').split('?'), seg = path.split('/');
     let arg = ''; try { arg = decodeURIComponent(seg.slice(1).join('/')); } catch { arg = ''; }
@@ -265,6 +308,8 @@ if (typeof document !== 'undefined' && !globalThis.__NO_AUTOSTART__) {
     main: document.getElementById('main'),
     fetch: (u) => fetch(u),
     afterShow: (t) => { t.focus({ preventScroll: true }); },
+    setView: ({ home }) => document.documentElement.setAttribute('data-page', home ? 'home' : 'page'),
+    go: (hash) => { location.hash = hash; },
   });
   const go = () => app.route(location.hash);
   addEventListener('hashchange', () => { go(); scrollTo(0, 0); });

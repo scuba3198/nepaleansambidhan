@@ -1,8 +1,9 @@
 """Build the static site into _site/ (not committed). Everything the page needs is copied or derived from committed data; nothing is fetched.
-  _site/index.html, app.js, engine.js, style.css      the page (no inline script, no external address)
+  _site/index.html, app.js, engine.js, hero.js, style.css the page (no inline script, no external address)
   _site/index.json                                     small: unit order, titles, parts, open findings, tests, sources (loaded first)
   _site/text.json                                      the 2081 text of every unit (what bills are written against)
   _site/history.json                                   the edits of every unit (base 2072 to 2081)
+  _site/map.json                                       small: what the home page draws (text length per unit, amended units, units that differ between printings)
   _site/fonts/                                        Noto Sans Devanagari subset (SIL OFL), woff2
   _site/review/                                        docs/gazette-review and docs/review-2081-vs-ministry.html, with the crops (linked, never preloaded)
 Usage: python tools/build_site.py [--out _site]"""
@@ -62,6 +63,13 @@ def build_data():
     hist = {u: [{k: e[k] for k in ("src", "kind", "day", "old", "new")} for e in v["edits"]] for u, v in doc["units"].items() if v["edits"]}
     return index, {u: text[u] for u in order}, hist
 
+def hero_map(index, text, hist):
+    """What the home page draws, derived from data already built here: nothing is typed in. Lengths are characters of the 2081 text, in index["order"]."""
+    srcs = lambda u: {e["src"] for e in hist.get(u, [])}
+    return {"len": [len(text[u]) for u in index["order"]],
+            "amd": [u for u in index["order"] if any(x.startswith("amd") for x in srcs(u))],
+            "print": [u for u in index["order"] if any(x.startswith("print") for x in srcs(u))]}
+
 def main():
     out = ROOT / (sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv else "_site")
     if out.exists(): shutil.rmtree(out)
@@ -70,8 +78,8 @@ def main():
     from bill_corpus import cases
     index["corpus_bills"] = len(cases())
     dump = lambda p, o: (out / p).write_text(json.dumps(o, ensure_ascii=False, separators=(",", ":")), encoding="utf8", newline="\n")
-    dump("index.json", index); dump("text.json", text); dump("history.json", hist)
-    for f in ("index.html", "app.js", "engine.js", "style.css", "favicon.svg"): shutil.copy(ROOT / "site" / f, out / f)
+    dump("index.json", index); dump("text.json", text); dump("history.json", hist); dump("map.json", hero_map(index, text, hist))
+    for f in ("index.html", "app.js", "engine.js", "hero.js", "style.css", "favicon.svg"): shutil.copy(ROOT / "site" / f, out / f)
     shutil.copytree(ROOT / "site/fonts", out / "fonts")
     rv = out / "review"
     shutil.copytree(ROOT / "docs/gazette-review", rv)
